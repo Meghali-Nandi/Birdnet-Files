@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-29T05:00:01",
+  "generated_at": "2026-11-29T06:00:01",
   "export_days": 365,
-  "total_detections": 75979,
+  "total_detections": 76207,
   "unique_species": 128,
   "average_confidence": 0.8889,
   "classes": {
     "Amphibian": 22,
-    "Bird": 70471,
+    "Bird": 70699,
     "Insect": 4248,
     "Mammal": 18,
     "Unknown": 1220
   },
   "devices": {
-    "birdnetpi-b687": 75979
+    "birdnetpi-b687": 76207
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 13183
+      "count": 13239
     },
     {
       "species": "Scarlet Honeyeater",
@@ -25,7 +25,7 @@
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 8790
+      "count": 8824
     },
     {
       "species": "Brown Gerygone",
@@ -33,19 +33,19 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 5855
+      "count": 5942
     },
     {
       "species": "Willie Wagtail",
-      "count": 5751
+      "count": 5761
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 4747
+      "count": 4748
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 4378
+      "count": 4393
     },
     {
       "species": "Green Grocer",
@@ -53,7 +53,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2074
+      "count": 2076
     },
     {
       "species": "Wonga Pigeon",
@@ -61,7 +61,7 @@
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1002
+      "count": 1003
     },
     {
       "species": "Eastern Whipbird",
@@ -81,11 +81,11 @@
     },
     {
       "species": "Noisy Friarbird",
-      "count": 617
+      "count": 618
     },
     {
       "species": "White-throated Gerygone",
-      "count": 555
+      "count": 556
     },
     {
       "species": "Southern Whirring Tree Frog",
@@ -101,8 +101,8 @@
     "01:00": 150,
     "02:00": 127,
     "03:00": 3,
-    "04:00": 978,
-    "05:00": 5962,
+    "04:00": 979,
+    "05:00": 6189,
     "06:00": 5697,
     "07:00": 5401,
     "08:00": 4959,
