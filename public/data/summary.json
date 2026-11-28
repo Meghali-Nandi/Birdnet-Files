@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-11-29T06:00:01",
+  "generated_at": "2026-11-29T07:00:02",
   "export_days": 365,
-  "total_detections": 76207,
+  "total_detections": 76334,
   "unique_species": 128,
   "average_confidence": 0.8889,
   "classes": {
     "Amphibian": 22,
-    "Bird": 70699,
+    "Bird": 70826,
     "Insect": 4248,
     "Mammal": 18,
     "Unknown": 1220
   },
   "devices": {
-    "birdnetpi-b687": 76207
+    "birdnetpi-b687": 76334
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 13239
+      "count": 13276
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 9618
+      "count": 9627
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 8824
+      "count": 8829
     },
     {
       "species": "Brown Gerygone",
@@ -33,15 +33,15 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 5942
+      "count": 5944
     },
     {
       "species": "Willie Wagtail",
-      "count": 5761
+      "count": 5776
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 4748
+      "count": 4783
     },
     {
       "species": "Sacred Kingfisher",
@@ -53,7 +53,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2076
+      "count": 2078
     },
     {
       "species": "Wonga Pigeon",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 898
+      "count": 899
     },
     {
       "species": "Grey Fantail",
@@ -77,7 +77,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 684
+      "count": 700
     },
     {
       "species": "Noisy Friarbird",
@@ -85,7 +85,7 @@
     },
     {
       "species": "White-throated Gerygone",
-      "count": 556
+      "count": 559
     },
     {
       "species": "Southern Whirring Tree Frog",
@@ -103,7 +103,7 @@
     "03:00": 3,
     "04:00": 979,
     "05:00": 6189,
-    "06:00": 5697,
+    "06:00": 5824,
     "07:00": 5401,
     "08:00": 4959,
     "09:00": 4515,
