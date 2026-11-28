@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-11-29T09:00:01",
+  "generated_at": "2026-11-29T10:00:03",
   "export_days": 365,
-  "total_detections": 76832,
+  "total_detections": 77193,
   "unique_species": 128,
-  "average_confidence": 0.8889,
+  "average_confidence": 0.8887,
   "classes": {
     "Amphibian": 22,
-    "Bird": 71299,
-    "Insect": 4273,
+    "Bird": 71405,
+    "Insect": 4528,
     "Mammal": 18,
     "Unknown": 1220
   },
   "devices": {
-    "birdnetpi-b687": 76832
+    "birdnetpi-b687": 77193
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 13348
+      "count": 13372
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 9762
+      "count": 9775
     },
     {
       "species": "Eastern Yellow Robin",
@@ -33,19 +33,19 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 5960
+      "count": 5961
     },
     {
       "species": "Willie Wagtail",
-      "count": 5784
+      "count": 5787
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 4807
+      "count": 4822
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 4464
+      "count": 4469
     },
     {
       "species": "Green Grocer",
@@ -53,7 +53,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2096
+      "count": 2099
     },
     {
       "species": "Wonga Pigeon",
@@ -61,11 +61,11 @@
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1003
+      "count": 1011
     },
     {
       "species": "Eastern Whipbird",
-      "count": 949
+      "count": 950
     },
     {
       "species": "Grey Fantail",
@@ -77,7 +77,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 739
+      "count": 762
     },
     {
       "species": "Noisy Friarbird",
@@ -92,8 +92,8 @@
       "count": 441
     },
     {
-      "species": "Sahul Brush Cuckoo",
-      "count": 406
+      "species": "Black Prince",
+      "count": 427
     }
   ],
   "hourly_counts": {
@@ -105,8 +105,8 @@
     "05:00": 6189,
     "06:00": 5824,
     "07:00": 5647,
-    "08:00": 5211,
-    "09:00": 4515,
+    "08:00": 5212,
+    "09:00": 4875,
     "10:00": 5450,
     "11:00": 5651,
     "12:00": 4374,
