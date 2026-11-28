@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-29T04:00:01",
+  "generated_at": "2026-11-29T05:00:01",
   "export_days": 365,
-  "total_detections": 75971,
+  "total_detections": 75979,
   "unique_species": 128,
   "average_confidence": 0.8889,
   "classes": {
     "Amphibian": 22,
-    "Bird": 70463,
+    "Bird": 70471,
     "Insect": 4248,
     "Mammal": 18,
     "Unknown": 1220
   },
   "devices": {
-    "birdnetpi-b687": 75971
+    "birdnetpi-b687": 75979
   },
   "top_species": [
     {
@@ -37,7 +37,7 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 5743
+      "count": 5751
     },
     {
       "species": "White-throated Treecreeper",
@@ -101,7 +101,7 @@
     "01:00": 150,
     "02:00": 127,
     "03:00": 3,
-    "04:00": 970,
+    "04:00": 978,
     "05:00": 5962,
     "06:00": 5697,
     "07:00": 5401,
