@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-11-29T19:00:02",
+  "generated_at": "2026-11-29T20:00:03",
   "export_days": 365,
-  "total_detections": 79722,
+  "total_detections": 79926,
   "unique_species": 128,
-  "average_confidence": 0.8883,
+  "average_confidence": 0.8882,
   "classes": {
     "Amphibian": 22,
-    "Bird": 73011,
-    "Insect": 5446,
+    "Bird": 73197,
+    "Insect": 5464,
     "Mammal": 18,
     "Unknown": 1225
   },
   "devices": {
-    "birdnetpi-b687": 79722
+    "birdnetpi-b687": 79926
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 13732
+      "count": 13743
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 10231
+      "count": 10310
     },
     {
       "species": "Eastern Yellow Robin",
@@ -29,23 +29,23 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 7665
+      "count": 7667
     },
     {
       "species": "Australasian Figbird",
-      "count": 6089
+      "count": 6106
     },
     {
       "species": "Willie Wagtail",
-      "count": 5861
+      "count": 5864
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 4888
+      "count": 4889
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 4591
+      "count": 4639
     },
     {
       "species": "Green Grocer",
@@ -53,7 +53,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2135
+      "count": 2138
     },
     {
       "species": "Black Prince",
@@ -65,31 +65,31 @@
     },
     {
       "species": "Wonga Pigeon",
-      "count": 1075
+      "count": 1077
     },
     {
       "species": "Eastern Whipbird",
-      "count": 980
+      "count": 989
     },
     {
       "species": "Grey Fantail",
-      "count": 894
+      "count": 897
     },
     {
       "species": "Black-faced Monarch",
-      "count": 823
+      "count": 825
     },
     {
       "species": "Paperbark Cicada",
-      "count": 815
+      "count": 817
     },
     {
       "species": "Noisy Friarbird",
-      "count": 630
+      "count": 631
     },
     {
       "species": "White-throated Gerygone",
-      "count": 564
+      "count": 566
     },
     {
       "species": "Southern Whirring Tree Frog",
@@ -115,8 +115,8 @@
     "15:00": 4104,
     "16:00": 4184,
     "17:00": 5001,
-    "18:00": 5198,
-    "19:00": 4637,
+    "18:00": 5199,
+    "19:00": 4840,
     "20:00": 1481,
     "21:00": 71,
     "22:00": 66,
