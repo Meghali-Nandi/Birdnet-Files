@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-11-29T10:00:03",
+  "generated_at": "2026-11-29T11:00:04",
   "export_days": 365,
-  "total_detections": 77193,
+  "total_detections": 77737,
   "unique_species": 128,
-  "average_confidence": 0.8887,
+  "average_confidence": 0.8886,
   "classes": {
     "Amphibian": 22,
-    "Bird": 71405,
-    "Insect": 4528,
+    "Bird": 71470,
+    "Insect": 5007,
     "Mammal": 18,
     "Unknown": 1220
   },
   "devices": {
-    "birdnetpi-b687": 77193
+    "birdnetpi-b687": 77737
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 13372
+      "count": 13386
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 9775
+      "count": 9782
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 8830
+      "count": 8833
     },
     {
       "species": "Brown Gerygone",
-      "count": 7620
+      "count": 7623
     },
     {
       "species": "Australasian Figbird",
@@ -37,15 +37,15 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 5787
+      "count": 5788
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 4822
+      "count": 4823
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 4469
+      "count": 4477
     },
     {
       "species": "Green Grocer",
@@ -53,7 +53,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2099
+      "count": 2106
     },
     {
       "species": "Wonga Pigeon",
@@ -61,11 +61,15 @@
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1011
+      "count": 1023
     },
     {
       "species": "Eastern Whipbird",
       "count": 950
+    },
+    {
+      "species": "Black Prince",
+      "count": 906
     },
     {
       "species": "Grey Fantail",
@@ -77,7 +81,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 762
+      "count": 766
     },
     {
       "species": "Noisy Friarbird",
@@ -90,10 +94,6 @@
     {
       "species": "Southern Whirring Tree Frog",
       "count": 441
-    },
-    {
-      "species": "Black Prince",
-      "count": 427
     }
   ],
   "hourly_counts": {
@@ -106,8 +106,8 @@
     "06:00": 5824,
     "07:00": 5647,
     "08:00": 5212,
-    "09:00": 4875,
-    "10:00": 5450,
+    "09:00": 4877,
+    "10:00": 5992,
     "11:00": 5651,
     "12:00": 4374,
     "13:00": 4503,
