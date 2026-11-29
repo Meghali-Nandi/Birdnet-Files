@@ -80308,3 +80308,6 @@ ts,device,class,species,confidence
 2026-11-29T20:23:46,birdnetpi-b687,Insect,Green Grocer,0.89
 2026-11-29T20:23:49,birdnetpi-b687,Insect,Green Grocer,0.9616
 2026-11-29T20:23:52,birdnetpi-b687,Insect,Green Grocer,0.8826
+2026-11-29T22:51:32,birdnetpi-b687,Unknown,White-striped Free-tailed Bat,0.9935
+2026-11-29T22:51:35,birdnetpi-b687,Unknown,White-striped Free-tailed Bat,0.998
+2026-11-29T22:51:38,birdnetpi-b687,Unknown,White-striped Free-tailed Bat,0.9474
