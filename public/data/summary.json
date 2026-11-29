@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-11-29T17:00:01",
+  "generated_at": "2026-11-29T18:00:01",
   "export_days": 365,
-  "total_detections": 79231,
+  "total_detections": 79465,
   "unique_species": 128,
-  "average_confidence": 0.8884,
+  "average_confidence": 0.8883,
   "classes": {
     "Amphibian": 22,
-    "Bird": 72539,
-    "Insect": 5427,
+    "Bird": 72762,
+    "Insect": 5438,
     "Mammal": 18,
     "Unknown": 1225
   },
   "devices": {
-    "birdnetpi-b687": 79231
+    "birdnetpi-b687": 79465
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 13696
+      "count": 13709
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 9933
+      "count": 10063
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 8837
+      "count": 8856
     },
     {
       "species": "Brown Gerygone",
-      "count": 7659
+      "count": 7660
     },
     {
       "species": "Australasian Figbird",
-      "count": 6075
+      "count": 6079
     },
     {
       "species": "Willie Wagtail",
-      "count": 5844
+      "count": 5849
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 4868
+      "count": 4886
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 4574
+      "count": 4585
     },
     {
       "species": "Green Grocer",
@@ -53,7 +53,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2124
+      "count": 2130
     },
     {
       "species": "Black Prince",
@@ -73,23 +73,23 @@
     },
     {
       "species": "Grey Fantail",
-      "count": 885
+      "count": 887
     },
     {
       "species": "Black-faced Monarch",
-      "count": 812
+      "count": 819
     },
     {
       "species": "Paperbark Cicada",
-      "count": 796
+      "count": 807
     },
     {
       "species": "Noisy Friarbird",
-      "count": 628
+      "count": 630
     },
     {
       "species": "White-throated Gerygone",
-      "count": 563
+      "count": 564
     },
     {
       "species": "Southern Whirring Tree Frog",
@@ -114,7 +114,7 @@
     "14:00": 4460,
     "15:00": 4104,
     "16:00": 4184,
-    "17:00": 4766,
+    "17:00": 5000,
     "18:00": 4942,
     "19:00": 4637,
     "20:00": 1481,
