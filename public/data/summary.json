@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-29T20:00:03",
+  "generated_at": "2026-11-29T21:00:02",
   "export_days": 365,
-  "total_detections": 79926,
+  "total_detections": 80309,
   "unique_species": 128,
-  "average_confidence": 0.8882,
+  "average_confidence": 0.8883,
   "classes": {
     "Amphibian": 22,
     "Bird": 73197,
-    "Insect": 5464,
+    "Insect": 5847,
     "Mammal": 18,
     "Unknown": 1225
   },
   "devices": {
-    "birdnetpi-b687": 79926
+    "birdnetpi-b687": 80309
   },
   "top_species": [
     {
@@ -49,7 +49,7 @@
     },
     {
       "species": "Green Grocer",
-      "count": 3270
+      "count": 3598
     },
     {
       "species": "Lewin's Honeyeater",
@@ -116,8 +116,8 @@
     "16:00": 4184,
     "17:00": 5001,
     "18:00": 5199,
-    "19:00": 4840,
-    "20:00": 1481,
+    "19:00": 4843,
+    "20:00": 1861,
     "21:00": 71,
     "22:00": 66,
     "23:00": 74
