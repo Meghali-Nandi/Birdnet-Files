@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-11-30T16:00:03",
+  "generated_at": "2026-11-30T17:00:03",
   "export_days": 365,
-  "total_detections": 83126,
+  "total_detections": 83531,
   "unique_species": 132,
   "average_confidence": 0.888,
   "classes": {
     "Amphibian": 22,
-    "Bird": 75863,
+    "Bird": 76268,
     "Insect": 5971,
     "Mammal": 19,
     "Unknown": 1251
   },
   "devices": {
-    "birdnetpi-b687": 83126
+    "birdnetpi-b687": 83531
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 14262
+      "count": 14312
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 10807
+      "count": 10863
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9104
+      "count": 9107
     },
     {
       "species": "Brown Gerygone",
-      "count": 7890
+      "count": 7955
     },
     {
       "species": "Australasian Figbird",
@@ -37,15 +37,15 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 5961
+      "count": 6132
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 5174
+      "count": 5178
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 4771
+      "count": 4792
     },
     {
       "species": "Green Grocer",
@@ -53,7 +53,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2276
+      "count": 2293
     },
     {
       "species": "Black Prince",
@@ -61,7 +61,7 @@
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1200
+      "count": 1201
     },
     {
       "species": "Wonga Pigeon",
@@ -73,7 +73,7 @@
     },
     {
       "species": "Grey Fantail",
-      "count": 908
+      "count": 909
     },
     {
       "species": "Paperbark Cicada",
@@ -81,7 +81,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 888
+      "count": 890
     },
     {
       "species": "Noisy Friarbird",
@@ -93,7 +93,7 @@
     },
     {
       "species": "Rufous Whistler",
-      "count": 458
+      "count": 459
     }
   ],
   "hourly_counts": {
@@ -113,7 +113,7 @@
     "13:00": 4944,
     "14:00": 4657,
     "15:00": 4306,
-    "16:00": 4184,
+    "16:00": 4589,
     "17:00": 5001,
     "18:00": 5199,
     "19:00": 4843,
