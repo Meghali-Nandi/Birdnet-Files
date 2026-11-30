@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-01T09:00:01",
+  "generated_at": "2026-12-01T10:00:03",
   "export_days": 365,
-  "total_detections": 85774,
+  "total_detections": 86012,
   "unique_species": 133,
   "average_confidence": 0.8883,
   "classes": {
     "Amphibian": 22,
-    "Bird": 78276,
+    "Bird": 78513,
     "Insect": 6204,
     "Mammal": 19,
-    "Unknown": 1253
+    "Unknown": 1254
   },
   "devices": {
-    "birdnetpi-b687": 85774
+    "birdnetpi-b687": 86012
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 14637
+      "count": 14644
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 11253
+      "count": 11289
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9215
+      "count": 9220
     },
     {
       "species": "Brown Gerygone",
-      "count": 8100
+      "count": 8119
     },
     {
       "species": "Willie Wagtail",
-      "count": 6427
+      "count": 6472
     },
     {
       "species": "Australasian Figbird",
@@ -41,11 +41,11 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 5255
+      "count": 5257
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 4884
+      "count": 4925
     },
     {
       "species": "Green Grocer",
@@ -53,7 +53,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2368
+      "count": 2382
     },
     {
       "species": "Black Prince",
@@ -61,7 +61,7 @@
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1243
+      "count": 1256
     },
     {
       "species": "Wonga Pigeon",
@@ -69,15 +69,15 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1021
+      "count": 1023
     },
     {
       "species": "Black-faced Monarch",
-      "count": 931
+      "count": 947
     },
     {
       "species": "Grey Fantail",
-      "count": 916
+      "count": 918
     },
     {
       "species": "Paperbark Cicada",
@@ -85,7 +85,7 @@
     },
     {
       "species": "Noisy Friarbird",
-      "count": 700
+      "count": 730
     },
     {
       "species": "White-throated Gerygone",
@@ -106,7 +106,7 @@
     "06:00": 6298,
     "07:00": 6218,
     "08:00": 5774,
-    "09:00": 5079,
+    "09:00": 5317,
     "10:00": 6144,
     "11:00": 6313,
     "12:00": 4829,
