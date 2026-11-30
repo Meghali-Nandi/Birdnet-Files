@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-01T07:00:02",
+  "generated_at": "2026-12-01T08:00:01",
   "export_days": 365,
-  "total_detections": 85252,
+  "total_detections": 85468,
   "unique_species": 132,
-  "average_confidence": 0.8882,
+  "average_confidence": 0.8883,
   "classes": {
     "Amphibian": 22,
-    "Bird": 77756,
+    "Bird": 77972,
     "Insect": 6202,
     "Mammal": 19,
     "Unknown": 1253
   },
   "devices": {
-    "birdnetpi-b687": 85252
+    "birdnetpi-b687": 85468
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 14487
+      "count": 14544
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 11228
+      "count": 11242
     },
     {
       "species": "Eastern Yellow Robin",
@@ -29,7 +29,7 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 8094
+      "count": 8097
     },
     {
       "species": "Willie Wagtail",
@@ -37,15 +37,15 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 6360
+      "count": 6392
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 5188
+      "count": 5223
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 4860
+      "count": 4874
     },
     {
       "species": "Green Grocer",
@@ -53,7 +53,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2346
+      "count": 2354
     },
     {
       "species": "Black Prince",
@@ -61,7 +61,7 @@
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1225
+      "count": 1227
     },
     {
       "species": "Wonga Pigeon",
@@ -69,7 +69,7 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 993
+      "count": 996
     },
     {
       "species": "Black-faced Monarch",
@@ -85,15 +85,15 @@
     },
     {
       "species": "Noisy Friarbird",
-      "count": 693
+      "count": 694
     },
     {
       "species": "White-throated Gerygone",
-      "count": 583
+      "count": 584
     },
     {
       "species": "Rufous Whistler",
-      "count": 468
+      "count": 472
     }
   ],
   "hourly_counts": {
@@ -103,8 +103,8 @@
     "03:00": 26,
     "04:00": 1155,
     "05:00": 6725,
-    "06:00": 6294,
-    "07:00": 6003,
+    "06:00": 6298,
+    "07:00": 6215,
     "08:00": 5471,
     "09:00": 5079,
     "10:00": 6144,
