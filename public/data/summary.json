@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-01T18:00:04",
+  "generated_at": "2026-12-01T19:00:03",
   "export_days": 365,
-  "total_detections": 88084,
+  "total_detections": 88445,
   "unique_species": 133,
   "average_confidence": 0.888,
   "classes": {
     "Amphibian": 22,
-    "Bird": 80451,
-    "Insect": 6270,
+    "Bird": 80776,
+    "Insect": 6305,
     "Mammal": 19,
-    "Unknown": 1322
+    "Unknown": 1323
   },
   "devices": {
-    "birdnetpi-b687": 88084
+    "birdnetpi-b687": 88445
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 15086
+      "count": 15095
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 11908
+      "count": 12122
     },
     {
       "species": "Eastern Yellow Robin",
@@ -29,15 +29,15 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 8182
+      "count": 8214
     },
     {
       "species": "Willie Wagtail",
-      "count": 6537
+      "count": 6561
     },
     {
       "species": "Australasian Figbird",
-      "count": 6440
+      "count": 6470
     },
     {
       "species": "White-throated Treecreeper",
@@ -45,7 +45,7 @@
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 4998
+      "count": 4999
     },
     {
       "species": "Green Grocer",
@@ -53,7 +53,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2481
+      "count": 2489
     },
     {
       "species": "Black Prince",
@@ -77,11 +77,11 @@
     },
     {
       "species": "Grey Fantail",
-      "count": 949
+      "count": 953
     },
     {
       "species": "Paperbark Cicada",
-      "count": 907
+      "count": 942
     },
     {
       "species": "Noisy Friarbird",
@@ -89,7 +89,7 @@
     },
     {
       "species": "White-throated Gerygone",
-      "count": 593
+      "count": 596
     },
     {
       "species": "Rufous Whistler",
@@ -115,7 +115,7 @@
     "15:00": 4618,
     "16:00": 4814,
     "17:00": 5671,
-    "18:00": 5498,
+    "18:00": 5859,
     "19:00": 5188,
     "20:00": 2092,
     "21:00": 71,
