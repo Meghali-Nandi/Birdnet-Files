@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-01T16:00:03",
+  "generated_at": "2026-12-01T17:00:04",
   "export_days": 365,
-  "total_detections": 87545,
+  "total_detections": 87767,
   "unique_species": 133,
   "average_confidence": 0.888,
   "classes": {
     "Amphibian": 22,
-    "Bird": 79950,
-    "Insect": 6260,
+    "Bird": 80140,
+    "Insect": 6264,
     "Mammal": 19,
-    "Unknown": 1294
+    "Unknown": 1322
   },
   "devices": {
-    "birdnetpi-b687": 87545
+    "birdnetpi-b687": 87767
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 15011
+      "count": 15056
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 11619
+      "count": 11672
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9266
+      "count": 9275
     },
     {
       "species": "Brown Gerygone",
-      "count": 8176
+      "count": 8182
     },
     {
       "species": "Willie Wagtail",
-      "count": 6536
+      "count": 6537
     },
     {
       "species": "Australasian Figbird",
@@ -41,11 +41,11 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 5377
+      "count": 5383
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 4986
+      "count": 4997
     },
     {
       "species": "Green Grocer",
@@ -53,7 +53,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2464
+      "count": 2470
     },
     {
       "species": "Black Prince",
@@ -61,7 +61,7 @@
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1354
+      "count": 1391
     },
     {
       "species": "Wonga Pigeon",
@@ -77,11 +77,11 @@
     },
     {
       "species": "Grey Fantail",
-      "count": 942
+      "count": 947
     },
     {
       "species": "Paperbark Cicada",
-      "count": 897
+      "count": 901
     },
     {
       "species": "Noisy Friarbird",
@@ -112,8 +112,8 @@
     "12:00": 5077,
     "13:00": 5157,
     "14:00": 4896,
-    "15:00": 4615,
-    "16:00": 4595,
+    "15:00": 4618,
+    "16:00": 4814,
     "17:00": 5354,
     "18:00": 5498,
     "19:00": 5188,
