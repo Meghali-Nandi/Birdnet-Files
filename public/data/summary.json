@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-01T13:00:03",
+  "generated_at": "2026-12-01T14:00:01",
   "export_days": 365,
-  "total_detections": 86781,
+  "total_detections": 86997,
   "unique_species": 133,
-  "average_confidence": 0.8882,
+  "average_confidence": 0.8881,
   "classes": {
     "Amphibian": 22,
-    "Bird": 79264,
-    "Insect": 6220,
+    "Bird": 79443,
+    "Insect": 6257,
     "Mammal": 19,
     "Unknown": 1256
   },
   "devices": {
-    "birdnetpi-b687": 86781
+    "birdnetpi-b687": 86997
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 14825
+      "count": 14858
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 11426
+      "count": 11469
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9251
+      "count": 9261
     },
     {
       "species": "Brown Gerygone",
@@ -37,15 +37,15 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 6421
+      "count": 6435
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 5338
+      "count": 5365
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 4976
+      "count": 4979
     },
     {
       "species": "Green Grocer",
@@ -53,15 +53,15 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2428
+      "count": 2441
     },
     {
       "species": "Black Prince",
-      "count": 1382
+      "count": 1419
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1293
+      "count": 1313
     },
     {
       "species": "Wonga Pigeon",
@@ -73,11 +73,11 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 960
+      "count": 961
     },
     {
       "species": "Grey Fantail",
-      "count": 941
+      "count": 942
     },
     {
       "species": "Paperbark Cicada",
@@ -89,7 +89,7 @@
     },
     {
       "species": "White-throated Gerygone",
-      "count": 592
+      "count": 593
     },
     {
       "species": "Rufous Whistler",
@@ -109,8 +109,8 @@
     "09:00": 5318,
     "10:00": 6452,
     "11:00": 6528,
-    "12:00": 5074,
-    "13:00": 4944,
+    "12:00": 5077,
+    "13:00": 5157,
     "14:00": 4657,
     "15:00": 4306,
     "16:00": 4595,
