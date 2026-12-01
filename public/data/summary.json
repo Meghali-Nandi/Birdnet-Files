@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-02T09:00:01",
+  "generated_at": "2026-12-02T10:00:02",
   "export_days": 365,
-  "total_detections": 90286,
+  "total_detections": 90568,
   "unique_species": 135,
   "average_confidence": 0.8879,
   "classes": {
     "Amphibian": 22,
-    "Bird": 82274,
-    "Insect": 6643,
+    "Bird": 82536,
+    "Insect": 6663,
     "Mammal": 19,
     "Unknown": 1328
   },
   "devices": {
-    "birdnetpi-b687": 90286
+    "birdnetpi-b687": 90568
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 15237
+      "count": 15261
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 12675
+      "count": 12761
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9320
+      "count": 9326
     },
     {
       "species": "Brown Gerygone",
-      "count": 8354
+      "count": 8389
     },
     {
       "species": "Willie Wagtail",
@@ -37,15 +37,15 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 6646
+      "count": 6649
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 5438
+      "count": 5448
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 5007
+      "count": 5010
     },
     {
       "species": "Green Grocer",
@@ -53,15 +53,15 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2557
-    },
-    {
-      "species": "Black Prince",
-      "count": 1469
+      "count": 2573
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1456
+      "count": 1509
+    },
+    {
+      "species": "Black Prince",
+      "count": 1486
     },
     {
       "species": "Wonga Pigeon",
@@ -69,27 +69,27 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1033
+      "count": 1034
     },
     {
       "species": "Paperbark Cicada",
-      "count": 983
+      "count": 986
     },
     {
       "species": "Black-faced Monarch",
-      "count": 976
+      "count": 977
     },
     {
       "species": "Grey Fantail",
-      "count": 962
+      "count": 965
     },
     {
       "species": "Noisy Friarbird",
-      "count": 761
+      "count": 765
     },
     {
       "species": "White-throated Gerygone",
-      "count": 606
+      "count": 608
     },
     {
       "species": "Rufous Whistler",
@@ -105,8 +105,8 @@
     "05:00": 7098,
     "06:00": 6596,
     "07:00": 6521,
-    "08:00": 6027,
-    "09:00": 5318,
+    "08:00": 6030,
+    "09:00": 5597,
     "10:00": 6452,
     "11:00": 6528,
     "12:00": 5077,
