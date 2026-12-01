@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-01T14:00:01",
+  "generated_at": "2026-12-01T15:00:14",
   "export_days": 365,
-  "total_detections": 86997,
+  "total_detections": 87235,
   "unique_species": 133,
   "average_confidence": 0.8881,
   "classes": {
     "Amphibian": 22,
-    "Bird": 79443,
-    "Insect": 6257,
+    "Bird": 79678,
+    "Insect": 6260,
     "Mammal": 19,
     "Unknown": 1256
   },
   "devices": {
-    "birdnetpi-b687": 86997
+    "birdnetpi-b687": 87235
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 14858
+      "count": 14905
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 11469
+      "count": 11534
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9261
+      "count": 9262
     },
     {
       "species": "Brown Gerygone",
-      "count": 8152
+      "count": 8156
     },
     {
       "species": "Willie Wagtail",
-      "count": 6526
+      "count": 6531
     },
     {
       "species": "Australasian Figbird",
-      "count": 6435
+      "count": 6437
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 5365
+      "count": 5377
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 4979
+      "count": 4986
     },
     {
       "species": "Green Grocer",
@@ -53,15 +53,15 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2441
+      "count": 2458
     },
     {
       "species": "Black Prince",
-      "count": 1419
+      "count": 1421
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1313
+      "count": 1334
     },
     {
       "species": "Wonga Pigeon",
@@ -93,7 +93,7 @@
     },
     {
       "species": "Rufous Whistler",
-      "count": 473
+      "count": 511
     }
   ],
   "hourly_counts": {
@@ -111,7 +111,7 @@
     "11:00": 6528,
     "12:00": 5077,
     "13:00": 5157,
-    "14:00": 4657,
+    "14:00": 4895,
     "15:00": 4306,
     "16:00": 4595,
     "17:00": 5354,
