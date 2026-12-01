@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-01T17:00:04",
+  "generated_at": "2026-12-01T18:00:04",
   "export_days": 365,
-  "total_detections": 87767,
+  "total_detections": 88084,
   "unique_species": 133,
   "average_confidence": 0.888,
   "classes": {
     "Amphibian": 22,
-    "Bird": 80140,
-    "Insect": 6264,
+    "Bird": 80451,
+    "Insect": 6270,
     "Mammal": 19,
     "Unknown": 1322
   },
   "devices": {
-    "birdnetpi-b687": 87767
+    "birdnetpi-b687": 88084
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 15056
+      "count": 15086
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 11672
+      "count": 11908
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9275
+      "count": 9277
     },
     {
       "species": "Brown Gerygone",
@@ -37,15 +37,15 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 6437
+      "count": 6440
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 5383
+      "count": 5388
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 4997
+      "count": 4998
     },
     {
       "species": "Green Grocer",
@@ -53,7 +53,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2470
+      "count": 2481
     },
     {
       "species": "Black Prince",
@@ -73,15 +73,15 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 962
+      "count": 965
     },
     {
       "species": "Grey Fantail",
-      "count": 947
+      "count": 949
     },
     {
       "species": "Paperbark Cicada",
-      "count": 901
+      "count": 907
     },
     {
       "species": "Noisy Friarbird",
@@ -93,7 +93,7 @@
     },
     {
       "species": "Rufous Whistler",
-      "count": 516
+      "count": 518
     }
   ],
   "hourly_counts": {
@@ -114,7 +114,7 @@
     "14:00": 4896,
     "15:00": 4618,
     "16:00": 4814,
-    "17:00": 5354,
+    "17:00": 5671,
     "18:00": 5498,
     "19:00": 5188,
     "20:00": 2092,
