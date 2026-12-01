@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-01T12:00:01",
+  "generated_at": "2026-12-01T13:00:03",
   "export_days": 365,
-  "total_detections": 86535,
+  "total_detections": 86781,
   "unique_species": 133,
   "average_confidence": 0.8882,
   "classes": {
     "Amphibian": 22,
-    "Bird": 79026,
-    "Insect": 6213,
+    "Bird": 79264,
+    "Insect": 6220,
     "Mammal": 19,
-    "Unknown": 1255
+    "Unknown": 1256
   },
   "devices": {
-    "birdnetpi-b687": 86535
+    "birdnetpi-b687": 86781
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 14767
+      "count": 14825
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 11385
+      "count": 11426
     },
     {
       "species": "Eastern Yellow Robin",
@@ -29,23 +29,23 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 8151
+      "count": 8152
     },
     {
       "species": "Willie Wagtail",
-      "count": 6512
+      "count": 6526
     },
     {
       "species": "Australasian Figbird",
-      "count": 6410
+      "count": 6421
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 5321
+      "count": 5338
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 4968
+      "count": 4976
     },
     {
       "species": "Green Grocer",
@@ -53,15 +53,15 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2395
+      "count": 2428
     },
     {
       "species": "Black Prince",
-      "count": 1376
+      "count": 1382
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1257
+      "count": 1293
     },
     {
       "species": "Wonga Pigeon",
@@ -69,19 +69,19 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1030
+      "count": 1031
     },
     {
       "species": "Black-faced Monarch",
-      "count": 955
+      "count": 960
     },
     {
       "species": "Grey Fantail",
-      "count": 940
+      "count": 941
     },
     {
       "species": "Paperbark Cicada",
-      "count": 896
+      "count": 897
     },
     {
       "species": "Noisy Friarbird",
@@ -93,7 +93,7 @@
     },
     {
       "species": "Rufous Whistler",
-      "count": 472
+      "count": 473
     }
   ],
   "hourly_counts": {
@@ -108,8 +108,8 @@
     "08:00": 5774,
     "09:00": 5318,
     "10:00": 6452,
-    "11:00": 6527,
-    "12:00": 4829,
+    "11:00": 6528,
+    "12:00": 5074,
     "13:00": 4944,
     "14:00": 4657,
     "15:00": 4306,
