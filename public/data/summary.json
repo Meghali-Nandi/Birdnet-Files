@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-12-02T07:00:01",
+  "generated_at": "2026-12-02T08:00:01",
   "export_days": 365,
-  "total_detections": 89730,
+  "total_detections": 90031,
   "unique_species": 133,
-  "average_confidence": 0.888,
+  "average_confidence": 0.8879,
   "classes": {
     "Amphibian": 22,
-    "Bird": 81791,
-    "Insect": 6573,
+    "Bird": 82082,
+    "Insect": 6582,
     "Mammal": 19,
-    "Unknown": 1325
+    "Unknown": 1326
   },
   "devices": {
-    "birdnetpi-b687": 89730
+    "birdnetpi-b687": 90031
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 15190
+      "count": 15218
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 12534
+      "count": 12639
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9287
+      "count": 9292
     },
     {
       "species": "Brown Gerygone",
-      "count": 8270
+      "count": 8331
+    },
+    {
+      "species": "Willie Wagtail",
+      "count": 6638
     },
     {
       "species": "Australasian Figbird",
       "count": 6637
     },
     {
-      "species": "Willie Wagtail",
-      "count": 6634
-    },
-    {
       "species": "White-throated Treecreeper",
-      "count": 5430
+      "count": 5436
     },
     {
       "species": "Sacred Kingfisher",
@@ -53,15 +53,15 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2517
+      "count": 2530
+    },
+    {
+      "species": "Grey Shrikethrush",
+      "count": 1437
     },
     {
       "species": "Black Prince",
       "count": 1421
-    },
-    {
-      "species": "Grey Shrikethrush",
-      "count": 1414
     },
     {
       "species": "Wonga Pigeon",
@@ -77,23 +77,23 @@
     },
     {
       "species": "Paperbark Cicada",
-      "count": 962
+      "count": 971
     },
     {
       "species": "Grey Fantail",
-      "count": 958
+      "count": 961
     },
     {
       "species": "Noisy Friarbird",
-      "count": 758
+      "count": 759
     },
     {
       "species": "White-throated Gerygone",
-      "count": 605
+      "count": 606
     },
     {
       "species": "Rufous Whistler",
-      "count": 532
+      "count": 535
     }
   ],
   "hourly_counts": {
@@ -104,7 +104,7 @@
     "04:00": 1213,
     "05:00": 7098,
     "06:00": 6596,
-    "07:00": 6218,
+    "07:00": 6519,
     "08:00": 5774,
     "09:00": 5318,
     "10:00": 6452,
