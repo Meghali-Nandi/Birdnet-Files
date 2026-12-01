@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-01T19:00:03",
+  "generated_at": "2026-12-01T20:00:10",
   "export_days": 365,
-  "total_detections": 88445,
+  "total_detections": 88753,
   "unique_species": 133,
   "average_confidence": 0.888,
   "classes": {
     "Amphibian": 22,
-    "Bird": 80776,
-    "Insect": 6305,
+    "Bird": 81075,
+    "Insect": 6314,
     "Mammal": 19,
     "Unknown": 1323
   },
   "devices": {
-    "birdnetpi-b687": 88445
+    "birdnetpi-b687": 88753
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 15095
+      "count": 15103
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 12122
+      "count": 12288
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9277
+      "count": 9279
     },
     {
       "species": "Brown Gerygone",
-      "count": 8214
+      "count": 8267
     },
     {
       "species": "Willie Wagtail",
-      "count": 6561
+      "count": 6602
     },
     {
       "species": "Australasian Figbird",
-      "count": 6470
+      "count": 6481
     },
     {
       "species": "White-throated Treecreeper",
@@ -53,7 +53,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2489
+      "count": 2491
     },
     {
       "species": "Black Prince",
@@ -61,7 +61,7 @@
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1391
+      "count": 1392
     },
     {
       "species": "Wonga Pigeon",
@@ -73,15 +73,15 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 965
+      "count": 970
     },
     {
       "species": "Grey Fantail",
-      "count": 953
+      "count": 957
     },
     {
       "species": "Paperbark Cicada",
-      "count": 942
+      "count": 951
     },
     {
       "species": "Noisy Friarbird",
@@ -93,7 +93,7 @@
     },
     {
       "species": "Rufous Whistler",
-      "count": 518
+      "count": 522
     }
   ],
   "hourly_counts": {
@@ -115,8 +115,8 @@
     "15:00": 4618,
     "16:00": 4814,
     "17:00": 5671,
-    "18:00": 5859,
-    "19:00": 5188,
+    "18:00": 5860,
+    "19:00": 5495,
     "20:00": 2092,
     "21:00": 71,
     "22:00": 69,
