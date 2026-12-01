@@ -86011,3 +86011,311 @@ ts,device,class,species,confidence
 2026-12-01T09:59:21,birdnetpi-b687,Bird,Silvereye,0.9253
 2026-12-01T09:59:27,birdnetpi-b687,Bird,Sacred Kingfisher,0.9279
 2026-12-01T09:59:42,birdnetpi-b687,Bird,Sacred Kingfisher,0.9728
+2026-12-01T09:59:45,birdnetpi-b687,Bird,Sacred Kingfisher,0.9948
+2026-12-01T10:00:03,birdnetpi-b687,Bird,Sacred Kingfisher,0.977
+2026-12-01T10:00:06,birdnetpi-b687,Bird,Sacred Kingfisher,0.9909
+2026-12-01T10:00:12,birdnetpi-b687,Bird,Sacred Kingfisher,0.8845
+2026-12-01T10:00:26,birdnetpi-b687,Bird,Sacred Kingfisher,0.9658
+2026-12-01T10:00:29,birdnetpi-b687,Bird,Sacred Kingfisher,0.9871
+2026-12-01T10:00:32,birdnetpi-b687,Bird,Sacred Kingfisher,0.9326
+2026-12-01T10:00:41,birdnetpi-b687,Bird,Sacred Kingfisher,0.7607
+2026-12-01T10:00:44,birdnetpi-b687,Bird,Sacred Kingfisher,0.8184
+2026-12-01T10:00:50,birdnetpi-b687,Bird,Sacred Kingfisher,0.8662
+2026-12-01T10:00:57,birdnetpi-b687,Bird,Sacred Kingfisher,0.9571
+2026-12-01T10:01:12,birdnetpi-b687,Bird,Sacred Kingfisher,0.9487
+2026-12-01T10:02:50,birdnetpi-b687,Bird,Eastern Whipbird,0.945
+2026-12-01T10:03:05,birdnetpi-b687,Bird,Eastern Whipbird,0.9179
+2026-12-01T10:03:20,birdnetpi-b687,Bird,Brown Gerygone,0.7427
+2026-12-01T10:03:23,birdnetpi-b687,Bird,Brown Gerygone,0.9749
+2026-12-01T10:03:26,birdnetpi-b687,Bird,Eastern Whipbird,0.9039
+2026-12-01T10:03:47,birdnetpi-b687,Bird,Brown Gerygone,0.875
+2026-12-01T10:03:59,birdnetpi-b687,Bird,Sacred Kingfisher,0.9993
+2026-12-01T10:04:02,birdnetpi-b687,Bird,Sacred Kingfisher,0.9989
+2026-12-01T10:04:05,birdnetpi-b687,Bird,Sacred Kingfisher,0.9646
+2026-12-01T10:04:08,birdnetpi-b687,Bird,Sacred Kingfisher,0.9765
+2026-12-01T10:04:20,birdnetpi-b687,Bird,Sacred Kingfisher,0.989
+2026-12-01T10:04:23,birdnetpi-b687,Bird,Sacred Kingfisher,0.9987
+2026-12-01T10:04:26,birdnetpi-b687,Bird,Sacred Kingfisher,0.9948
+2026-12-01T10:04:32,birdnetpi-b687,Bird,Sacred Kingfisher,0.9692
+2026-12-01T10:04:35,birdnetpi-b687,Bird,Sacred Kingfisher,0.9019
+2026-12-01T10:04:38,birdnetpi-b687,Bird,Sacred Kingfisher,0.9049
+2026-12-01T10:04:53,birdnetpi-b687,Bird,Brown Gerygone,0.9863
+2026-12-01T10:04:56,birdnetpi-b687,Bird,Eastern Whipbird,0.7912
+2026-12-01T10:05:05,birdnetpi-b687,Bird,Brown Gerygone,0.9325
+2026-12-01T10:05:14,birdnetpi-b687,Bird,Brown Gerygone,0.9746
+2026-12-01T10:05:26,birdnetpi-b687,Bird,Lewin's Honeyeater,0.8478
+2026-12-01T10:06:18,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8153
+2026-12-01T10:07:03,birdnetpi-b687,Bird,Australasian Figbird,0.9819
+2026-12-01T10:07:21,birdnetpi-b687,Bird,Olive-backed Oriole,0.9662
+2026-12-01T10:07:27,birdnetpi-b687,Bird,Eastern Whipbird,0.789
+2026-12-01T10:07:30,birdnetpi-b687,Bird,Olive-backed Oriole,0.9108
+2026-12-01T10:07:36,birdnetpi-b687,Bird,Olive-backed Oriole,0.9464
+2026-12-01T10:08:04,birdnetpi-b687,Bird,Olive-backed Oriole,0.9798
+2026-12-01T10:08:10,birdnetpi-b687,Bird,Australasian Figbird,0.9434
+2026-12-01T10:08:16,birdnetpi-b687,Bird,Brown Gerygone,0.923
+2026-12-01T10:08:29,birdnetpi-b687,Bird,Olive-backed Oriole,0.9962
+2026-12-01T10:08:35,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8331
+2026-12-01T10:08:38,birdnetpi-b687,Bird,Brown Gerygone,0.7254
+2026-12-01T10:08:50,birdnetpi-b687,Bird,Olive-backed Oriole,0.8993
+2026-12-01T10:08:53,birdnetpi-b687,Bird,Australasian Figbird,0.7898
+2026-12-01T10:09:11,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9625
+2026-12-01T10:09:17,birdnetpi-b687,Bird,Olive-backed Oriole,0.7539
+2026-12-01T10:09:29,birdnetpi-b687,Bird,Olive-backed Oriole,0.9913
+2026-12-01T10:09:35,birdnetpi-b687,Unknown,Large-billed Scrubwren,0.7033
+2026-12-01T10:10:07,birdnetpi-b687,Bird,Brown Gerygone,0.8947
+2026-12-01T10:10:22,birdnetpi-b687,Bird,Brown Gerygone,0.8242
+2026-12-01T10:10:25,birdnetpi-b687,Bird,Olive-backed Oriole,0.9967
+2026-12-01T10:10:31,birdnetpi-b687,Bird,Brown Gerygone,0.7365
+2026-12-01T10:10:47,birdnetpi-b687,Bird,Olive-backed Oriole,0.9831
+2026-12-01T10:10:56,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7219
+2026-12-01T10:11:02,birdnetpi-b687,Bird,Grey Fantail,0.8263
+2026-12-01T10:11:05,birdnetpi-b687,Bird,Olive-backed Oriole,0.9895
+2026-12-01T10:11:26,birdnetpi-b687,Bird,Olive-backed Oriole,0.9144
+2026-12-01T10:11:29,birdnetpi-b687,Bird,Olive-backed Oriole,0.7966
+2026-12-01T10:11:41,birdnetpi-b687,Bird,Grey Fantail,0.7275
+2026-12-01T10:11:47,birdnetpi-b687,Bird,Grey Fantail,0.9017
+2026-12-01T10:11:53,birdnetpi-b687,Bird,Grey Fantail,0.9631
+2026-12-01T10:11:56,birdnetpi-b687,Bird,Grey Fantail,0.7658
+2026-12-01T10:11:59,birdnetpi-b687,Bird,Grey Fantail,0.9096
+2026-12-01T10:12:08,birdnetpi-b687,Bird,Grey Fantail,0.7861
+2026-12-01T10:12:11,birdnetpi-b687,Bird,White-throated Treecreeper,0.867
+2026-12-01T10:12:29,birdnetpi-b687,Bird,Grey Fantail,0.941
+2026-12-01T10:12:41,birdnetpi-b687,Bird,Grey Fantail,0.838
+2026-12-01T10:12:56,birdnetpi-b687,Bird,Grey Fantail,0.8131
+2026-12-01T10:13:02,birdnetpi-b687,Bird,Grey Fantail,0.828
+2026-12-01T10:13:08,birdnetpi-b687,Bird,Olive-backed Oriole,0.9739
+2026-12-01T10:13:14,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9112
+2026-12-01T10:13:21,birdnetpi-b687,Bird,Scarlet Honeyeater,0.911
+2026-12-01T10:13:30,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8614
+2026-12-01T10:13:36,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8505
+2026-12-01T10:13:39,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8745
+2026-12-01T10:13:45,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7392
+2026-12-01T10:14:12,birdnetpi-b687,Bird,Grey Fantail,0.8258
+2026-12-01T10:14:22,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7449
+2026-12-01T10:14:40,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7482
+2026-12-01T10:16:47,birdnetpi-b687,Bird,Laughing Kookaburra,0.9982
+2026-12-01T10:16:50,birdnetpi-b687,Bird,Laughing Kookaburra,0.934
+2026-12-01T10:17:41,birdnetpi-b687,Bird,Brown Gerygone,0.9992
+2026-12-01T10:17:44,birdnetpi-b687,Bird,Brown Gerygone,0.7684
+2026-12-01T10:17:56,birdnetpi-b687,Bird,Brown Gerygone,0.9822
+2026-12-01T10:18:09,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8182
+2026-12-01T10:18:24,birdnetpi-b687,Bird,Australasian Figbird,0.9369
+2026-12-01T10:18:27,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9568
+2026-12-01T10:18:33,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7607
+2026-12-01T10:20:13,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7948
+2026-12-01T10:20:29,birdnetpi-b687,Bird,Australasian Figbird,0.9205
+2026-12-01T10:20:47,birdnetpi-b687,Bird,Australasian Figbird,0.7345
+2026-12-01T10:21:02,birdnetpi-b687,Bird,Olive-backed Oriole,0.7593
+2026-12-01T10:21:08,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8099
+2026-12-01T10:21:20,birdnetpi-b687,Bird,Olive-backed Oriole,0.9743
+2026-12-01T10:21:26,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9342
+2026-12-01T10:21:32,birdnetpi-b687,Bird,Silvereye,0.8185
+2026-12-01T10:21:38,birdnetpi-b687,Bird,Olive-backed Oriole,0.9231
+2026-12-01T10:21:41,birdnetpi-b687,Bird,Silvereye,0.713
+2026-12-01T10:21:53,birdnetpi-b687,Bird,Olive-backed Oriole,0.9808
+2026-12-01T10:22:05,birdnetpi-b687,Bird,Olive-backed Oriole,0.9774
+2026-12-01T10:22:14,birdnetpi-b687,Bird,Willie Wagtail,0.8714
+2026-12-01T10:22:17,birdnetpi-b687,Bird,Willie Wagtail,0.9829
+2026-12-01T10:22:20,birdnetpi-b687,Bird,Olive-backed Oriole,0.8022
+2026-12-01T10:22:26,birdnetpi-b687,Bird,Olive-backed Oriole,0.9446
+2026-12-01T10:22:35,birdnetpi-b687,Bird,Willie Wagtail,0.9392
+2026-12-01T10:22:38,birdnetpi-b687,Bird,Willie Wagtail,0.9542
+2026-12-01T10:22:41,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7633
+2026-12-01T10:22:44,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9559
+2026-12-01T10:22:47,birdnetpi-b687,Bird,Olive-backed Oriole,0.8481
+2026-12-01T10:22:50,birdnetpi-b687,Bird,Willie Wagtail,0.9992
+2026-12-01T10:22:53,birdnetpi-b687,Bird,Willie Wagtail,0.735
+2026-12-01T10:23:41,birdnetpi-b687,Bird,Willie Wagtail,0.9841
+2026-12-01T10:23:44,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8034
+2026-12-01T10:24:05,birdnetpi-b687,Bird,Willie Wagtail,0.9138
+2026-12-01T10:24:23,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9575
+2026-12-01T10:24:35,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9775
+2026-12-01T10:24:41,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9319
+2026-12-01T10:25:05,birdnetpi-b687,Bird,Willie Wagtail,0.9948
+2026-12-01T10:25:10,birdnetpi-b687,Bird,Willie Wagtail,0.8364
+2026-12-01T10:25:19,birdnetpi-b687,Bird,Willie Wagtail,0.8297
+2026-12-01T10:25:25,birdnetpi-b687,Bird,Willie Wagtail,0.9614
+2026-12-01T10:25:34,birdnetpi-b687,Bird,Australasian Figbird,0.9964
+2026-12-01T10:25:37,birdnetpi-b687,Bird,Willie Wagtail,0.9982
+2026-12-01T10:25:55,birdnetpi-b687,Bird,Willie Wagtail,0.7243
+2026-12-01T10:26:14,birdnetpi-b687,Bird,White-throated Treecreeper,0.948
+2026-12-01T10:26:17,birdnetpi-b687,Bird,Willie Wagtail,0.9817
+2026-12-01T10:26:20,birdnetpi-b687,Bird,Willie Wagtail,0.8451
+2026-12-01T10:26:26,birdnetpi-b687,Bird,Willie Wagtail,0.7492
+2026-12-01T10:26:29,birdnetpi-b687,Bird,White-throated Treecreeper,0.9876
+2026-12-01T10:26:32,birdnetpi-b687,Bird,White-throated Treecreeper,0.9618
+2026-12-01T10:26:35,birdnetpi-b687,Bird,Willie Wagtail,0.7717
+2026-12-01T10:26:44,birdnetpi-b687,Bird,White-throated Treecreeper,0.9875
+2026-12-01T10:26:47,birdnetpi-b687,Bird,White-throated Treecreeper,0.9668
+2026-12-01T10:26:50,birdnetpi-b687,Bird,Olive-backed Oriole,0.9878
+2026-12-01T10:26:53,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7055
+2026-12-01T10:26:56,birdnetpi-b687,Bird,Olive-backed Oriole,0.87
+2026-12-01T10:27:02,birdnetpi-b687,Bird,White-throated Treecreeper,0.9844
+2026-12-01T10:27:05,birdnetpi-b687,Bird,Willie Wagtail,0.9821
+2026-12-01T10:27:25,birdnetpi-b687,Bird,Willie Wagtail,0.9995
+2026-12-01T10:27:28,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8685
+2026-12-01T10:27:31,birdnetpi-b687,Bird,Willie Wagtail,0.9983
+2026-12-01T10:27:34,birdnetpi-b687,Bird,Willie Wagtail,0.9538
+2026-12-01T10:27:43,birdnetpi-b687,Bird,Olive-backed Oriole,0.7235
+2026-12-01T10:28:04,birdnetpi-b687,Bird,Willie Wagtail,0.9768
+2026-12-01T10:28:07,birdnetpi-b687,Bird,Willie Wagtail,0.9919
+2026-12-01T10:28:10,birdnetpi-b687,Bird,Willie Wagtail,0.9983
+2026-12-01T10:28:13,birdnetpi-b687,Bird,Willie Wagtail,0.7935
+2026-12-01T10:28:16,birdnetpi-b687,Bird,Scarlet Honeyeater,0.781
+2026-12-01T10:28:19,birdnetpi-b687,Bird,Willie Wagtail,0.9985
+2026-12-01T10:28:28,birdnetpi-b687,Bird,Willie Wagtail,0.9248
+2026-12-01T10:28:44,birdnetpi-b687,Bird,White-throated Treecreeper,0.9041
+2026-12-01T10:28:59,birdnetpi-b687,Bird,White-throated Treecreeper,0.9696
+2026-12-01T10:29:26,birdnetpi-b687,Bird,White-throated Treecreeper,0.7942
+2026-12-01T10:29:29,birdnetpi-b687,Bird,White-throated Treecreeper,0.9834
+2026-12-01T10:29:32,birdnetpi-b687,Bird,Olive-backed Oriole,0.9933
+2026-12-01T10:30:15,birdnetpi-b687,Bird,White-throated Treecreeper,0.9957
+2026-12-01T10:30:18,birdnetpi-b687,Bird,White-throated Treecreeper,0.988
+2026-12-01T10:30:55,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7787
+2026-12-01T10:31:01,birdnetpi-b687,Bird,White-throated Treecreeper,0.9692
+2026-12-01T10:31:40,birdnetpi-b687,Bird,Australasian Figbird,0.9258
+2026-12-01T10:31:43,birdnetpi-b687,Bird,White-throated Treecreeper,0.987
+2026-12-01T10:32:11,birdnetpi-b687,Bird,Grey Shrikethrush,0.7394
+2026-12-01T10:32:14,birdnetpi-b687,Bird,Australasian Figbird,0.839
+2026-12-01T10:32:17,birdnetpi-b687,Bird,White-throated Treecreeper,0.7674
+2026-12-01T10:32:20,birdnetpi-b687,Bird,White-throated Treecreeper,0.7627
+2026-12-01T10:32:26,birdnetpi-b687,Bird,Scarlet Honeyeater,0.753
+2026-12-01T10:32:29,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8093
+2026-12-01T10:32:38,birdnetpi-b687,Bird,Olive-backed Oriole,0.9665
+2026-12-01T10:33:09,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9216
+2026-12-01T10:33:15,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9801
+2026-12-01T10:33:21,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8195
+2026-12-01T10:33:30,birdnetpi-b687,Bird,Brown Gerygone,0.8471
+2026-12-01T10:33:50,birdnetpi-b687,Bird,Olive-backed Oriole,0.7089
+2026-12-01T10:33:56,birdnetpi-b687,Bird,Brown Gerygone,0.9924
+2026-12-01T10:33:59,birdnetpi-b687,Bird,Brown Gerygone,0.9871
+2026-12-01T10:34:02,birdnetpi-b687,Bird,Brown Gerygone,0.7897
+2026-12-01T10:34:14,birdnetpi-b687,Bird,Brown Gerygone,0.9671
+2026-12-01T10:34:17,birdnetpi-b687,Bird,Brown Gerygone,0.83
+2026-12-01T10:34:35,birdnetpi-b687,Bird,White-throated Treecreeper,0.9441
+2026-12-01T10:34:44,birdnetpi-b687,Bird,Black-faced Monarch,0.9661
+2026-12-01T10:34:47,birdnetpi-b687,Bird,Black-faced Monarch,0.7762
+2026-12-01T10:34:51,birdnetpi-b687,Bird,White-throated Treecreeper,0.973
+2026-12-01T10:34:57,birdnetpi-b687,Bird,White-throated Treecreeper,0.7209
+2026-12-01T10:35:06,birdnetpi-b687,Bird,Willie Wagtail,0.9041
+2026-12-01T10:35:09,birdnetpi-b687,Bird,White-throated Treecreeper,0.7942
+2026-12-01T10:35:33,birdnetpi-b687,Bird,Black-faced Monarch,0.9902
+2026-12-01T10:35:42,birdnetpi-b687,Bird,Grey Fantail,0.9339
+2026-12-01T10:35:57,birdnetpi-b687,Bird,Willie Wagtail,0.9994
+2026-12-01T10:36:03,birdnetpi-b687,Bird,Brown Gerygone,0.9332
+2026-12-01T10:36:09,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7965
+2026-12-01T10:36:21,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7069
+2026-12-01T10:36:27,birdnetpi-b687,Bird,Scarlet Honeyeater,0.772
+2026-12-01T10:37:59,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9214
+2026-12-01T10:38:23,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8482
+2026-12-01T10:38:26,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9397
+2026-12-01T10:38:41,birdnetpi-b687,Bird,Black-faced Monarch,0.9889
+2026-12-01T10:38:44,birdnetpi-b687,Bird,Willie Wagtail,0.9777
+2026-12-01T10:39:02,birdnetpi-b687,Bird,Sacred Kingfisher,0.9351
+2026-12-01T10:39:05,birdnetpi-b687,Bird,Sacred Kingfisher,0.9291
+2026-12-01T10:39:08,birdnetpi-b687,Bird,Willie Wagtail,0.9764
+2026-12-01T10:39:24,birdnetpi-b687,Bird,Willie Wagtail,0.8565
+2026-12-01T10:39:27,birdnetpi-b687,Bird,Sacred Kingfisher,0.8568
+2026-12-01T10:39:36,birdnetpi-b687,Bird,Sacred Kingfisher,0.9208
+2026-12-01T10:39:39,birdnetpi-b687,Bird,Sacred Kingfisher,0.9816
+2026-12-01T10:39:42,birdnetpi-b687,Bird,Sacred Kingfisher,0.7697
+2026-12-01T10:39:57,birdnetpi-b687,Bird,Sacred Kingfisher,0.7377
+2026-12-01T10:40:26,birdnetpi-b687,Bird,Sacred Kingfisher,0.9841
+2026-12-01T10:40:29,birdnetpi-b687,Bird,Sacred Kingfisher,0.9227
+2026-12-01T10:40:35,birdnetpi-b687,Bird,Sacred Kingfisher,0.9933
+2026-12-01T10:40:41,birdnetpi-b687,Bird,Olive-backed Oriole,0.8232
+2026-12-01T10:40:41,birdnetpi-b687,Bird,Sacred Kingfisher,0.8924
+2026-12-01T10:40:44,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7942
+2026-12-01T10:41:14,birdnetpi-b687,Bird,Sacred Kingfisher,0.9673
+2026-12-01T10:41:20,birdnetpi-b687,Bird,Sacred Kingfisher,0.9515
+2026-12-01T10:41:23,birdnetpi-b687,Bird,Sacred Kingfisher,0.982
+2026-12-01T10:41:29,birdnetpi-b687,Bird,Sacred Kingfisher,0.9701
+2026-12-01T10:41:43,birdnetpi-b687,Bird,White-throated Treecreeper,0.9482
+2026-12-01T10:41:46,birdnetpi-b687,Bird,White-throated Treecreeper,0.8365
+2026-12-01T10:41:58,birdnetpi-b687,Bird,Sacred Kingfisher,0.9568
+2026-12-01T10:42:04,birdnetpi-b687,Bird,Sacred Kingfisher,0.9947
+2026-12-01T10:42:13,birdnetpi-b687,Bird,White-throated Treecreeper,0.8759
+2026-12-01T10:42:22,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8812
+2026-12-01T10:42:25,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8328
+2026-12-01T10:42:28,birdnetpi-b687,Bird,White-throated Treecreeper,0.8082
+2026-12-01T10:42:28,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9281
+2026-12-01T10:42:40,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9833
+2026-12-01T10:42:43,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9216
+2026-12-01T10:42:43,birdnetpi-b687,Bird,White-throated Treecreeper,0.9407
+2026-12-01T10:42:46,birdnetpi-b687,Bird,White-throated Treecreeper,0.7281
+2026-12-01T10:42:46,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9689
+2026-12-01T10:42:49,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8352
+2026-12-01T10:42:52,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9348
+2026-12-01T10:42:55,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9162
+2026-12-01T10:42:58,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7208
+2026-12-01T10:43:01,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8322
+2026-12-01T10:43:07,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8483
+2026-12-01T10:43:16,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8984
+2026-12-01T10:43:16,birdnetpi-b687,Bird,White-throated Treecreeper,0.9403
+2026-12-01T10:43:19,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8609
+2026-12-01T10:43:19,birdnetpi-b687,Bird,White-throated Treecreeper,0.8619
+2026-12-01T10:43:25,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9346
+2026-12-01T10:43:28,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9087
+2026-12-01T10:43:31,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8344
+2026-12-01T10:44:14,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8849
+2026-12-01T10:44:17,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9409
+2026-12-01T10:44:20,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9232
+2026-12-01T10:44:26,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8703
+2026-12-01T10:44:29,birdnetpi-b687,Bird,Eastern Yellow Robin,0.969
+2026-12-01T10:44:32,birdnetpi-b687,Bird,Eastern Yellow Robin,0.956
+2026-12-01T10:44:35,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9328
+2026-12-01T10:44:41,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7137
+2026-12-01T10:44:44,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8509
+2026-12-01T10:44:47,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8323
+2026-12-01T10:44:53,birdnetpi-b687,Bird,Eastern Yellow Robin,0.766
+2026-12-01T10:44:56,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7089
+2026-12-01T10:45:42,birdnetpi-b687,Bird,Sacred Kingfisher,0.9817
+2026-12-01T10:45:48,birdnetpi-b687,Bird,Sacred Kingfisher,0.9023
+2026-12-01T10:46:09,birdnetpi-b687,Bird,Sacred Kingfisher,0.8429
+2026-12-01T10:46:24,birdnetpi-b687,Insect,Black Prince,0.7376
+2026-12-01T10:47:56,birdnetpi-b687,Bird,Sacred Kingfisher,0.9888
+2026-12-01T10:48:08,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7529
+2026-12-01T10:48:48,birdnetpi-b687,Bird,Lewin's Honeyeater,0.7616
+2026-12-01T10:48:51,birdnetpi-b687,Insect,Black Prince,0.7243
+2026-12-01T10:49:00,birdnetpi-b687,Insect,Black Prince,0.7881
+2026-12-01T10:49:15,birdnetpi-b687,Bird,Lewin's Honeyeater,0.7043
+2026-12-01T10:49:21,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7892
+2026-12-01T10:49:24,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7389
+2026-12-01T10:49:27,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9727
+2026-12-01T10:49:36,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9292
+2026-12-01T10:49:56,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9762
+2026-12-01T10:49:59,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7762
+2026-12-01T10:50:05,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7259
+2026-12-01T10:50:11,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7811
+2026-12-01T10:50:14,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7706
+2026-12-01T10:50:20,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8592
+2026-12-01T10:50:30,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7466
+2026-12-01T10:50:33,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9546
+2026-12-01T10:50:36,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8945
+2026-12-01T10:50:42,birdnetpi-b687,Bird,White-throated Gerygone,0.7126
+2026-12-01T10:50:42,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9631
+2026-12-01T10:50:48,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7221
+2026-12-01T10:51:09,birdnetpi-b687,Bird,Olive-backed Oriole,0.972
+2026-12-01T10:52:08,birdnetpi-b687,Bird,White-throated Treecreeper,0.9538
+2026-12-01T10:52:11,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9865
+2026-12-01T10:52:26,birdnetpi-b687,Bird,Olive-backed Oriole,0.9753
+2026-12-01T10:52:57,birdnetpi-b687,Bird,Australasian Figbird,0.9269
+2026-12-01T10:54:40,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8621
+2026-12-01T10:54:58,birdnetpi-b687,Bird,White-throated Treecreeper,0.7466
+2026-12-01T10:56:07,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8271
+2026-12-01T10:56:19,birdnetpi-b687,Bird,Olive-backed Oriole,0.7609
+2026-12-01T10:56:22,birdnetpi-b687,Bird,Olive-backed Oriole,0.7623
+2026-12-01T10:56:53,birdnetpi-b687,Bird,Brown Gerygone,0.9624
+2026-12-01T10:57:23,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9862
+2026-12-01T10:57:29,birdnetpi-b687,Bird,Scarlet Honeyeater,0.702
+2026-12-01T10:57:35,birdnetpi-b687,Bird,Lewin's Honeyeater,0.9793
+2026-12-01T10:57:47,birdnetpi-b687,Bird,White-throated Treecreeper,0.9294
+2026-12-01T10:58:17,birdnetpi-b687,Bird,Olive-backed Oriole,0.918
+2026-12-01T10:58:26,birdnetpi-b687,Bird,Scarlet Honeyeater,0.763
+2026-12-01T10:58:41,birdnetpi-b687,Bird,Black-faced Monarch,0.8393
+2026-12-01T10:58:45,birdnetpi-b687,Bird,Olive-backed Oriole,0.8584
+2026-12-01T10:59:00,birdnetpi-b687,Bird,Olive-backed Oriole,0.7961
+2026-12-01T10:59:09,birdnetpi-b687,Bird,White-throated Treecreeper,0.9949
+2026-12-01T10:59:15,birdnetpi-b687,Bird,Olive-backed Oriole,0.9973
+2026-12-01T10:59:30,birdnetpi-b687,Bird,Brown Gerygone,0.8662
+2026-12-01T10:59:33,birdnetpi-b687,Bird,Olive-backed Oriole,0.8647
