@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-02T05:00:02",
+  "generated_at": "2026-12-02T06:00:02",
   "export_days": 365,
-  "total_detections": 89059,
+  "total_detections": 89428,
   "unique_species": 133,
-  "average_confidence": 0.8881,
+  "average_confidence": 0.888,
   "classes": {
     "Amphibian": 22,
-    "Bird": 81133,
+    "Bird": 81501,
     "Insect": 6562,
     "Mammal": 19,
-    "Unknown": 1323
+    "Unknown": 1324
   },
   "devices": {
-    "birdnetpi-b687": 89059
+    "birdnetpi-b687": 89428
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 15103
+      "count": 15142
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 12297
+      "count": 12409
     },
     {
       "species": "Eastern Yellow Robin",
@@ -29,23 +29,23 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 8267
+      "count": 8269
+    },
+    {
+      "species": "Australasian Figbird",
+      "count": 6633
     },
     {
       "species": "Willie Wagtail",
       "count": 6621
     },
     {
-      "species": "Australasian Figbird",
-      "count": 6493
-    },
-    {
       "species": "White-throated Treecreeper",
-      "count": 5388
+      "count": 5414
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 4999
+      "count": 5005
     },
     {
       "species": "Green Grocer",
@@ -53,7 +53,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2491
+      "count": 2503
     },
     {
       "species": "Black Prince",
@@ -61,7 +61,7 @@
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1392
+      "count": 1396
     },
     {
       "species": "Wonga Pigeon",
@@ -85,11 +85,11 @@
     },
     {
       "species": "Noisy Friarbird",
-      "count": 732
+      "count": 745
     },
     {
       "species": "White-throated Gerygone",
-      "count": 596
+      "count": 602
     },
     {
       "species": "Rufous Whistler",
@@ -102,7 +102,7 @@
     "02:00": 131,
     "03:00": 26,
     "04:00": 1213,
-    "05:00": 6725,
+    "05:00": 7094,
     "06:00": 6298,
     "07:00": 6218,
     "08:00": 5774,
