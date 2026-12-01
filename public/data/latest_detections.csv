@@ -89000,3 +89000,61 @@ ts,device,class,species,confidence
 2026-12-01T20:20:08,birdnetpi-b687,Insect,Green Grocer,0.8411
 2026-12-01T20:20:14,birdnetpi-b687,Insect,Green Grocer,0.7437
 2026-12-01T20:20:17,birdnetpi-b687,Insect,Green Grocer,0.7969
+2026-12-02T04:26:47,birdnetpi-b687,Bird,Masked Lapwing,0.9944
+2026-12-02T04:26:50,birdnetpi-b687,Bird,Masked Lapwing,0.8293
+2026-12-02T04:26:56,birdnetpi-b687,Bird,Masked Lapwing,0.7889
+2026-12-02T04:28:25,birdnetpi-b687,Bird,Masked Lapwing,0.9262
+2026-12-02T04:28:28,birdnetpi-b687,Bird,Masked Lapwing,0.9911
+2026-12-02T04:30:30,birdnetpi-b687,Bird,Masked Lapwing,0.9984
+2026-12-02T04:30:33,birdnetpi-b687,Bird,Masked Lapwing,0.9998
+2026-12-02T04:30:36,birdnetpi-b687,Bird,Masked Lapwing,0.8912
+2026-12-02T04:47:07,birdnetpi-b687,Bird,Willie Wagtail,0.8457
+2026-12-02T04:47:13,birdnetpi-b687,Bird,Black-faced Monarch,0.7378
+2026-12-02T04:47:16,birdnetpi-b687,Bird,Willie Wagtail,0.9951
+2026-12-02T04:47:25,birdnetpi-b687,Bird,Willie Wagtail,0.9013
+2026-12-02T04:47:37,birdnetpi-b687,Bird,Willie Wagtail,0.9818
+2026-12-02T04:48:37,birdnetpi-b687,Bird,Willie Wagtail,0.9935
+2026-12-02T04:49:55,birdnetpi-b687,Bird,Willie Wagtail,0.9866
+2026-12-02T04:50:16,birdnetpi-b687,Bird,Willie Wagtail,0.7861
+2026-12-02T04:50:25,birdnetpi-b687,Bird,Laughing Kookaburra,0.7406
+2026-12-02T04:50:28,birdnetpi-b687,Bird,Laughing Kookaburra,0.8716
+2026-12-02T04:50:40,birdnetpi-b687,Bird,Willie Wagtail,0.9196
+2026-12-02T04:51:00,birdnetpi-b687,Bird,Willie Wagtail,0.7295
+2026-12-02T04:51:09,birdnetpi-b687,Bird,Willie Wagtail,0.96
+2026-12-02T04:51:17,birdnetpi-b687,Bird,Willie Wagtail,0.9728
+2026-12-02T04:51:26,birdnetpi-b687,Bird,Australasian Figbird,0.7088
+2026-12-02T04:51:29,birdnetpi-b687,Bird,Willie Wagtail,0.7454
+2026-12-02T04:52:23,birdnetpi-b687,Bird,Australasian Figbird,0.8208
+2026-12-02T04:52:29,birdnetpi-b687,Bird,Australasian Figbird,0.7794
+2026-12-02T04:53:38,birdnetpi-b687,Bird,Willie Wagtail,0.9087
+2026-12-02T04:53:41,birdnetpi-b687,Bird,Australasian Figbird,0.8474
+2026-12-02T04:53:47,birdnetpi-b687,Bird,Australasian Figbird,0.7392
+2026-12-02T04:53:53,birdnetpi-b687,Bird,Australasian Figbird,0.8522
+2026-12-02T04:53:56,birdnetpi-b687,Bird,Willie Wagtail,0.8809
+2026-12-02T04:53:59,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7804
+2026-12-02T04:53:59,birdnetpi-b687,Bird,Australasian Figbird,0.8016
+2026-12-02T04:54:02,birdnetpi-b687,Bird,Australasian Figbird,0.747
+2026-12-02T04:54:08,birdnetpi-b687,Bird,Australasian Figbird,0.8189
+2026-12-02T04:54:11,birdnetpi-b687,Bird,Australasian Figbird,0.7897
+2026-12-02T04:54:14,birdnetpi-b687,Bird,Willie Wagtail,0.951
+2026-12-02T04:54:17,birdnetpi-b687,Bird,Australasian Figbird,0.7685
+2026-12-02T04:54:29,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7404
+2026-12-02T04:54:45,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9011
+2026-12-02T04:55:30,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8407
+2026-12-02T04:55:39,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8648
+2026-12-02T04:56:06,birdnetpi-b687,Bird,Willie Wagtail,0.8391
+2026-12-02T04:56:21,birdnetpi-b687,Bird,Willie Wagtail,0.8146
+2026-12-02T04:56:27,birdnetpi-b687,Bird,Willie Wagtail,0.9232
+2026-12-02T04:56:56,birdnetpi-b687,Bird,Willie Wagtail,0.8405
+2026-12-02T04:56:59,birdnetpi-b687,Bird,Australasian Figbird,0.7705
+2026-12-02T04:56:59,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8982
+2026-12-02T04:58:00,birdnetpi-b687,Bird,Eastern Yellow Robin,0.815
+2026-12-02T04:58:06,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8029
+2026-12-02T04:58:27,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7738
+2026-12-02T04:58:36,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7547
+2026-12-02T04:58:42,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9501
+2026-12-02T04:58:48,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9178
+2026-12-02T04:58:57,birdnetpi-b687,Bird,Scarlet Honeyeater,0.863
+2026-12-02T04:59:24,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9081
+2026-12-02T04:59:42,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8141
+2026-12-02T04:59:48,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7128

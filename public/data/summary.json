@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-02T04:00:01",
+  "generated_at": "2026-12-02T05:00:02",
   "export_days": 365,
-  "total_detections": 89001,
+  "total_detections": 89059,
   "unique_species": 133,
   "average_confidence": 0.8881,
   "classes": {
     "Amphibian": 22,
-    "Bird": 81075,
+    "Bird": 81133,
     "Insect": 6562,
     "Mammal": 19,
     "Unknown": 1323
   },
   "devices": {
-    "birdnetpi-b687": 89001
+    "birdnetpi-b687": 89059
   },
   "top_species": [
     {
@@ -21,11 +21,11 @@
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 12288
+      "count": 12297
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9279
+      "count": 9286
     },
     {
       "species": "Brown Gerygone",
@@ -33,11 +33,11 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 6602
+      "count": 6621
     },
     {
       "species": "Australasian Figbird",
-      "count": 6481
+      "count": 6493
     },
     {
       "species": "White-throated Treecreeper",
@@ -73,7 +73,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 970
+      "count": 971
     },
     {
       "species": "Grey Fantail",
@@ -101,7 +101,7 @@
     "01:00": 150,
     "02:00": 131,
     "03:00": 26,
-    "04:00": 1155,
+    "04:00": 1213,
     "05:00": 6725,
     "06:00": 6298,
     "07:00": 6218,
