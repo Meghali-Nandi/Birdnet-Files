@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-02T19:00:10",
+  "generated_at": "2026-12-02T20:00:05",
   "export_days": 365,
-  "total_detections": 92900,
+  "total_detections": 93160,
   "unique_species": 135,
   "average_confidence": 0.8875,
   "classes": {
     "Amphibian": 23,
-    "Bird": 84417,
-    "Insect": 7094,
+    "Bird": 84640,
+    "Insect": 7131,
     "Mammal": 19,
     "Unknown": 1347
   },
   "devices": {
-    "birdnetpi-b687": 92900
+    "birdnetpi-b687": 93160
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 15435
+      "count": 15436
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 13924
+      "count": 14119
     },
     {
       "species": "Eastern Yellow Robin",
@@ -33,7 +33,7 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 6736
+      "count": 6737
     },
     {
       "species": "Willie Wagtail",
@@ -45,7 +45,7 @@
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 5026
+      "count": 5028
     },
     {
       "species": "Green Grocer",
@@ -53,7 +53,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2648
+      "count": 2663
     },
     {
       "species": "Black Prince",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1219
+      "count": 1235
     },
     {
       "species": "Wonga Pigeon",
@@ -81,7 +81,7 @@
     },
     {
       "species": "Grey Fantail",
-      "count": 978
+      "count": 983
     },
     {
       "species": "Noisy Friarbird",
@@ -93,7 +93,7 @@
     },
     {
       "species": "Rufous Whistler",
-      "count": 544
+      "count": 545
     }
   ],
   "hourly_counts": {
@@ -115,8 +115,8 @@
     "15:00": 5024,
     "16:00": 5087,
     "17:00": 5997,
-    "18:00": 6117,
-    "19:00": 5495,
+    "18:00": 6119,
+    "19:00": 5753,
     "20:00": 2340,
     "21:00": 71,
     "22:00": 69,
