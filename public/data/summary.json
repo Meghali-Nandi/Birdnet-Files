@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-02T14:00:02",
+  "generated_at": "2026-12-02T15:00:02",
   "export_days": 365,
-  "total_detections": 91502,
+  "total_detections": 91635,
   "unique_species": 135,
-  "average_confidence": 0.8878,
+  "average_confidence": 0.8877,
   "classes": {
     "Amphibian": 22,
-    "Bird": 83134,
-    "Insect": 6994,
+    "Bird": 83238,
+    "Insect": 7021,
     "Mammal": 19,
-    "Unknown": 1333
+    "Unknown": 1335
   },
   "devices": {
-    "birdnetpi-b687": 91502
+    "birdnetpi-b687": 91635
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 15361
+      "count": 15362
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 12947
+      "count": 13019
     },
     {
       "species": "Eastern Yellow Robin",
@@ -29,15 +29,15 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 8451
+      "count": 8452
     },
     {
       "species": "Willie Wagtail",
-      "count": 6667
+      "count": 6672
     },
     {
       "species": "Australasian Figbird",
-      "count": 6661
+      "count": 6662
     },
     {
       "species": "White-throated Treecreeper",
@@ -53,7 +53,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2613
+      "count": 2619
     },
     {
       "species": "Black Prince",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1119
+      "count": 1146
     },
     {
       "species": "Wonga Pigeon",
@@ -77,11 +77,11 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 980
+      "count": 985
     },
     {
       "species": "Grey Fantail",
-      "count": 972
+      "count": 973
     },
     {
       "species": "Noisy Friarbird",
@@ -93,7 +93,7 @@
     },
     {
       "species": "Rufous Whistler",
-      "count": 538
+      "count": 544
     }
   ],
   "hourly_counts": {
@@ -111,7 +111,7 @@
     "11:00": 6762,
     "12:00": 5336,
     "13:00": 5338,
-    "14:00": 4896,
+    "14:00": 5029,
     "15:00": 4618,
     "16:00": 4814,
     "17:00": 5671,
