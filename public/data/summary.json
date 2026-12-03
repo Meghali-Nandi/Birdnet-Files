@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-04T07:00:03",
+  "generated_at": "2026-12-04T08:00:01",
   "export_days": 365,
-  "total_detections": 99779,
+  "total_detections": 99907,
   "unique_species": 137,
   "average_confidence": 0.8872,
   "classes": {
     "Amphibian": 23,
-    "Bird": 87907,
-    "Insect": 10457,
+    "Bird": 88013,
+    "Insect": 10468,
     "Mammal": 19,
-    "Unknown": 1373
+    "Unknown": 1384
   },
   "devices": {
-    "birdnetpi-b687": 99779
+    "birdnetpi-b687": 99907
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 15831
+      "count": 15862
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 15104
+      "count": 15120
     },
     {
       "species": "Eastern Yellow Robin",
@@ -29,11 +29,11 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 8855
+      "count": 8870
     },
     {
       "species": "Australasian Figbird",
-      "count": 6889
+      "count": 6897
     },
     {
       "species": "Willie Wagtail",
@@ -41,7 +41,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 5812
+      "count": 5837
     },
     {
       "species": "Sacred Kingfisher",
@@ -53,15 +53,15 @@
     },
     {
       "species": "Black Prince",
-      "count": 4238
+      "count": 4249
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2801
+      "count": 2805
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1554
+      "count": 1555
     },
     {
       "species": "Paperbark Cicada",
@@ -73,7 +73,7 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1055
+      "count": 1056
     },
     {
       "species": "Black-faced Monarch",
@@ -81,7 +81,7 @@
     },
     {
       "species": "Grey Fantail",
-      "count": 1006
+      "count": 1007
     },
     {
       "species": "Noisy Friarbird",
@@ -104,7 +104,7 @@
     "04:00": 1350,
     "05:00": 7515,
     "06:00": 7017,
-    "07:00": 6762,
+    "07:00": 6890,
     "08:00": 6330,
     "09:00": 6028,
     "10:00": 7304,
