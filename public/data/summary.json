@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-04T08:00:01",
+  "generated_at": "2026-12-04T09:00:02",
   "export_days": 365,
-  "total_detections": 99907,
+  "total_detections": 100176,
   "unique_species": 137,
-  "average_confidence": 0.8872,
+  "average_confidence": 0.8871,
   "classes": {
     "Amphibian": 23,
-    "Bird": 88013,
-    "Insect": 10468,
+    "Bird": 88148,
+    "Insect": 10602,
     "Mammal": 19,
     "Unknown": 1384
   },
   "devices": {
-    "birdnetpi-b687": 99907
+    "birdnetpi-b687": 100176
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 15862
+      "count": 15927
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 15120
+      "count": 15138
     },
     {
       "species": "Eastern Yellow Robin",
@@ -29,7 +29,7 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 8870
+      "count": 8871
     },
     {
       "species": "Australasian Figbird",
@@ -37,11 +37,11 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 6805
+      "count": 6807
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 5837
+      "count": 5851
     },
     {
       "species": "Sacred Kingfisher",
@@ -53,15 +53,15 @@
     },
     {
       "species": "Black Prince",
-      "count": 4249
+      "count": 4383
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2805
+      "count": 2811
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1555
+      "count": 1579
     },
     {
       "species": "Paperbark Cicada",
@@ -85,7 +85,7 @@
     },
     {
       "species": "Noisy Friarbird",
-      "count": 843
+      "count": 844
     },
     {
       "species": "White-throated Gerygone",
@@ -93,7 +93,7 @@
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 571
+      "count": 572
     }
   ],
   "hourly_counts": {
@@ -105,7 +105,7 @@
     "05:00": 7515,
     "06:00": 7017,
     "07:00": 6890,
-    "08:00": 6330,
+    "08:00": 6599,
     "09:00": 6028,
     "10:00": 7304,
     "11:00": 7296,
