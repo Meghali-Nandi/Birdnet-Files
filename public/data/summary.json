@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-03T15:00:03",
+  "generated_at": "2026-12-03T16:00:03",
   "export_days": 365,
-  "total_detections": 97296,
+  "total_detections": 97650,
   "unique_species": 136,
   "average_confidence": 0.887,
   "classes": {
     "Amphibian": 23,
-    "Bird": 86090,
-    "Insect": 9799,
+    "Bird": 86205,
+    "Insect": 10038,
     "Mammal": 19,
     "Unknown": 1365
   },
   "devices": {
-    "birdnetpi-b687": 97296
+    "birdnetpi-b687": 97650
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 15669
+      "count": 15684
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 14334
+      "count": 14388
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9422
+      "count": 9426
     },
     {
       "species": "Brown Gerygone",
-      "count": 8537
+      "count": 8540
     },
     {
       "species": "Australasian Figbird",
@@ -41,11 +41,11 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 5742
+      "count": 5744
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 5152
+      "count": 5164
     },
     {
       "species": "Green Grocer",
@@ -53,11 +53,11 @@
     },
     {
       "species": "Black Prince",
-      "count": 3945
+      "count": 4181
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2761
+      "count": 2765
     },
     {
       "species": "Grey Shrikethrush",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1256
+      "count": 1258
     },
     {
       "species": "Wonga Pigeon",
@@ -73,7 +73,7 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1044
+      "count": 1049
     },
     {
       "species": "Black-faced Monarch",
@@ -81,7 +81,7 @@
     },
     {
       "species": "Grey Fantail",
-      "count": 987
+      "count": 988
     },
     {
       "species": "Noisy Friarbird",
@@ -92,8 +92,8 @@
       "count": 626
     },
     {
-      "species": "Rufous Whistler",
-      "count": 557
+      "species": "Laughing Kookaburra",
+      "count": 559
     }
   ],
   "hourly_counts": {
@@ -112,7 +112,7 @@
     "12:00": 5576,
     "13:00": 5671,
     "14:00": 5475,
-    "15:00": 5024,
+    "15:00": 5378,
     "16:00": 5087,
     "17:00": 5997,
     "18:00": 6119,
