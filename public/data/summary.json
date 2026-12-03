@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-03T10:00:02",
+  "generated_at": "2026-12-03T11:00:01",
   "export_days": 365,
-  "total_detections": 95146,
+  "total_detections": 95743,
   "unique_species": 136,
-  "average_confidence": 0.8874,
+  "average_confidence": 0.8872,
   "classes": {
     "Amphibian": 23,
-    "Bird": 85716,
-    "Insect": 8023,
+    "Bird": 85762,
+    "Insect": 8574,
     "Mammal": 19,
     "Unknown": 1365
   },
   "devices": {
-    "birdnetpi-b687": 95146
+    "birdnetpi-b687": 95743
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 15596
+      "count": 15599
     },
     {
       "species": "Scarlet Honeyeater",
@@ -41,7 +41,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 5726
+      "count": 5727
     },
     {
       "species": "Sacred Kingfisher",
@@ -52,12 +52,12 @@
       "count": 4372
     },
     {
-      "species": "Lewin's Honeyeater",
-      "count": 2720
+      "species": "Black Prince",
+      "count": 2738
     },
     {
-      "species": "Black Prince",
-      "count": 2194
+      "species": "Lewin's Honeyeater",
+      "count": 2735
     },
     {
       "species": "Grey Shrikethrush",
@@ -69,7 +69,7 @@
     },
     {
       "species": "Wonga Pigeon",
-      "count": 1125
+      "count": 1138
     },
     {
       "species": "Eastern Whipbird",
@@ -85,7 +85,7 @@
     },
     {
       "species": "Noisy Friarbird",
-      "count": 797
+      "count": 799
     },
     {
       "species": "White-throated Gerygone",
@@ -93,7 +93,7 @@
     },
     {
       "species": "Rufous Whistler",
-      "count": 554
+      "count": 555
     }
   ],
   "hourly_counts": {
@@ -106,8 +106,8 @@
     "06:00": 6866,
     "07:00": 6762,
     "08:00": 6330,
-    "09:00": 6022,
-    "10:00": 6710,
+    "09:00": 6028,
+    "10:00": 7301,
     "11:00": 6762,
     "12:00": 5336,
     "13:00": 5338,
