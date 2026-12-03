@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-03T11:00:01",
+  "generated_at": "2026-12-03T12:00:01",
   "export_days": 365,
-  "total_detections": 95743,
+  "total_detections": 96280,
   "unique_species": 136,
   "average_confidence": 0.8872,
   "classes": {
     "Amphibian": 23,
-    "Bird": 85762,
-    "Insect": 8574,
+    "Bird": 85771,
+    "Insect": 9102,
     "Mammal": 19,
     "Unknown": 1365
   },
   "devices": {
-    "birdnetpi-b687": 95743
+    "birdnetpi-b687": 96280
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 15599
+      "count": 15601
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 14272
+      "count": 14273
     },
     {
       "species": "Eastern Yellow Robin",
@@ -37,7 +37,7 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 6737
+      "count": 6738
     },
     {
       "species": "White-throated Treecreeper",
@@ -53,11 +53,11 @@
     },
     {
       "species": "Black Prince",
-      "count": 2738
+      "count": 3266
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2735
+      "count": 2737
     },
     {
       "species": "Grey Shrikethrush",
@@ -73,11 +73,11 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1043
+      "count": 1044
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1000
+      "count": 1001
     },
     {
       "species": "Grey Fantail",
@@ -85,7 +85,7 @@
     },
     {
       "species": "Noisy Friarbird",
-      "count": 799
+      "count": 800
     },
     {
       "species": "White-throated Gerygone",
@@ -107,8 +107,8 @@
     "07:00": 6762,
     "08:00": 6330,
     "09:00": 6028,
-    "10:00": 7301,
-    "11:00": 6762,
+    "10:00": 7304,
+    "11:00": 7296,
     "12:00": 5336,
     "13:00": 5338,
     "14:00": 5032,
