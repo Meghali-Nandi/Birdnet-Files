@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-04T12:00:01",
+  "generated_at": "2026-12-04T13:00:02",
   "export_days": 365,
-  "total_detections": 101786,
+  "total_detections": 102318,
   "unique_species": 137,
-  "average_confidence": 0.887,
+  "average_confidence": 0.8871,
   "classes": {
     "Amphibian": 23,
-    "Bird": 88312,
-    "Insect": 12048,
+    "Bird": 88395,
+    "Insect": 12496,
     "Mammal": 19,
-    "Unknown": 1384
+    "Unknown": 1385
   },
   "devices": {
-    "birdnetpi-b687": 101786
+    "birdnetpi-b687": 102318
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 15976
+      "count": 15984
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 15168
+      "count": 15202
     },
     {
       "species": "Eastern Yellow Robin",
@@ -29,7 +29,7 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 8874
+      "count": 8881
     },
     {
       "species": "Australasian Figbird",
@@ -40,16 +40,16 @@
       "count": 6808
     },
     {
-      "species": "White-throated Treecreeper",
-      "count": 5866
+      "species": "Black Prince",
+      "count": 6277
     },
     {
-      "species": "Black Prince",
-      "count": 5829
+      "species": "White-throated Treecreeper",
+      "count": 5873
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 5313
+      "count": 5323
     },
     {
       "species": "Green Grocer",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2824
+      "count": 2835
     },
     {
       "species": "Grey Shrikethrush",
@@ -81,11 +81,11 @@
     },
     {
       "species": "Grey Fantail",
-      "count": 1007
+      "count": 1009
     },
     {
       "species": "Noisy Friarbird",
-      "count": 846
+      "count": 847
     },
     {
       "species": "White-throated Gerygone",
@@ -108,8 +108,8 @@
     "08:00": 6602,
     "09:00": 6378,
     "10:00": 7868,
-    "11:00": 7989,
-    "12:00": 5576,
+    "11:00": 7990,
+    "12:00": 6107,
     "13:00": 5671,
     "14:00": 5475,
     "15:00": 5378,
