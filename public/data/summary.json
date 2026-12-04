@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-04T19:00:05",
+  "generated_at": "2026-12-04T20:00:03",
   "export_days": 365,
-  "total_detections": 103562,
+  "total_detections": 103869,
   "unique_species": 137,
   "average_confidence": 0.8871,
   "classes": {
     "Amphibian": 23,
-    "Bird": 88819,
-    "Insect": 13315,
+    "Bird": 88826,
+    "Insect": 13613,
     "Mammal": 20,
-    "Unknown": 1385
+    "Unknown": 1387
   },
   "devices": {
-    "birdnetpi-b687": 103562
+    "birdnetpi-b687": 103869
   },
   "top_species": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 15316
+      "count": 15321
     },
     {
       "species": "Eastern Yellow Robin",
@@ -45,7 +45,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 5897
+      "count": 5899
     },
     {
       "species": "Sacred Kingfisher",
@@ -53,7 +53,7 @@
     },
     {
       "species": "Green Grocer",
-      "count": 4642
+      "count": 4913
     },
     {
       "species": "Lewin's Honeyeater",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1297
+      "count": 1298
     },
     {
       "species": "Wonga Pigeon",
@@ -115,8 +115,8 @@
     "15:00": 5739,
     "16:00": 5546,
     "17:00": 6346,
-    "18:00": 6505,
-    "19:00": 6121,
+    "18:00": 6513,
+    "19:00": 6420,
     "20:00": 3023,
     "21:00": 71,
     "22:00": 75,
