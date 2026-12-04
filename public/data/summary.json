@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-05T09:00:04",
+  "generated_at": "2026-12-05T10:00:03",
   "export_days": 365,
-  "total_detections": 104737,
+  "total_detections": 104880,
   "unique_species": 137,
   "average_confidence": 0.887,
   "classes": {
     "Amphibian": 23,
-    "Bird": 89616,
-    "Insect": 13640,
+    "Bird": 89720,
+    "Insect": 13679,
     "Mammal": 20,
     "Unknown": 1438
   },
   "devices": {
-    "birdnetpi-b687": 104737
+    "birdnetpi-b687": 104880
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 16244
+      "count": 16271
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 15603
+      "count": 15639
     },
     {
       "species": "Eastern Yellow Robin",
@@ -33,7 +33,7 @@
     },
     {
       "species": "Black Prince",
-      "count": 7062
+      "count": 7100
     },
     {
       "species": "Australasian Figbird",
@@ -41,15 +41,15 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 6817
+      "count": 6818
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 5994
+      "count": 5995
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 5351
+      "count": 5352
     },
     {
       "species": "Green Grocer",
@@ -57,11 +57,11 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2920
+      "count": 2934
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1612
+      "count": 1629
     },
     {
       "species": "Paperbark Cicada",
@@ -73,7 +73,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1066
+      "count": 1067
     },
     {
       "species": "Eastern Whipbird",
@@ -93,7 +93,7 @@
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 611
+      "count": 614
     }
   ],
   "hourly_counts": {
@@ -105,8 +105,8 @@
     "05:00": 7705,
     "06:00": 7249,
     "07:00": 7162,
-    "08:00": 6768,
-    "09:00": 6378,
+    "08:00": 6771,
+    "09:00": 6518,
     "10:00": 7868,
     "11:00": 7990,
     "12:00": 6115,
