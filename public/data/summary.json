@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-04T18:00:03",
+  "generated_at": "2026-12-04T19:00:05",
   "export_days": 365,
-  "total_detections": 103540,
+  "total_detections": 103562,
   "unique_species": 137,
   "average_confidence": 0.8871,
   "classes": {
     "Amphibian": 23,
-    "Bird": 88803,
-    "Insect": 13309,
+    "Bird": 88819,
+    "Insect": 13315,
     "Mammal": 20,
     "Unknown": 1385
   },
   "devices": {
-    "birdnetpi-b687": 103540
+    "birdnetpi-b687": 103562
   },
   "top_species": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 15309
+      "count": 15316
     },
     {
       "species": "Eastern Yellow Robin",
@@ -29,7 +29,7 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 8884
+      "count": 8893
     },
     {
       "species": "Black Prince",
@@ -115,7 +115,7 @@
     "15:00": 5739,
     "16:00": 5546,
     "17:00": 6346,
-    "18:00": 6483,
+    "18:00": 6505,
     "19:00": 6121,
     "20:00": 3023,
     "21:00": 71,
