@@ -1,55 +1,55 @@
 {
-  "generated_at": "2026-12-04T15:00:02",
+  "generated_at": "2026-12-04T16:00:05",
   "export_days": 365,
-  "total_detections": 103108,
+  "total_detections": 103468,
   "unique_species": 137,
   "average_confidence": 0.8871,
   "classes": {
     "Amphibian": 23,
-    "Bird": 88610,
-    "Insect": 13071,
+    "Bird": 88733,
+    "Insect": 13308,
     "Mammal": 19,
     "Unknown": 1385
   },
   "devices": {
-    "birdnetpi-b687": 103108
+    "birdnetpi-b687": 103468
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 16035
+      "count": 16089
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 15270
+      "count": 15292
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9450
+      "count": 9463
     },
     {
       "species": "Brown Gerygone",
       "count": 8884
     },
     {
-      "species": "Australasian Figbird",
-      "count": 6903
+      "species": "Black Prince",
+      "count": 7062
     },
     {
-      "species": "Black Prince",
-      "count": 6848
+      "species": "Australasian Figbird",
+      "count": 6904
     },
     {
       "species": "Willie Wagtail",
-      "count": 6810
+      "count": 6811
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 5879
+      "count": 5880
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 5324
+      "count": 5332
     },
     {
       "species": "Green Grocer",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2869
+      "count": 2885
     },
     {
       "species": "Grey Shrikethrush",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1273
+      "count": 1296
     },
     {
       "species": "Wonga Pigeon",
@@ -73,7 +73,7 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1064
+      "count": 1066
     },
     {
       "species": "Black-faced Monarch",
@@ -81,7 +81,7 @@
     },
     {
       "species": "Grey Fantail",
-      "count": 1021
+      "count": 1023
     },
     {
       "species": "Noisy Friarbird",
@@ -112,7 +112,7 @@
     "12:00": 6115,
     "13:00": 6080,
     "14:00": 5848,
-    "15:00": 5378,
+    "15:00": 5738,
     "16:00": 5487,
     "17:00": 6334,
     "18:00": 6483,
