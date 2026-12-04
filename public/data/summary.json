@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-05T05:00:03",
+  "generated_at": "2026-12-05T06:00:01",
   "export_days": 365,
-  "total_detections": 103873,
+  "total_detections": 104066,
   "unique_species": 137,
   "average_confidence": 0.887,
   "classes": {
     "Amphibian": 23,
-    "Bird": 88827,
-    "Insect": 13613,
+    "Bird": 89015,
+    "Insect": 13616,
     "Mammal": 20,
-    "Unknown": 1390
+    "Unknown": 1392
   },
   "devices": {
-    "birdnetpi-b687": 103873
+    "birdnetpi-b687": 104066
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 16100
+      "count": 16173
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 15321
+      "count": 15369
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9469
+      "count": 9473
     },
     {
       "species": "Brown Gerygone",
-      "count": 8893
+      "count": 8898
     },
     {
       "species": "Black Prince",
@@ -37,7 +37,7 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 6906
+      "count": 6930
     },
     {
       "species": "Willie Wagtail",
@@ -45,11 +45,11 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 5899
+      "count": 5903
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 5334
+      "count": 5337
     },
     {
       "species": "Green Grocer",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2891
+      "count": 2905
     },
     {
       "species": "Grey Shrikethrush",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1298
+      "count": 1300
     },
     {
       "species": "Wonga Pigeon",
@@ -77,7 +77,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1042
+      "count": 1043
     },
     {
       "species": "Grey Fantail",
@@ -85,11 +85,11 @@
     },
     {
       "species": "Noisy Friarbird",
-      "count": 852
+      "count": 854
     },
     {
       "species": "White-throated Gerygone",
-      "count": 631
+      "count": 633
     },
     {
       "species": "Laughing Kookaburra",
@@ -101,8 +101,8 @@
     "01:00": 151,
     "02:00": 131,
     "03:00": 27,
-    "04:00": 1351,
-    "05:00": 7515,
+    "04:00": 1355,
+    "05:00": 7704,
     "06:00": 7017,
     "07:00": 6890,
     "08:00": 6602,
