@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-04T16:00:05",
+  "generated_at": "2026-12-04T17:00:09",
   "export_days": 365,
-  "total_detections": 103468,
+  "total_detections": 103527,
   "unique_species": 137,
   "average_confidence": 0.8871,
   "classes": {
     "Amphibian": 23,
-    "Bird": 88733,
+    "Bird": 88792,
     "Insect": 13308,
     "Mammal": 19,
     "Unknown": 1385
   },
   "devices": {
-    "birdnetpi-b687": 103468
+    "birdnetpi-b687": 103527
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 16089
+      "count": 16099
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 15292
+      "count": 15304
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9463
+      "count": 9469
     },
     {
       "species": "Brown Gerygone",
@@ -37,19 +37,19 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 6904
+      "count": 6905
     },
     {
       "species": "Willie Wagtail",
-      "count": 6811
+      "count": 6812
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 5880
+      "count": 5895
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 5332
+      "count": 5334
     },
     {
       "species": "Green Grocer",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2885
+      "count": 2890
     },
     {
       "species": "Grey Shrikethrush",
@@ -81,7 +81,7 @@
     },
     {
       "species": "Grey Fantail",
-      "count": 1023
+      "count": 1027
     },
     {
       "species": "Noisy Friarbird",
@@ -93,7 +93,7 @@
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 607
+      "count": 609
     }
   ],
   "hourly_counts": {
@@ -112,8 +112,8 @@
     "12:00": 6115,
     "13:00": 6080,
     "14:00": 5848,
-    "15:00": 5738,
-    "16:00": 5487,
+    "15:00": 5739,
+    "16:00": 5545,
     "17:00": 6334,
     "18:00": 6483,
     "19:00": 6121,
