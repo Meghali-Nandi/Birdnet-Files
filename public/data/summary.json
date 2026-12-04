@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-04T17:00:09",
+  "generated_at": "2026-12-04T18:00:03",
   "export_days": 365,
-  "total_detections": 103527,
+  "total_detections": 103540,
   "unique_species": 137,
   "average_confidence": 0.8871,
   "classes": {
     "Amphibian": 23,
-    "Bird": 88792,
-    "Insect": 13308,
-    "Mammal": 19,
+    "Bird": 88803,
+    "Insect": 13309,
+    "Mammal": 20,
     "Unknown": 1385
   },
   "devices": {
-    "birdnetpi-b687": 103527
+    "birdnetpi-b687": 103540
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 16099
+      "count": 16100
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 15304
+      "count": 15309
     },
     {
       "species": "Eastern Yellow Robin",
@@ -37,7 +37,7 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 6905
+      "count": 6906
     },
     {
       "species": "Willie Wagtail",
@@ -45,7 +45,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 5895
+      "count": 5897
     },
     {
       "species": "Sacred Kingfisher",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2890
+      "count": 2891
     },
     {
       "species": "Grey Shrikethrush",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1296
+      "count": 1297
     },
     {
       "species": "Wonga Pigeon",
@@ -85,7 +85,7 @@
     },
     {
       "species": "Noisy Friarbird",
-      "count": 851
+      "count": 852
     },
     {
       "species": "White-throated Gerygone",
@@ -113,8 +113,8 @@
     "13:00": 6080,
     "14:00": 5848,
     "15:00": 5739,
-    "16:00": 5545,
-    "17:00": 6334,
+    "16:00": 5546,
+    "17:00": 6346,
     "18:00": 6483,
     "19:00": 6121,
     "20:00": 3023,
