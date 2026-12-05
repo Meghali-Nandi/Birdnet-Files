@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-05T20:00:01",
+  "generated_at": "2026-12-05T21:00:02",
   "export_days": 365,
-  "total_detections": 106947,
+  "total_detections": 107209,
   "unique_species": 137,
-  "average_confidence": 0.8869,
+  "average_confidence": 0.8868,
   "classes": {
     "Amphibian": 23,
-    "Bird": 91449,
-    "Insect": 14002,
+    "Bird": 91450,
+    "Insect": 14263,
     "Mammal": 20,
     "Unknown": 1453
   },
   "devices": {
-    "birdnetpi-b687": 106947
+    "birdnetpi-b687": 107209
   },
   "top_species": [
     {
@@ -53,7 +53,7 @@
     },
     {
       "species": "Green Grocer",
-      "count": 4913
+      "count": 5109
     },
     {
       "species": "Lewin's Honeyeater",
@@ -93,7 +93,7 @@
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 640
+      "count": 641
     }
   ],
   "hourly_counts": {
@@ -117,7 +117,7 @@
     "17:00": 6697,
     "18:00": 6866,
     "19:00": 6736,
-    "20:00": 3023,
+    "20:00": 3285,
     "21:00": 71,
     "22:00": 77,
     "23:00": 88
