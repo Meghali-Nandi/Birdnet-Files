@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-05T11:00:03",
+  "generated_at": "2026-12-05T12:00:03",
   "export_days": 365,
-  "total_detections": 104993,
+  "total_detections": 105146,
   "unique_species": 137,
-  "average_confidence": 0.887,
+  "average_confidence": 0.8869,
   "classes": {
     "Amphibian": 23,
-    "Bird": 89772,
-    "Insect": 13740,
+    "Bird": 89869,
+    "Insect": 13796,
     "Mammal": 20,
     "Unknown": 1438
   },
   "devices": {
-    "birdnetpi-b687": 104993
+    "birdnetpi-b687": 105146
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 16276
+      "count": 16313
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 15649
+      "count": 15655
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9501
+      "count": 9507
     },
     {
       "species": "Brown Gerygone",
@@ -33,7 +33,7 @@
     },
     {
       "species": "Black Prince",
-      "count": 7149
+      "count": 7201
     },
     {
       "species": "Australasian Figbird",
@@ -45,7 +45,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 5999
+      "count": 6007
     },
     {
       "species": "Sacred Kingfisher",
@@ -57,15 +57,15 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2937
+      "count": 2942
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1629
+      "count": 1644
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1324
+      "count": 1328
     },
     {
       "species": "Wonga Pigeon",
@@ -73,7 +73,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1067
+      "count": 1080
     },
     {
       "species": "Eastern Whipbird",
@@ -93,7 +93,7 @@
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 615
+      "count": 621
     }
   ],
   "hourly_counts": {
@@ -107,8 +107,8 @@
     "07:00": 7162,
     "08:00": 6771,
     "09:00": 6518,
-    "10:00": 7981,
-    "11:00": 7990,
+    "10:00": 7985,
+    "11:00": 8139,
     "12:00": 6115,
     "13:00": 6080,
     "14:00": 5848,
