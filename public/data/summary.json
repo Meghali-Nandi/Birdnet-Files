@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-06T04:00:03",
+  "generated_at": "2026-12-06T05:00:04",
   "export_days": 365,
-  "total_detections": 107213,
+  "total_detections": 107243,
   "unique_species": 137,
   "average_confidence": 0.8868,
   "classes": {
     "Amphibian": 23,
-    "Bird": 91450,
-    "Insect": 14263,
+    "Bird": 91478,
+    "Insect": 14265,
     "Mammal": 21,
     "Unknown": 1456
   },
   "devices": {
-    "birdnetpi-b687": 107213
+    "birdnetpi-b687": 107243
   },
   "top_species": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9527
+      "count": 9530
     },
     {
       "species": "Brown Gerygone",
@@ -53,7 +53,7 @@
     },
     {
       "species": "Green Grocer",
-      "count": 5109
+      "count": 5111
     },
     {
       "species": "Lewin's Honeyeater",
@@ -69,7 +69,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1140
+      "count": 1155
     },
     {
       "species": "Wonga Pigeon",
@@ -93,7 +93,7 @@
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 641
+      "count": 651
     }
   ],
   "hourly_counts": {
@@ -101,7 +101,7 @@
     "01:00": 152,
     "02:00": 131,
     "03:00": 27,
-    "04:00": 1355,
+    "04:00": 1385,
     "05:00": 7705,
     "06:00": 7249,
     "07:00": 7162,
