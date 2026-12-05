@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-05T14:00:01",
+  "generated_at": "2026-12-05T15:00:01",
   "export_days": 365,
-  "total_detections": 105637,
+  "total_detections": 105667,
   "unique_species": 137,
   "average_confidence": 0.8869,
   "classes": {
     "Amphibian": 23,
-    "Bird": 90224,
+    "Bird": 90254,
     "Insect": 13930,
     "Mammal": 20,
     "Unknown": 1440
   },
   "devices": {
-    "birdnetpi-b687": 105637
+    "birdnetpi-b687": 105667
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 16401
+      "count": 16402
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 15732
+      "count": 15752
     },
     {
       "species": "Eastern Yellow Robin",
@@ -45,7 +45,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6028
+      "count": 6029
     },
     {
       "species": "Sacred Kingfisher",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 2997
+      "count": 3005
     },
     {
       "species": "Grey Shrikethrush",
@@ -111,7 +111,7 @@
     "11:00": 8141,
     "12:00": 6474,
     "13:00": 6210,
-    "14:00": 5848,
+    "14:00": 5878,
     "15:00": 5739,
     "16:00": 5546,
     "17:00": 6346,
