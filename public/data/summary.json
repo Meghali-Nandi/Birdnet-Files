@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-05T16:00:02",
+  "generated_at": "2026-12-05T17:00:03",
   "export_days": 365,
-  "total_detections": 105705,
+  "total_detections": 105927,
   "unique_species": 137,
   "average_confidence": 0.8869,
   "classes": {
     "Amphibian": 23,
-    "Bird": 90292,
+    "Bird": 90502,
     "Insect": 13930,
     "Mammal": 20,
-    "Unknown": 1440
+    "Unknown": 1452
   },
   "devices": {
-    "birdnetpi-b687": 105705
+    "birdnetpi-b687": 105927
   },
   "top_species": [
     {
       "species": "Olive-backed Oriole",
-      "count": 16416
+      "count": 16435
     },
     {
       "species": "Scarlet Honeyeater",
-      "count": 15757
+      "count": 15878
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9514
+      "count": 9522
     },
     {
       "species": "Brown Gerygone",
@@ -37,7 +37,7 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 6947
+      "count": 6951
     },
     {
       "species": "Willie Wagtail",
@@ -45,11 +45,11 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6030
+      "count": 6039
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 5368
+      "count": 5377
     },
     {
       "species": "Green Grocer",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3019
+      "count": 3028
     },
     {
       "species": "Grey Shrikethrush",
@@ -73,7 +73,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1122
+      "count": 1123
     },
     {
       "species": "Eastern Whipbird",
@@ -81,11 +81,11 @@
     },
     {
       "species": "Grey Fantail",
-      "count": 1027
+      "count": 1029
     },
     {
       "species": "Noisy Friarbird",
-      "count": 862
+      "count": 872
     },
     {
       "species": "White-throated Gerygone",
@@ -93,7 +93,7 @@
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 625
+      "count": 637
     }
   ],
   "hourly_counts": {
@@ -113,7 +113,7 @@
     "13:00": 6210,
     "14:00": 5878,
     "15:00": 5777,
-    "16:00": 5546,
+    "16:00": 5768,
     "17:00": 6346,
     "18:00": 6513,
     "19:00": 6420,
