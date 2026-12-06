@@ -108352,3 +108352,61 @@ ts,device,class,species,confidence
 2026-12-06T10:59:07,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8964
 2026-12-06T10:59:16,birdnetpi-b687,Bird,Scarlet Honeyeater,0.808
 2026-12-06T10:59:22,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8005
+2026-12-06T11:00:35,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8468
+2026-12-06T11:00:51,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9708
+2026-12-06T11:01:03,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8585
+2026-12-06T11:01:15,birdnetpi-b687,Bird,Scarlet Honeyeater,0.892
+2026-12-06T11:01:53,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8143
+2026-12-06T11:02:11,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8692
+2026-12-06T11:02:14,birdnetpi-b687,Bird,Olive-backed Oriole,0.8823
+2026-12-06T11:03:17,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8728
+2026-12-06T11:10:48,birdnetpi-b687,Bird,White-throated Treecreeper,0.7521
+2026-12-06T11:10:54,birdnetpi-b687,Bird,White-throated Treecreeper,0.8858
+2026-12-06T11:11:09,birdnetpi-b687,Bird,White-throated Treecreeper,0.9023
+2026-12-06T11:12:24,birdnetpi-b687,Bird,White-throated Treecreeper,0.9264
+2026-12-06T11:12:27,birdnetpi-b687,Bird,White-throated Treecreeper,0.9566
+2026-12-06T11:14:05,birdnetpi-b687,Bird,Scarlet Honeyeater,0.979
+2026-12-06T11:14:47,birdnetpi-b687,Bird,White-throated Treecreeper,0.7209
+2026-12-06T11:19:20,birdnetpi-b687,Bird,White-throated Treecreeper,0.7433
+2026-12-06T11:19:41,birdnetpi-b687,Bird,White-throated Treecreeper,0.8313
+2026-12-06T11:20:44,birdnetpi-b687,Bird,Australasian Figbird,0.8553
+2026-12-06T11:21:24,birdnetpi-b687,Bird,White-throated Treecreeper,0.8855
+2026-12-06T11:21:39,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8981
+2026-12-06T11:22:09,birdnetpi-b687,Bird,White-throated Treecreeper,0.7288
+2026-12-06T11:23:52,birdnetpi-b687,Bird,Olive-backed Oriole,0.8201
+2026-12-06T11:26:22,birdnetpi-b687,Bird,Olive-backed Oriole,0.9567
+2026-12-06T11:27:46,birdnetpi-b687,Bird,White-throated Treecreeper,0.882
+2026-12-06T11:28:48,birdnetpi-b687,Bird,Olive-backed Oriole,0.8312
+2026-12-06T11:28:51,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9598
+2026-12-06T11:36:27,birdnetpi-b687,Bird,Laughing Kookaburra,0.9348
+2026-12-06T11:37:33,birdnetpi-b687,Bird,Laughing Kookaburra,0.8087
+2026-12-06T11:37:42,birdnetpi-b687,Bird,Laughing Kookaburra,0.9265
+2026-12-06T11:38:06,birdnetpi-b687,Bird,White-throated Treecreeper,0.9413
+2026-12-06T11:38:12,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8707
+2026-12-06T11:38:18,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7083
+2026-12-06T11:38:21,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8041
+2026-12-06T11:38:24,birdnetpi-b687,Bird,Eastern Yellow Robin,0.878
+2026-12-06T11:38:27,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7607
+2026-12-06T11:38:40,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9044
+2026-12-06T11:38:43,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8742
+2026-12-06T11:38:46,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9338
+2026-12-06T11:38:52,birdnetpi-b687,Bird,Eastern Yellow Robin,0.953
+2026-12-06T11:38:55,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8863
+2026-12-06T11:39:01,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9412
+2026-12-06T11:39:04,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8863
+2026-12-06T11:39:08,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9104
+2026-12-06T11:39:11,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9117
+2026-12-06T11:39:14,birdnetpi-b687,Bird,Eastern Yellow Robin,0.873
+2026-12-06T11:39:20,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7012
+2026-12-06T11:39:29,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9481
+2026-12-06T11:39:35,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8747
+2026-12-06T11:39:39,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9369
+2026-12-06T11:39:48,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9015
+2026-12-06T11:41:10,birdnetpi-b687,Bird,Laughing Kookaburra,0.9868
+2026-12-06T11:47:24,birdnetpi-b687,Bird,Lewin's Honeyeater,0.9183
+2026-12-06T11:47:27,birdnetpi-b687,Bird,Lewin's Honeyeater,0.9819
+2026-12-06T11:48:14,birdnetpi-b687,Bird,Olive-backed Oriole,0.7747
+2026-12-06T11:49:05,birdnetpi-b687,Bird,Olive-backed Oriole,0.8037
+2026-12-06T11:49:23,birdnetpi-b687,Bird,Olive-backed Oriole,0.7128
+2026-12-06T11:49:59,birdnetpi-b687,Bird,Lewin's Honeyeater,0.7306
+2026-12-06T11:56:31,birdnetpi-b687,Bird,Olive-backed Oriole,0.752
