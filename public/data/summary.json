@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-07T04:00:01",
+  "generated_at": "2026-12-07T05:00:01",
   "export_days": 365,
-  "total_detections": 110093,
+  "total_detections": 110134,
   "unique_species": 138,
   "average_confidence": 0.8867,
   "classes": {
     "Amphibian": 24,
-    "Bird": 93794,
+    "Bird": 93835,
     "Insect": 14756,
     "Mammal": 21,
     "Unknown": 1498
   },
   "devices": {
-    "birdnetpi-b687": 110093
+    "birdnetpi-b687": 110134
   },
   "top_species": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9613
+      "count": 9621
     },
     {
       "species": "Brown Gerygone",
@@ -41,7 +41,7 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 6866
+      "count": 6883
     },
     {
       "species": "White-throated Treecreeper",
@@ -69,7 +69,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1233
+      "count": 1249
     },
     {
       "species": "Wonga Pigeon",
@@ -101,7 +101,7 @@
     "01:00": 154,
     "02:00": 131,
     "03:00": 27,
-    "04:00": 1385,
+    "04:00": 1426,
     "05:00": 7852,
     "06:00": 7460,
     "07:00": 7389,
