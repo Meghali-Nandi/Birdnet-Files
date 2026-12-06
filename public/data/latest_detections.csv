@@ -109110,3 +109110,58 @@ ts,device,class,species,confidence
 2026-12-06T15:58:08,birdnetpi-b687,Bird,Rufous Whistler,0.7529
 2026-12-06T15:58:53,birdnetpi-b687,Bird,Olive-backed Oriole,0.9189
 2026-12-06T15:59:38,birdnetpi-b687,Bird,Olive-backed Oriole,0.9306
+2026-12-06T16:00:23,birdnetpi-b687,Bird,Superb Fairywren,0.8943
+2026-12-06T16:00:59,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7579
+2026-12-06T16:01:46,birdnetpi-b687,Bird,Forest Raven,0.7668
+2026-12-06T16:01:49,birdnetpi-b687,Bird,Australian Raven,0.9523
+2026-12-06T16:02:43,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9775
+2026-12-06T16:03:34,birdnetpi-b687,Bird,Scarlet Honeyeater,0.88
+2026-12-06T16:05:15,birdnetpi-b687,Bird,Sacred Kingfisher,0.8177
+2026-12-06T16:05:39,birdnetpi-b687,Bird,White-throated Treecreeper,0.9163
+2026-12-06T16:06:37,birdnetpi-b687,Bird,Lewin's Honeyeater,0.9955
+2026-12-06T16:06:40,birdnetpi-b687,Bird,Lewin's Honeyeater,0.8294
+2026-12-06T16:09:32,birdnetpi-b687,Insect,Paperbark Cicada,0.746
+2026-12-06T16:12:59,birdnetpi-b687,Insect,Paperbark Cicada,0.8597
+2026-12-06T16:13:05,birdnetpi-b687,Insect,Paperbark Cicada,0.7377
+2026-12-06T16:13:42,birdnetpi-b687,Insect,Paperbark Cicada,0.7023
+2026-12-06T16:14:51,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9666
+2026-12-06T16:16:10,birdnetpi-b687,Insect,Paperbark Cicada,0.7026
+2026-12-06T16:16:56,birdnetpi-b687,Bird,Olive-backed Oriole,0.8217
+2026-12-06T16:17:31,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8434
+2026-12-06T16:18:25,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9924
+2026-12-06T16:24:47,birdnetpi-b687,Bird,Australian Raven,0.925
+2026-12-06T16:26:53,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8678
+2026-12-06T16:27:08,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9939
+2026-12-06T16:27:11,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9605
+2026-12-06T16:27:14,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9747
+2026-12-06T16:27:17,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9092
+2026-12-06T16:27:20,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9973
+2026-12-06T16:27:26,birdnetpi-b687,Bird,Willie Wagtail,0.8799
+2026-12-06T16:29:08,birdnetpi-b687,Bird,Willie Wagtail,0.9654
+2026-12-06T16:36:40,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9126
+2026-12-06T16:42:19,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9771
+2026-12-06T16:43:32,birdnetpi-b687,Bird,Eastern Yellow Robin,0.804
+2026-12-06T16:43:44,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8855
+2026-12-06T16:43:56,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7717
+2026-12-06T16:44:02,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7351
+2026-12-06T16:44:14,birdnetpi-b687,Bird,Eastern Yellow Robin,0.901
+2026-12-06T16:44:17,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7983
+2026-12-06T16:44:26,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9345
+2026-12-06T16:44:29,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9817
+2026-12-06T16:44:32,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8314
+2026-12-06T16:44:35,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9136
+2026-12-06T16:44:44,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7938
+2026-12-06T16:44:56,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9266
+2026-12-06T16:45:14,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8383
+2026-12-06T16:46:37,birdnetpi-b687,Bird,Yellow Thornbill,0.7594
+2026-12-06T16:47:55,birdnetpi-b687,Insect,Paperbark Cicada,0.7328
+2026-12-06T16:49:29,birdnetpi-b687,Insect,Paperbark Cicada,0.9028
+2026-12-06T16:49:41,birdnetpi-b687,Insect,Paperbark Cicada,0.7995
+2026-12-06T16:49:44,birdnetpi-b687,Insect,Paperbark Cicada,0.7352
+2026-12-06T16:49:51,birdnetpi-b687,Insect,Paperbark Cicada,0.772
+2026-12-06T16:50:15,birdnetpi-b687,Insect,Paperbark Cicada,0.8721
+2026-12-06T16:50:39,birdnetpi-b687,Insect,Paperbark Cicada,0.7111
+2026-12-06T16:51:32,birdnetpi-b687,Insect,Paperbark Cicada,0.8754
+2026-12-06T16:51:53,birdnetpi-b687,Bird,Superb Fairywren,0.9578
+2026-12-06T16:54:26,birdnetpi-b687,Bird,Forest Raven,0.7663
+2026-12-06T16:58:30,birdnetpi-b687,Unknown,Large-billed Scrubwren,0.7019
