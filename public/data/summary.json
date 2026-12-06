@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-07T05:00:01",
+  "generated_at": "2026-12-07T06:00:02",
   "export_days": 365,
-  "total_detections": 110134,
+  "total_detections": 110318,
   "unique_species": 138,
   "average_confidence": 0.8867,
   "classes": {
     "Amphibian": 24,
-    "Bird": 93835,
-    "Insect": 14756,
+    "Bird": 94018,
+    "Insect": 14757,
     "Mammal": 21,
     "Unknown": 1498
   },
   "devices": {
-    "birdnetpi-b687": 110134
+    "birdnetpi-b687": 110318
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 17720
+      "count": 17758
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 16874
+      "count": 16876
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9621
+      "count": 9629
     },
     {
       "species": "Brown Gerygone",
-      "count": 8998
+      "count": 9000
     },
     {
       "species": "Black Prince",
@@ -37,19 +37,19 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 6999
+      "count": 7000
     },
     {
       "species": "Willie Wagtail",
-      "count": 6883
+      "count": 6886
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6279
+      "count": 6320
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 5456
+      "count": 5460
     },
     {
       "species": "Green Grocer",
@@ -57,11 +57,11 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3135
+      "count": 3139
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1710
+      "count": 1722
     },
     {
       "species": "Paperbark Cicada",
@@ -69,7 +69,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1249
+      "count": 1314
     },
     {
       "species": "Wonga Pigeon",
@@ -102,7 +102,7 @@
     "02:00": 131,
     "03:00": 27,
     "04:00": 1426,
-    "05:00": 7852,
+    "05:00": 8036,
     "06:00": 7460,
     "07:00": 7389,
     "08:00": 7052,
