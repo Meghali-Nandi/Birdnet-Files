@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-06T13:00:02",
+  "generated_at": "2026-12-06T14:00:03",
   "export_days": 365,
-  "total_detections": 108686,
+  "total_detections": 108882,
   "unique_species": 137,
   "average_confidence": 0.8868,
   "classes": {
     "Amphibian": 23,
-    "Bird": 92705,
-    "Insect": 14452,
+    "Bird": 92898,
+    "Insect": 14455,
     "Mammal": 21,
     "Unknown": 1485
   },
   "devices": {
-    "birdnetpi-b687": 108686
+    "birdnetpi-b687": 108882
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 17052
+      "count": 17168
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 16710
+      "count": 16729
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9584
+      "count": 9589
     },
     {
       "species": "Brown Gerygone",
@@ -37,7 +37,7 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 6996
+      "count": 6998
     },
     {
       "species": "Willie Wagtail",
@@ -45,7 +45,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6256
+      "count": 6274
     },
     {
       "species": "Sacred Kingfisher",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3102
+      "count": 3108
     },
     {
       "species": "Grey Shrikethrush",
@@ -65,23 +65,23 @@
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1330
+      "count": 1333
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1217
+      "count": 1233
     },
     {
       "species": "Wonga Pigeon",
-      "count": 1138
+      "count": 1139
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1085
+      "count": 1089
     },
     {
       "species": "Grey Fantail",
-      "count": 1029
+      "count": 1032
     },
     {
       "species": "Noisy Friarbird",
@@ -89,7 +89,7 @@
     },
     {
       "species": "White-throated Gerygone",
-      "count": 663
+      "count": 666
     },
     {
       "species": "Laughing Kookaburra",
@@ -110,7 +110,7 @@
     "10:00": 8058,
     "11:00": 8199,
     "12:00": 6749,
-    "13:00": 6210,
+    "13:00": 6406,
     "14:00": 5878,
     "15:00": 5777,
     "16:00": 5768,
