@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-07T06:00:02",
+  "generated_at": "2026-12-07T07:00:04",
   "export_days": 365,
-  "total_detections": 110318,
+  "total_detections": 110571,
   "unique_species": 138,
-  "average_confidence": 0.8867,
+  "average_confidence": 0.8868,
   "classes": {
     "Amphibian": 24,
-    "Bird": 94018,
-    "Insect": 14757,
+    "Bird": 94262,
+    "Insect": 14758,
     "Mammal": 21,
-    "Unknown": 1498
+    "Unknown": 1506
   },
   "devices": {
-    "birdnetpi-b687": 110318
+    "birdnetpi-b687": 110571
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 17758
+      "count": 17832
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 16876
+      "count": 16914
     },
     {
       "species": "Eastern Yellow Robin",
@@ -29,11 +29,11 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 9000
+      "count": 9009
     },
     {
       "species": "Black Prince",
-      "count": 7518
+      "count": 7519
     },
     {
       "species": "Australasian Figbird",
@@ -41,15 +41,15 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 6886
+      "count": 6889
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6320
+      "count": 6338
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 5460
+      "count": 5516
     },
     {
       "species": "Green Grocer",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3139
+      "count": 3146
     },
     {
       "species": "Grey Shrikethrush",
@@ -69,7 +69,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1314
+      "count": 1329
     },
     {
       "species": "Wonga Pigeon",
@@ -81,15 +81,15 @@
     },
     {
       "species": "Grey Fantail",
-      "count": 1046
+      "count": 1048
     },
     {
       "species": "Noisy Friarbird",
-      "count": 882
+      "count": 886
     },
     {
       "species": "White-throated Gerygone",
-      "count": 668
+      "count": 670
     },
     {
       "species": "Laughing Kookaburra",
@@ -102,8 +102,8 @@
     "02:00": 131,
     "03:00": 27,
     "04:00": 1426,
-    "05:00": 8036,
-    "06:00": 7460,
+    "05:00": 8037,
+    "06:00": 7712,
     "07:00": 7389,
     "08:00": 7052,
     "09:00": 6689,
