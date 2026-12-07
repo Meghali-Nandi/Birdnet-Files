@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-07T11:00:14",
+  "generated_at": "2026-12-07T12:00:04",
   "export_days": 365,
-  "total_detections": 112076,
+  "total_detections": 112188,
   "unique_species": 138,
   "average_confidence": 0.8865,
   "classes": {
     "Amphibian": 24,
-    "Bird": 94817,
-    "Insect": 15690,
+    "Bird": 94864,
+    "Insect": 15754,
     "Mammal": 22,
-    "Unknown": 1523
+    "Unknown": 1524
   },
   "devices": {
-    "birdnetpi-b687": 112076
+    "birdnetpi-b687": 112188
   },
   "top_species": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 17057
+      "count": 17074
     },
     {
       "species": "Eastern Yellow Robin",
@@ -29,15 +29,15 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 9009
+      "count": 9027
     },
     {
       "species": "Black Prince",
-      "count": 8440
+      "count": 8471
     },
     {
       "species": "Australasian Figbird",
-      "count": 7007
+      "count": 7009
     },
     {
       "species": "Willie Wagtail",
@@ -45,7 +45,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6414
+      "count": 6417
     },
     {
       "species": "Sacred Kingfisher",
@@ -57,19 +57,19 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3213
+      "count": 3214
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1734
+      "count": 1736
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1423
+      "count": 1424
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1353
+      "count": 1354
     },
     {
       "species": "Wonga Pigeon",
@@ -89,7 +89,7 @@
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 691
+      "count": 694
     },
     {
       "species": "White-throated Gerygone",
@@ -107,8 +107,8 @@
     "07:00": 7618,
     "08:00": 7403,
     "09:00": 7213,
-    "10:00": 8459,
-    "11:00": 8199,
+    "10:00": 8464,
+    "11:00": 8306,
     "12:00": 6749,
     "13:00": 6410,
     "14:00": 6047,
