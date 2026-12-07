@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-07T14:00:01",
+  "generated_at": "2026-12-07T15:00:05",
   "export_days": 365,
-  "total_detections": 112271,
+  "total_detections": 112276,
   "unique_species": 138,
   "average_confidence": 0.8865,
   "classes": {
     "Amphibian": 24,
-    "Bird": 94942,
+    "Bird": 94947,
     "Insect": 15758,
     "Mammal": 22,
     "Unknown": 1525
   },
   "devices": {
-    "birdnetpi-b687": 112271
+    "birdnetpi-b687": 112276
   },
   "top_species": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 17087
+      "count": 17091
     },
     {
       "species": "Eastern Yellow Robin",
@@ -41,7 +41,7 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 6916
+      "count": 6917
     },
     {
       "species": "White-throated Treecreeper",
@@ -111,7 +111,7 @@
     "11:00": 8307,
     "12:00": 6756,
     "13:00": 6485,
-    "14:00": 6047,
+    "14:00": 6052,
     "15:00": 5833,
     "16:00": 5823,
     "17:00": 6965,
