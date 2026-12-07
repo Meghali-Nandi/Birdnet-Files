@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-07T16:00:02",
+  "generated_at": "2026-12-07T17:00:02",
   "export_days": 365,
-  "total_detections": 112347,
+  "total_detections": 112361,
   "unique_species": 138,
   "average_confidence": 0.8865,
   "classes": {
     "Amphibian": 24,
-    "Bird": 95017,
+    "Bird": 95030,
     "Insect": 15758,
     "Mammal": 22,
-    "Unknown": 1526
+    "Unknown": 1527
   },
   "devices": {
-    "birdnetpi-b687": 112347
+    "birdnetpi-b687": 112361
   },
   "top_species": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9650
+      "count": 9657
     },
     {
       "species": "Brown Gerygone",
@@ -41,7 +41,7 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 6919
+      "count": 6920
     },
     {
       "species": "White-throated Treecreeper",
@@ -85,11 +85,11 @@
     },
     {
       "species": "Noisy Friarbird",
-      "count": 911
+      "count": 912
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 699
+      "count": 703
     },
     {
       "species": "White-throated Gerygone",
@@ -113,7 +113,7 @@
     "13:00": 6485,
     "14:00": 6052,
     "15:00": 5904,
-    "16:00": 5823,
+    "16:00": 5837,
     "17:00": 6965,
     "18:00": 7167,
     "19:00": 6840,
