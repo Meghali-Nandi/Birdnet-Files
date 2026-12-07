@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-07T10:00:02",
+  "generated_at": "2026-12-07T11:00:14",
   "export_days": 365,
-  "total_detections": 111675,
+  "total_detections": 112076,
   "unique_species": 138,
-  "average_confidence": 0.8866,
+  "average_confidence": 0.8865,
   "classes": {
     "Amphibian": 24,
-    "Bird": 94775,
-    "Insect": 15335,
-    "Mammal": 21,
-    "Unknown": 1520
+    "Bird": 94817,
+    "Insect": 15690,
+    "Mammal": 22,
+    "Unknown": 1523
   },
   "devices": {
-    "birdnetpi-b687": 111675
+    "birdnetpi-b687": 112076
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 17895
+      "count": 17898
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 17044
+      "count": 17057
     },
     {
       "species": "Eastern Yellow Robin",
@@ -33,7 +33,7 @@
     },
     {
       "species": "Black Prince",
-      "count": 8095
+      "count": 8440
     },
     {
       "species": "Australasian Figbird",
@@ -45,7 +45,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6412
+      "count": 6414
     },
     {
       "species": "Sacred Kingfisher",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3195
+      "count": 3213
     },
     {
       "species": "Grey Shrikethrush",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1422
+      "count": 1423
     },
     {
       "species": "Paperbark Cicada",
@@ -85,11 +85,11 @@
     },
     {
       "species": "Noisy Friarbird",
-      "count": 893
+      "count": 895
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 688
+      "count": 691
     },
     {
       "species": "White-throated Gerygone",
@@ -107,7 +107,7 @@
     "07:00": 7618,
     "08:00": 7403,
     "09:00": 7213,
-    "10:00": 8058,
+    "10:00": 8459,
     "11:00": 8199,
     "12:00": 6749,
     "13:00": 6410,
