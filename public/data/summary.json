@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-08T07:00:12",
+  "generated_at": "2026-12-08T08:00:01",
   "export_days": 365,
-  "total_detections": 112570,
+  "total_detections": 112631,
   "unique_species": 139,
   "average_confidence": 0.8864,
   "classes": {
     "Amphibian": 25,
-    "Bird": 95218,
+    "Bird": 95279,
     "Insect": 15758,
     "Mammal": 25,
     "Unknown": 1544
   },
   "devices": {
-    "birdnetpi-b687": 112570
+    "birdnetpi-b687": 112631
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 17936
+      "count": 17954
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 17117
+      "count": 17130
     },
     {
       "species": "Eastern Yellow Robin",
@@ -29,7 +29,7 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 9036
+      "count": 9038
     },
     {
       "species": "Black Prince",
@@ -45,11 +45,11 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6466
+      "count": 6467
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 5516
+      "count": 5517
     },
     {
       "species": "Green Grocer",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3246
+      "count": 3259
     },
     {
       "species": "Grey Shrikethrush",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1449
+      "count": 1461
     },
     {
       "species": "Paperbark Cicada",
@@ -93,7 +93,7 @@
     },
     {
       "species": "White-throated Gerygone",
-      "count": 672
+      "count": 673
     }
   ],
   "hourly_counts": {
@@ -103,8 +103,8 @@
     "03:00": 27,
     "04:00": 1457,
     "05:00": 8127,
-    "06:00": 7783,
-    "07:00": 7618,
+    "06:00": 7784,
+    "07:00": 7678,
     "08:00": 7403,
     "09:00": 7213,
     "10:00": 8464,
