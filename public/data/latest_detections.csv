@@ -112377,3 +112377,34 @@ ts,device,class,species,confidence
 2026-12-07T22:49:51,birdnetpi-b687,Unknown,Domestic Dog,0.8652
 2026-12-07T22:50:25,birdnetpi-b687,Mammal,Common Ring-tailed Possum,0.7461
 2026-12-08T00:24:06,birdnetpi-b687,Amphibian,Eastern Banjo Frog,0.8967
+2026-12-08T04:17:02,birdnetpi-b687,Bird,Black-faced Monarch,0.8422
+2026-12-08T04:17:05,birdnetpi-b687,Bird,Black-faced Monarch,0.9739
+2026-12-08T04:24:29,birdnetpi-b687,Bird,Black-faced Monarch,0.984
+2026-12-08T04:30:43,birdnetpi-b687,Bird,Black-faced Monarch,0.9798
+2026-12-08T04:30:46,birdnetpi-b687,Bird,Black-faced Monarch,0.9672
+2026-12-08T04:42:40,birdnetpi-b687,Bird,Laughing Kookaburra,0.805
+2026-12-08T04:44:36,birdnetpi-b687,Bird,Black-faced Monarch,0.9923
+2026-12-08T04:45:12,birdnetpi-b687,Bird,Black-faced Monarch,0.9767
+2026-12-08T04:45:15,birdnetpi-b687,Bird,Black-faced Monarch,0.7788
+2026-12-08T04:45:24,birdnetpi-b687,Bird,Laughing Kookaburra,0.956
+2026-12-08T04:46:13,birdnetpi-b687,Bird,Laughing Kookaburra,0.901
+2026-12-08T04:46:22,birdnetpi-b687,Bird,Laughing Kookaburra,0.9385
+2026-12-08T04:46:25,birdnetpi-b687,Bird,Laughing Kookaburra,0.9805
+2026-12-08T04:46:28,birdnetpi-b687,Bird,Laughing Kookaburra,0.9615
+2026-12-08T04:50:24,birdnetpi-b687,Bird,Laughing Kookaburra,0.7795
+2026-12-08T04:50:27,birdnetpi-b687,Bird,Laughing Kookaburra,0.9967
+2026-12-08T04:50:30,birdnetpi-b687,Bird,Laughing Kookaburra,0.9982
+2026-12-08T04:50:33,birdnetpi-b687,Bird,Laughing Kookaburra,0.9918
+2026-12-08T04:50:36,birdnetpi-b687,Bird,Laughing Kookaburra,0.9971
+2026-12-08T04:50:39,birdnetpi-b687,Bird,Laughing Kookaburra,0.9992
+2026-12-08T04:50:42,birdnetpi-b687,Bird,Laughing Kookaburra,0.9988
+2026-12-08T04:50:45,birdnetpi-b687,Bird,Laughing Kookaburra,0.9982
+2026-12-08T04:50:48,birdnetpi-b687,Bird,Laughing Kookaburra,0.8829
+2026-12-08T04:51:33,birdnetpi-b687,Bird,Laughing Kookaburra,0.9218
+2026-12-08T04:51:48,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7325
+2026-12-08T04:52:12,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7146
+2026-12-08T04:53:12,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7029
+2026-12-08T04:54:44,birdnetpi-b687,Bird,Black-faced Monarch,0.9259
+2026-12-08T04:57:08,birdnetpi-b687,Bird,Black-faced Monarch,0.8784
+2026-12-08T04:59:11,birdnetpi-b687,Bird,Eastern Yellow Robin,0.892
+2026-12-08T04:59:17,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7093

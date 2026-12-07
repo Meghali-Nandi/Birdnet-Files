@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-08T04:00:01",
+  "generated_at": "2026-12-08T05:00:09",
   "export_days": 365,
-  "total_detections": 112378,
+  "total_detections": 112409,
   "unique_species": 139,
   "average_confidence": 0.8865,
   "classes": {
     "Amphibian": 25,
-    "Bird": 95037,
+    "Bird": 95068,
     "Insect": 15758,
     "Mammal": 25,
     "Unknown": 1533
   },
   "devices": {
-    "birdnetpi-b687": 112378
+    "birdnetpi-b687": 112409
   },
   "top_species": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9657
+      "count": 9662
     },
     {
       "species": "Brown Gerygone",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1424
+      "count": 1434
     },
     {
       "species": "Paperbark Cicada",
@@ -89,7 +89,7 @@
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 704
+      "count": 720
     },
     {
       "species": "White-throated Gerygone",
@@ -101,7 +101,7 @@
     "01:00": 154,
     "02:00": 131,
     "03:00": 27,
-    "04:00": 1426,
+    "04:00": 1457,
     "05:00": 8037,
     "06:00": 7712,
     "07:00": 7618,
