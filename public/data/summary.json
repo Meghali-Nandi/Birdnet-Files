@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-07T12:00:04",
+  "generated_at": "2026-12-07T13:00:01",
   "export_days": 365,
-  "total_detections": 112188,
+  "total_detections": 112196,
   "unique_species": 138,
   "average_confidence": 0.8865,
   "classes": {
     "Amphibian": 24,
-    "Bird": 94864,
-    "Insect": 15754,
+    "Bird": 94869,
+    "Insect": 15757,
     "Mammal": 22,
     "Unknown": 1524
   },
   "devices": {
-    "birdnetpi-b687": 112188
+    "birdnetpi-b687": 112196
   },
   "top_species": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 17074
+      "count": 17077
     },
     {
       "species": "Eastern Yellow Robin",
@@ -33,7 +33,7 @@
     },
     {
       "species": "Black Prince",
-      "count": 8471
+      "count": 8473
     },
     {
       "species": "Australasian Figbird",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3214
+      "count": 3216
     },
     {
       "species": "Grey Shrikethrush",
@@ -69,7 +69,7 @@
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1354
+      "count": 1355
     },
     {
       "species": "Wonga Pigeon",
@@ -108,8 +108,8 @@
     "08:00": 7403,
     "09:00": 7213,
     "10:00": 8464,
-    "11:00": 8306,
-    "12:00": 6749,
+    "11:00": 8307,
+    "12:00": 6756,
     "13:00": 6410,
     "14:00": 6047,
     "15:00": 5833,
