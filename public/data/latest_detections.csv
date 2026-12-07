@@ -112195,3 +112195,78 @@ ts,device,class,species,confidence
 2026-12-07T12:17:55,birdnetpi-b687,Bird,Olive-backed Oriole,0.8746
 2026-12-07T12:18:01,birdnetpi-b687,Bird,Olive-backed Oriole,0.7478
 2026-12-07T12:42:26,birdnetpi-b687,Insect,Black Prince,0.7684
+2026-12-07T13:02:18,birdnetpi-b687,Bird,Australasian Figbird,0.7152
+2026-12-07T13:02:30,birdnetpi-b687,Bird,Brown Gerygone,0.9465
+2026-12-07T13:04:36,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8144
+2026-12-07T13:04:54,birdnetpi-b687,Insect,Paperbark Cicada,0.7354
+2026-12-07T13:05:06,birdnetpi-b687,Bird,Scarlet Honeyeater,0.854
+2026-12-07T13:05:15,birdnetpi-b687,Unknown,Large-billed Scrubwren,0.7611
+2026-12-07T13:05:46,birdnetpi-b687,Bird,White-throated Treecreeper,0.8001
+2026-12-07T13:05:49,birdnetpi-b687,Bird,White-throated Treecreeper,0.7929
+2026-12-07T13:08:42,birdnetpi-b687,Bird,Olive-backed Oriole,0.8615
+2026-12-07T13:09:03,birdnetpi-b687,Bird,Laughing Kookaburra,0.8657
+2026-12-07T13:09:06,birdnetpi-b687,Bird,Laughing Kookaburra,0.8884
+2026-12-07T13:09:18,birdnetpi-b687,Bird,Laughing Kookaburra,0.8955
+2026-12-07T13:09:21,birdnetpi-b687,Bird,Laughing Kookaburra,0.887
+2026-12-07T13:11:06,birdnetpi-b687,Bird,Laughing Kookaburra,0.7
+2026-12-07T13:11:18,birdnetpi-b687,Bird,Olive-backed Oriole,0.9141
+2026-12-07T13:11:27,birdnetpi-b687,Bird,Olive-backed Oriole,0.7906
+2026-12-07T13:12:52,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8942
+2026-12-07T13:12:55,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9954
+2026-12-07T13:13:01,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9285
+2026-12-07T13:13:07,birdnetpi-b687,Bird,Lewin's Honeyeater,0.9991
+2026-12-07T13:13:10,birdnetpi-b687,Bird,Lewin's Honeyeater,0.9899
+2026-12-07T13:14:34,birdnetpi-b687,Bird,Olive-backed Oriole,0.7334
+2026-12-07T13:15:02,birdnetpi-b687,Bird,Brown Gerygone,0.7186
+2026-12-07T13:16:16,birdnetpi-b687,Bird,Olive-backed Oriole,0.7856
+2026-12-07T13:16:52,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7638
+2026-12-07T13:19:45,birdnetpi-b687,Bird,Olive-backed Oriole,0.9111
+2026-12-07T13:20:41,birdnetpi-b687,Bird,Brown Gerygone,0.963
+2026-12-07T13:20:47,birdnetpi-b687,Bird,Brown Gerygone,0.9523
+2026-12-07T13:20:50,birdnetpi-b687,Bird,Brown Gerygone,0.9399
+2026-12-07T13:20:53,birdnetpi-b687,Bird,White-throated Treecreeper,0.997
+2026-12-07T13:20:56,birdnetpi-b687,Bird,White-throated Treecreeper,0.9373
+2026-12-07T13:20:59,birdnetpi-b687,Bird,Brown Gerygone,0.7394
+2026-12-07T13:21:02,birdnetpi-b687,Bird,Noisy Friarbird,0.8088
+2026-12-07T13:21:05,birdnetpi-b687,Bird,Noisy Friarbird,0.7962
+2026-12-07T13:21:08,birdnetpi-b687,Bird,Noisy Friarbird,0.9147
+2026-12-07T13:21:08,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9182
+2026-12-07T13:21:11,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7377
+2026-12-07T13:21:11,birdnetpi-b687,Bird,Noisy Friarbird,0.8168
+2026-12-07T13:21:14,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7643
+2026-12-07T13:21:17,birdnetpi-b687,Bird,Noisy Friarbird,0.8684
+2026-12-07T13:21:20,birdnetpi-b687,Bird,White-throated Treecreeper,0.7088
+2026-12-07T13:21:20,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7751
+2026-12-07T13:21:23,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7607
+2026-12-07T13:21:26,birdnetpi-b687,Bird,White-throated Treecreeper,0.7554
+2026-12-07T13:21:26,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9643
+2026-12-07T13:21:29,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9009
+2026-12-07T13:21:35,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7565
+2026-12-07T13:21:38,birdnetpi-b687,Bird,White-throated Treecreeper,0.7771
+2026-12-07T13:21:38,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7834
+2026-12-07T13:21:44,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9438
+2026-12-07T13:21:47,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7201
+2026-12-07T13:22:02,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8748
+2026-12-07T13:22:05,birdnetpi-b687,Bird,White-throated Treecreeper,0.9039
+2026-12-07T13:22:08,birdnetpi-b687,Bird,White-throated Treecreeper,0.8771
+2026-12-07T13:22:11,birdnetpi-b687,Bird,White-throated Treecreeper,0.9396
+2026-12-07T13:22:26,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8873
+2026-12-07T13:22:44,birdnetpi-b687,Bird,Noisy Friarbird,0.8486
+2026-12-07T13:23:17,birdnetpi-b687,Bird,Noisy Friarbird,0.7566
+2026-12-07T13:23:20,birdnetpi-b687,Bird,Noisy Friarbird,0.8033
+2026-12-07T13:23:23,birdnetpi-b687,Bird,Noisy Friarbird,0.9694
+2026-12-07T13:23:29,birdnetpi-b687,Bird,Noisy Friarbird,0.9519
+2026-12-07T13:23:32,birdnetpi-b687,Bird,Noisy Friarbird,0.9382
+2026-12-07T13:23:35,birdnetpi-b687,Bird,Noisy Friarbird,0.7197
+2026-12-07T13:23:38,birdnetpi-b687,Bird,Noisy Friarbird,0.9717
+2026-12-07T13:23:41,birdnetpi-b687,Bird,Noisy Friarbird,0.7266
+2026-12-07T13:23:47,birdnetpi-b687,Bird,Noisy Friarbird,0.9408
+2026-12-07T13:23:53,birdnetpi-b687,Bird,Olive-backed Oriole,0.8655
+2026-12-07T13:24:02,birdnetpi-b687,Bird,Olive-backed Oriole,0.9657
+2026-12-07T13:24:29,birdnetpi-b687,Bird,Noisy Friarbird,0.7879
+2026-12-07T13:25:49,birdnetpi-b687,Bird,Lewin's Honeyeater,0.738
+2026-12-07T13:26:25,birdnetpi-b687,Bird,Olive-backed Oriole,0.9999
+2026-12-07T13:26:58,birdnetpi-b687,Bird,Lewin's Honeyeater,0.8752
+2026-12-07T13:58:57,birdnetpi-b687,Bird,Olive-backed Oriole,0.8635
+2026-12-07T13:59:00,birdnetpi-b687,Bird,Australasian Figbird,0.8021
+2026-12-07T13:59:03,birdnetpi-b687,Bird,Australasian Figbird,0.7153

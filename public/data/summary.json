@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-07T13:00:01",
+  "generated_at": "2026-12-07T14:00:01",
   "export_days": 365,
-  "total_detections": 112196,
+  "total_detections": 112271,
   "unique_species": 138,
   "average_confidence": 0.8865,
   "classes": {
     "Amphibian": 24,
-    "Bird": 94869,
-    "Insect": 15757,
+    "Bird": 94942,
+    "Insect": 15758,
     "Mammal": 22,
-    "Unknown": 1524
+    "Unknown": 1525
   },
   "devices": {
-    "birdnetpi-b687": 112196
+    "birdnetpi-b687": 112271
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 17898
+      "count": 17901
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 17077
+      "count": 17087
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9634
+      "count": 9650
     },
     {
       "species": "Brown Gerygone",
-      "count": 9027
+      "count": 9033
     },
     {
       "species": "Black Prince",
@@ -37,7 +37,7 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 7009
+      "count": 7012
     },
     {
       "species": "Willie Wagtail",
@@ -45,7 +45,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6417
+      "count": 6427
     },
     {
       "species": "Sacred Kingfisher",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3216
+      "count": 3220
     },
     {
       "species": "Grey Shrikethrush",
@@ -69,7 +69,7 @@
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1355
+      "count": 1356
     },
     {
       "species": "Wonga Pigeon",
@@ -85,11 +85,11 @@
     },
     {
       "species": "Noisy Friarbird",
-      "count": 895
+      "count": 911
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 694
+      "count": 699
     },
     {
       "species": "White-throated Gerygone",
@@ -110,7 +110,7 @@
     "10:00": 8464,
     "11:00": 8307,
     "12:00": 6756,
-    "13:00": 6410,
+    "13:00": 6485,
     "14:00": 6047,
     "15:00": 5833,
     "16:00": 5823,
