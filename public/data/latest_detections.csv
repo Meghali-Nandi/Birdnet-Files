@@ -112371,3 +112371,6 @@ ts,device,class,species,confidence
 2026-12-07T19:38:32,birdnetpi-b687,Bird,Brown Gerygone,0.913
 2026-12-07T19:56:00,birdnetpi-b687,Mammal,Common Brushtail Possum,0.8422
 2026-12-07T20:14:26,birdnetpi-b687,Bird,Laughing Kookaburra,0.9674
+2026-12-07T21:03:40,birdnetpi-b687,Unknown,Domestic Dog,0.8773
+2026-12-07T21:04:55,birdnetpi-b687,Unknown,Domestic Dog,0.8242
+2026-12-07T21:05:07,birdnetpi-b687,Unknown,Domestic Dog,0.7428
