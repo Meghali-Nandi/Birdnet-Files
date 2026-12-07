@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-07T17:00:02",
+  "generated_at": "2026-12-07T18:00:02",
   "export_days": 365,
-  "total_detections": 112361,
+  "total_detections": 112367,
   "unique_species": 138,
   "average_confidence": 0.8865,
   "classes": {
     "Amphibian": 24,
-    "Bird": 95030,
+    "Bird": 95035,
     "Insect": 15758,
-    "Mammal": 22,
+    "Mammal": 23,
     "Unknown": 1527
   },
   "devices": {
-    "birdnetpi-b687": 112361
+    "birdnetpi-b687": 112367
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 17926
+      "count": 17927
     },
     {
       "species": "Olive-backed Oriole",
@@ -41,11 +41,11 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 6920
+      "count": 6921
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6430
+      "count": 6432
     },
     {
       "species": "Sacred Kingfisher",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3226
+      "count": 3227
     },
     {
       "species": "Grey Shrikethrush",
@@ -114,7 +114,7 @@
     "14:00": 6052,
     "15:00": 5904,
     "16:00": 5837,
-    "17:00": 6965,
+    "17:00": 6971,
     "18:00": 7167,
     "19:00": 6840,
     "20:00": 3534,
