@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-07T19:00:01",
+  "generated_at": "2026-12-07T20:00:09",
   "export_days": 365,
-  "total_detections": 112368,
+  "total_detections": 112371,
   "unique_species": 138,
   "average_confidence": 0.8865,
   "classes": {
     "Amphibian": 24,
-    "Bird": 95035,
+    "Bird": 95036,
     "Insect": 15758,
-    "Mammal": 23,
-    "Unknown": 1528
+    "Mammal": 24,
+    "Unknown": 1529
   },
   "devices": {
-    "birdnetpi-b687": 112368
+    "birdnetpi-b687": 112371
   },
   "top_species": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 9033
+      "count": 9034
     },
     {
       "species": "Black Prince",
@@ -116,7 +116,7 @@
     "16:00": 5837,
     "17:00": 6971,
     "18:00": 7168,
-    "19:00": 6840,
+    "19:00": 6843,
     "20:00": 3534,
     "21:00": 73,
     "22:00": 79,

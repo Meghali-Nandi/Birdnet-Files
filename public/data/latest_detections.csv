@@ -112367,3 +112367,6 @@ ts,device,class,species,confidence
 2026-12-07T17:48:13,birdnetpi-b687,Bird,Lewin's Honeyeater,0.7495
 2026-12-07T17:55:14,birdnetpi-b687,Bird,Willie Wagtail,0.7089
 2026-12-07T18:19:37,birdnetpi-b687,Unknown,Domestic Dog,0.8587
+2026-12-07T19:12:20,birdnetpi-b687,Unknown,Domestic Dog,0.8948
+2026-12-07T19:38:32,birdnetpi-b687,Bird,Brown Gerygone,0.913
+2026-12-07T19:56:00,birdnetpi-b687,Mammal,Common Brushtail Possum,0.8422
