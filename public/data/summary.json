@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-09T04:00:01",
+  "generated_at": "2026-12-09T05:00:02",
   "export_days": 365,
-  "total_detections": 116114,
+  "total_detections": 116176,
   "unique_species": 142,
   "average_confidence": 0.8865,
   "classes": {
     "Amphibian": 25,
-    "Bird": 98379,
+    "Bird": 98441,
     "Insect": 16125,
     "Mammal": 25,
     "Unknown": 1560
   },
   "devices": {
-    "birdnetpi-b687": 116114
+    "birdnetpi-b687": 116176
   },
   "top_species": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9721
+      "count": 9734
     },
     {
       "species": "Brown Gerygone",
@@ -41,7 +41,7 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 6977
+      "count": 6983
     },
     {
       "species": "White-throated Treecreeper",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1508
+      "count": 1524
     },
     {
       "species": "Paperbark Cicada",
@@ -80,12 +80,12 @@
       "count": 1138
     },
     {
-      "species": "Grey Fantail",
-      "count": 1056
+      "species": "Laughing Kookaburra",
+      "count": 1061
     },
     {
-      "species": "Laughing Kookaburra",
-      "count": 1034
+      "species": "Grey Fantail",
+      "count": 1056
     },
     {
       "species": "Noisy Friarbird",
@@ -101,7 +101,7 @@
     "01:00": 155,
     "02:00": 131,
     "03:00": 27,
-    "04:00": 1457,
+    "04:00": 1519,
     "05:00": 8127,
     "06:00": 7784,
     "07:00": 7678,
