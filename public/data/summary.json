@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-08T19:00:08",
+  "generated_at": "2026-12-08T20:00:18",
   "export_days": 365,
-  "total_detections": 115437,
+  "total_detections": 115796,
   "unique_species": 141,
   "average_confidence": 0.8864,
   "classes": {
     "Amphibian": 25,
-    "Bird": 98048,
-    "Insect": 15792,
+    "Bird": 98374,
+    "Insect": 15824,
     "Mammal": 25,
-    "Unknown": 1547
+    "Unknown": 1548
   },
   "devices": {
-    "birdnetpi-b687": 115437
+    "birdnetpi-b687": 115796
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 19082
+      "count": 19171
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 17699
+      "count": 17701
     },
     {
       "species": "Eastern Yellow Robin",
@@ -29,7 +29,7 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 9142
+      "count": 9249
     },
     {
       "species": "Black Prince",
@@ -37,11 +37,11 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 7236
+      "count": 7302
     },
     {
       "species": "Willie Wagtail",
-      "count": 6954
+      "count": 6977
     },
     {
       "species": "White-throated Treecreeper",
@@ -49,7 +49,7 @@
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 5550
+      "count": 5551
     },
     {
       "species": "Green Grocer",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3373
+      "count": 3384
     },
     {
       "species": "Grey Shrikethrush",
@@ -69,7 +69,7 @@
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1376
+      "count": 1386
     },
     {
       "species": "Wonga Pigeon",
@@ -85,7 +85,7 @@
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 1003
+      "count": 1029
     },
     {
       "species": "Noisy Friarbird",
@@ -115,8 +115,8 @@
     "15:00": 6299,
     "16:00": 6102,
     "17:00": 7176,
-    "18:00": 7507,
-    "19:00": 6843,
+    "18:00": 7511,
+    "19:00": 7198,
     "20:00": 3535,
     "21:00": 76,
     "22:00": 81,
