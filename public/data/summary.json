@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-09T09:00:03",
+  "generated_at": "2026-12-09T10:00:03",
   "export_days": 365,
-  "total_detections": 116724,
+  "total_detections": 116963,
   "unique_species": 143,
-  "average_confidence": 0.8864,
+  "average_confidence": 0.8863,
   "classes": {
     "Amphibian": 25,
-    "Bird": 98961,
-    "Insect": 16152,
+    "Bird": 99032,
+    "Insect": 16320,
     "Mammal": 25,
     "Unknown": 1561
   },
   "devices": {
-    "birdnetpi-b687": 116724
+    "birdnetpi-b687": 116963
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 19303
+      "count": 19312
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 17788
+      "count": 17796
     },
     {
       "species": "Eastern Yellow Robin",
@@ -29,15 +29,15 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 9252
+      "count": 9254
     },
     {
       "species": "Black Prince",
-      "count": 8511
+      "count": 8667
     },
     {
       "species": "Australasian Figbird",
-      "count": 7346
+      "count": 7355
     },
     {
       "species": "Willie Wagtail",
@@ -45,7 +45,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6573
+      "count": 6575
     },
     {
       "species": "Sacred Kingfisher",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3404
+      "count": 3415
     },
     {
       "species": "Grey Shrikethrush",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1583
+      "count": 1600
     },
     {
       "species": "Paperbark Cicada",
@@ -81,7 +81,7 @@
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 1111
+      "count": 1117
     },
     {
       "species": "Grey Fantail",
@@ -93,7 +93,7 @@
     },
     {
       "species": "White-throated Gerygone",
-      "count": 689
+      "count": 693
     }
   ],
   "hourly_counts": {
@@ -106,7 +106,7 @@
     "06:00": 7902,
     "07:00": 7816,
     "08:00": 7680,
-    "09:00": 7588,
+    "09:00": 7827,
     "10:00": 8596,
     "11:00": 8487,
     "12:00": 6973,
