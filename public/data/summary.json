@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-08T10:00:03",
+  "generated_at": "2026-12-08T11:00:05",
   "export_days": 365,
-  "total_detections": 113135,
+  "total_detections": 113268,
   "unique_species": 139,
-  "average_confidence": 0.8864,
+  "average_confidence": 0.8863,
   "classes": {
     "Amphibian": 25,
-    "Bird": 95783,
-    "Insect": 15758,
+    "Bird": 95905,
+    "Insect": 15769,
     "Mammal": 25,
     "Unknown": 1544
   },
   "devices": {
-    "birdnetpi-b687": 113135
+    "birdnetpi-b687": 113268
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 18117
+      "count": 18132
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 17292
+      "count": 17338
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9662
+      "count": 9663
     },
     {
       "species": "Brown Gerygone",
-      "count": 9061
+      "count": 9066
     },
     {
       "species": "Black Prince",
-      "count": 8473
+      "count": 8479
     },
     {
       "species": "Australasian Figbird",
-      "count": 7028
+      "count": 7029
     },
     {
       "species": "Willie Wagtail",
@@ -57,27 +57,27 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3279
+      "count": 3296
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1778
+      "count": 1781
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1485
+      "count": 1497
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1356
+      "count": 1359
     },
     {
       "species": "Wonga Pigeon",
-      "count": 1141
+      "count": 1153
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1134
+      "count": 1137
     },
     {
       "species": "Grey Fantail",
@@ -89,7 +89,7 @@
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 729
+      "count": 734
     },
     {
       "species": "White-throated Gerygone",
@@ -106,8 +106,8 @@
     "06:00": 7784,
     "07:00": 7678,
     "08:00": 7534,
-    "09:00": 7586,
-    "10:00": 8464,
+    "09:00": 7588,
+    "10:00": 8595,
     "11:00": 8307,
     "12:00": 6756,
     "13:00": 6485,
