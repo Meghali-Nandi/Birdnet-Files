@@ -116104,3 +116104,6 @@ ts,device,class,species,confidence
 2026-12-08T20:29:48,birdnetpi-b687,Insect,Green Grocer,0.997
 2026-12-08T20:29:55,birdnetpi-b687,Insect,Green Grocer,0.9982
 2026-12-08T20:35:12,birdnetpi-b687,Insect,Silver Princess,0.8363
+2026-12-08T22:40:23,birdnetpi-b687,Unknown,White-striped Free-tailed Bat,0.8128
+2026-12-08T22:40:26,birdnetpi-b687,Unknown,White-striped Free-tailed Bat,0.7029
+2026-12-08T22:40:32,birdnetpi-b687,Unknown,White-striped Free-tailed Bat,0.7731
