@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-10T05:00:01",
+  "generated_at": "2026-12-10T06:00:04",
   "export_days": 365,
-  "total_detections": 121240,
+  "total_detections": 121369,
   "unique_species": 143,
   "average_confidence": 0.8861,
   "classes": {
     "Amphibian": 25,
-    "Bird": 101262,
+    "Bird": 101391,
     "Insect": 18341,
     "Mammal": 26,
     "Unknown": 1586
   },
   "devices": {
-    "birdnetpi-b687": 121240
+    "birdnetpi-b687": 121369
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 20152
+      "count": 20186
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 18398
+      "count": 18402
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9764
+      "count": 9784
     },
     {
       "species": "Black Prince",
@@ -37,7 +37,7 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 7410
+      "count": 7424
     },
     {
       "species": "Willie Wagtail",
@@ -45,7 +45,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6613
+      "count": 6623
     },
     {
       "species": "Green Grocer",
@@ -57,15 +57,15 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3503
+      "count": 3512
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1825
+      "count": 1827
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1646
+      "count": 1675
     },
     {
       "species": "Paperbark Cicada",
@@ -81,7 +81,7 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1140
+      "count": 1141
     },
     {
       "species": "Grey Fantail",
@@ -102,7 +102,7 @@
     "02:00": 131,
     "03:00": 27,
     "04:00": 1538,
-    "05:00": 8270,
+    "05:00": 8399,
     "06:00": 7902,
     "07:00": 7816,
     "08:00": 7680,
