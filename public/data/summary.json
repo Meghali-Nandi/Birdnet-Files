@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-10T06:00:04",
+  "generated_at": "2026-12-10T07:00:01",
   "export_days": 365,
-  "total_detections": 121369,
+  "total_detections": 121521,
   "unique_species": 143,
   "average_confidence": 0.8861,
   "classes": {
     "Amphibian": 25,
-    "Bird": 101391,
+    "Bird": 101543,
     "Insect": 18341,
     "Mammal": 26,
     "Unknown": 1586
   },
   "devices": {
-    "birdnetpi-b687": 121369
+    "birdnetpi-b687": 121521
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 20186
+      "count": 20247
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 18402
+      "count": 18405
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9784
+      "count": 9786
     },
     {
       "species": "Black Prince",
@@ -41,11 +41,11 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7025
+      "count": 7027
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6623
+      "count": 6670
     },
     {
       "species": "Green Grocer",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3512
+      "count": 3519
     },
     {
       "species": "Grey Shrikethrush",
@@ -76,12 +76,12 @@
       "count": 1197
     },
     {
-      "species": "Laughing Kookaburra",
-      "count": 1151
+      "species": "Eastern Whipbird",
+      "count": 1167
     },
     {
-      "species": "Eastern Whipbird",
-      "count": 1141
+      "species": "Laughing Kookaburra",
+      "count": 1151
     },
     {
       "species": "Grey Fantail",
@@ -89,7 +89,7 @@
     },
     {
       "species": "Noisy Friarbird",
-      "count": 984
+      "count": 986
     },
     {
       "species": "Razor Grinder",
@@ -102,8 +102,8 @@
     "02:00": 131,
     "03:00": 27,
     "04:00": 1538,
-    "05:00": 8399,
-    "06:00": 7902,
+    "05:00": 8400,
+    "06:00": 8053,
     "07:00": 7816,
     "08:00": 7680,
     "09:00": 7827,
