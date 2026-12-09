@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-09T18:00:02",
+  "generated_at": "2026-12-09T19:00:02",
   "export_days": 365,
-  "total_detections": 119948,
+  "total_detections": 120328,
   "unique_species": 143,
   "average_confidence": 0.8859,
   "classes": {
     "Amphibian": 25,
-    "Bird": 100605,
+    "Bird": 100985,
     "Insect": 17728,
     "Mammal": 25,
     "Unknown": 1565
   },
   "devices": {
-    "birdnetpi-b687": 119948
+    "birdnetpi-b687": 120328
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 19831
+      "count": 20024
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 18374
+      "count": 18398
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9760
+      "count": 9764
     },
     {
       "species": "Black Prince",
@@ -33,7 +33,7 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 9317
+      "count": 9419
     },
     {
       "species": "Australasian Figbird",
@@ -41,15 +41,15 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7018
+      "count": 7019
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6591
+      "count": 6613
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 5582
+      "count": 5590
     },
     {
       "species": "Green Grocer",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3489
+      "count": 3495
     },
     {
       "species": "Grey Shrikethrush",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1638
+      "count": 1645
     },
     {
       "species": "Paperbark Cicada",
@@ -81,19 +81,19 @@
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 1134
+      "count": 1136
     },
     {
       "species": "Grey Fantail",
-      "count": 1062
+      "count": 1065
     },
     {
       "species": "Noisy Friarbird",
-      "count": 980
+      "count": 984
     },
     {
       "species": "White-throated Gerygone",
-      "count": 713
+      "count": 714
     }
   ],
   "hourly_counts": {
@@ -114,8 +114,8 @@
     "14:00": 6708,
     "15:00": 6576,
     "16:00": 6358,
-    "17:00": 7454,
-    "18:00": 7511,
+    "17:00": 7455,
+    "18:00": 7890,
     "19:00": 7201,
     "20:00": 3841,
     "21:00": 76,
