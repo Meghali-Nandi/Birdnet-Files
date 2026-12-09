@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-10T04:00:03",
+  "generated_at": "2026-12-10T05:00:01",
   "export_days": 365,
-  "total_detections": 121224,
+  "total_detections": 121240,
   "unique_species": 143,
   "average_confidence": 0.8861,
   "classes": {
     "Amphibian": 25,
-    "Bird": 101246,
+    "Bird": 101262,
     "Insect": 18341,
     "Mammal": 26,
     "Unknown": 1586
   },
   "devices": {
-    "birdnetpi-b687": 121224
+    "birdnetpi-b687": 121240
   },
   "top_species": [
     {
@@ -65,7 +65,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1645
+      "count": 1646
     },
     {
       "species": "Paperbark Cicada",
@@ -76,12 +76,12 @@
       "count": 1197
     },
     {
-      "species": "Eastern Whipbird",
-      "count": 1140
+      "species": "Laughing Kookaburra",
+      "count": 1151
     },
     {
-      "species": "Laughing Kookaburra",
-      "count": 1136
+      "species": "Eastern Whipbird",
+      "count": 1140
     },
     {
       "species": "Grey Fantail",
@@ -101,7 +101,7 @@
     "01:00": 155,
     "02:00": 131,
     "03:00": 27,
-    "04:00": 1522,
+    "04:00": 1538,
     "05:00": 8270,
     "06:00": 7902,
     "07:00": 7816,
