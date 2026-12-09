@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-09T17:00:03",
+  "generated_at": "2026-12-09T18:00:02",
   "export_days": 365,
-  "total_detections": 119668,
+  "total_detections": 119948,
   "unique_species": 143,
   "average_confidence": 0.8859,
   "classes": {
     "Amphibian": 25,
-    "Bird": 100327,
+    "Bird": 100605,
     "Insect": 17728,
     "Mammal": 25,
-    "Unknown": 1563
+    "Unknown": 1565
   },
   "devices": {
-    "birdnetpi-b687": 119668
+    "birdnetpi-b687": 119948
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 19716
+      "count": 19831
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 18350
+      "count": 18374
     },
     {
       "species": "Eastern Yellow Robin",
@@ -33,15 +33,15 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 9276
+      "count": 9317
     },
     {
       "species": "Australasian Figbird",
-      "count": 7402
+      "count": 7410
     },
     {
       "species": "Willie Wagtail",
-      "count": 7012
+      "count": 7018
     },
     {
       "species": "White-throated Treecreeper",
@@ -49,7 +49,7 @@
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 5576
+      "count": 5582
     },
     {
       "species": "Green Grocer",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3483
+      "count": 3489
     },
     {
       "species": "Grey Shrikethrush",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1636
+      "count": 1638
     },
     {
       "species": "Paperbark Cicada",
@@ -73,7 +73,7 @@
     },
     {
       "species": "Wonga Pigeon",
-      "count": 1158
+      "count": 1197
     },
     {
       "species": "Eastern Whipbird",
@@ -85,15 +85,15 @@
     },
     {
       "species": "Grey Fantail",
-      "count": 1059
+      "count": 1062
     },
     {
       "species": "Noisy Friarbird",
-      "count": 954
+      "count": 980
     },
     {
       "species": "White-throated Gerygone",
-      "count": 712
+      "count": 713
     }
   ],
   "hourly_counts": {
@@ -113,8 +113,8 @@
     "13:00": 7095,
     "14:00": 6708,
     "15:00": 6576,
-    "16:00": 6356,
-    "17:00": 7176,
+    "16:00": 6358,
+    "17:00": 7454,
     "18:00": 7511,
     "19:00": 7201,
     "20:00": 3841,
