@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-09T20:00:03",
+  "generated_at": "2026-12-09T21:00:04",
   "export_days": 365,
-  "total_detections": 120720,
+  "total_detections": 121204,
   "unique_species": 143,
-  "average_confidence": 0.8859,
+  "average_confidence": 0.8861,
   "classes": {
     "Amphibian": 25,
     "Bird": 101246,
-    "Insect": 17857,
+    "Insect": 18341,
     "Mammal": 26,
     "Unknown": 1566
   },
   "devices": {
-    "birdnetpi-b687": 120720
+    "birdnetpi-b687": 121204
   },
   "top_species": [
     {
@@ -48,12 +48,12 @@
       "count": 6613
     },
     {
-      "species": "Sacred Kingfisher",
-      "count": 5591
+      "species": "Green Grocer",
+      "count": 5821
     },
     {
-      "species": "Green Grocer",
-      "count": 5492
+      "species": "Sacred Kingfisher",
+      "count": 5591
     },
     {
       "species": "Lewin's Honeyeater",
@@ -93,7 +93,7 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 799
+      "count": 954
     }
   ],
   "hourly_counts": {
@@ -117,7 +117,7 @@
     "17:00": 7455,
     "18:00": 7891,
     "19:00": 7592,
-    "20:00": 3841,
+    "20:00": 4325,
     "21:00": 76,
     "22:00": 84,
     "23:00": 95
