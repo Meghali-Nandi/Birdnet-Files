@@ -122649,3 +122649,281 @@ ts,device,class,species,confidence
 2026-12-10T10:59:29,birdnetpi-b687,Insect,Black Prince,0.7309
 2026-12-10T10:59:32,birdnetpi-b687,Insect,Black Prince,0.86
 2026-12-10T10:59:41,birdnetpi-b687,Insect,Black Prince,0.7208
+2026-12-10T11:00:22,birdnetpi-b687,Insect,Black Prince,0.736
+2026-12-10T11:00:25,birdnetpi-b687,Insect,Black Prince,0.9752
+2026-12-10T11:00:31,birdnetpi-b687,Insect,Black Prince,0.7462
+2026-12-10T11:00:34,birdnetpi-b687,Insect,Black Prince,0.9211
+2026-12-10T11:01:18,birdnetpi-b687,Bird,Lewin's Honeyeater,0.7512
+2026-12-10T11:01:24,birdnetpi-b687,Insect,Black Prince,0.7252
+2026-12-10T11:01:33,birdnetpi-b687,Insect,Black Prince,0.7832
+2026-12-10T11:01:48,birdnetpi-b687,Insect,Black Prince,0.7559
+2026-12-10T11:01:51,birdnetpi-b687,Insect,Black Prince,0.8168
+2026-12-10T11:01:57,birdnetpi-b687,Insect,Black Prince,0.8954
+2026-12-10T11:02:31,birdnetpi-b687,Insect,Black Prince,0.7963
+2026-12-10T11:02:40,birdnetpi-b687,Insect,Black Prince,0.9248
+2026-12-10T11:02:43,birdnetpi-b687,Insect,Black Prince,0.9224
+2026-12-10T11:02:52,birdnetpi-b687,Insect,Black Prince,0.8928
+2026-12-10T11:02:55,birdnetpi-b687,Insect,Black Prince,0.9153
+2026-12-10T11:03:22,birdnetpi-b687,Insect,Black Prince,0.7234
+2026-12-10T11:04:33,birdnetpi-b687,Bird,Satin Bowerbird,0.7373
+2026-12-10T11:04:48,birdnetpi-b687,Insect,Black Prince,0.8135
+2026-12-10T11:05:21,birdnetpi-b687,Bird,Brown Gerygone,0.7554
+2026-12-10T11:05:27,birdnetpi-b687,Bird,Brown Gerygone,0.7652
+2026-12-10T11:05:33,birdnetpi-b687,Bird,Brown Gerygone,0.8052
+2026-12-10T11:05:36,birdnetpi-b687,Bird,Brown Gerygone,0.9779
+2026-12-10T11:05:45,birdnetpi-b687,Bird,Brown Gerygone,0.8535
+2026-12-10T11:05:48,birdnetpi-b687,Bird,Brown Gerygone,0.9401
+2026-12-10T11:05:51,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7177
+2026-12-10T11:05:57,birdnetpi-b687,Bird,Eastern Yellow Robin,0.783
+2026-12-10T11:06:12,birdnetpi-b687,Bird,White-throated Treecreeper,0.7069
+2026-12-10T11:06:36,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7556
+2026-12-10T11:06:39,birdnetpi-b687,Bird,Eastern Yellow Robin,0.774
+2026-12-10T11:06:57,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7908
+2026-12-10T11:07:03,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7854
+2026-12-10T11:09:46,birdnetpi-b687,Bird,Noisy Friarbird,0.9715
+2026-12-10T11:09:49,birdnetpi-b687,Bird,Noisy Friarbird,0.9994
+2026-12-10T11:09:52,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8139
+2026-12-10T11:09:55,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9858
+2026-12-10T11:10:10,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8227
+2026-12-10T11:10:19,birdnetpi-b687,Bird,Satin Bowerbird,0.7061
+2026-12-10T11:10:57,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7462
+2026-12-10T11:11:12,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8745
+2026-12-10T11:11:15,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7559
+2026-12-10T11:11:18,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9671
+2026-12-10T11:11:27,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9113
+2026-12-10T11:11:30,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9868
+2026-12-10T11:12:33,birdnetpi-b687,Insect,Eastern Double Drummer,0.888
+2026-12-10T11:12:36,birdnetpi-b687,Insect,Eastern Double Drummer,0.9933
+2026-12-10T11:12:39,birdnetpi-b687,Insect,Eastern Double Drummer,0.9854
+2026-12-10T11:12:42,birdnetpi-b687,Insect,Eastern Double Drummer,0.9832
+2026-12-10T11:12:45,birdnetpi-b687,Insect,Eastern Double Drummer,0.9947
+2026-12-10T11:12:54,birdnetpi-b687,Insect,Eastern Double Drummer,0.9662
+2026-12-10T11:12:57,birdnetpi-b687,Insect,Eastern Double Drummer,0.8349
+2026-12-10T11:12:57,birdnetpi-b687,Bird,Lewin's Honeyeater,0.9632
+2026-12-10T11:13:00,birdnetpi-b687,Insect,Eastern Double Drummer,0.8949
+2026-12-10T11:13:03,birdnetpi-b687,Insect,Eastern Double Drummer,0.9965
+2026-12-10T11:13:06,birdnetpi-b687,Insect,Eastern Double Drummer,0.9985
+2026-12-10T11:13:09,birdnetpi-b687,Insect,Eastern Double Drummer,0.9695
+2026-12-10T11:13:12,birdnetpi-b687,Insect,Eastern Double Drummer,0.8618
+2026-12-10T11:13:15,birdnetpi-b687,Insect,Eastern Double Drummer,0.9879
+2026-12-10T11:13:24,birdnetpi-b687,Insect,Eastern Double Drummer,0.9821
+2026-12-10T11:13:27,birdnetpi-b687,Insect,Eastern Double Drummer,0.9874
+2026-12-10T11:13:30,birdnetpi-b687,Insect,Eastern Double Drummer,0.9821
+2026-12-10T11:13:33,birdnetpi-b687,Insect,Eastern Double Drummer,0.9793
+2026-12-10T11:13:36,birdnetpi-b687,Insect,Eastern Double Drummer,0.8438
+2026-12-10T11:13:39,birdnetpi-b687,Insect,Eastern Double Drummer,0.9184
+2026-12-10T11:13:42,birdnetpi-b687,Insect,Eastern Double Drummer,0.9801
+2026-12-10T11:13:45,birdnetpi-b687,Insect,Eastern Double Drummer,0.894
+2026-12-10T11:13:48,birdnetpi-b687,Insect,Eastern Double Drummer,0.9911
+2026-12-10T11:13:51,birdnetpi-b687,Insect,Eastern Double Drummer,0.9861
+2026-12-10T11:13:54,birdnetpi-b687,Insect,Eastern Double Drummer,0.7756
+2026-12-10T11:13:58,birdnetpi-b687,Insect,Eastern Double Drummer,0.7314
+2026-12-10T11:14:04,birdnetpi-b687,Insect,Eastern Double Drummer,0.9683
+2026-12-10T11:14:07,birdnetpi-b687,Insect,Eastern Double Drummer,0.9484
+2026-12-10T11:14:10,birdnetpi-b687,Insect,Eastern Double Drummer,0.9918
+2026-12-10T11:14:16,birdnetpi-b687,Insect,Eastern Double Drummer,0.9497
+2026-12-10T11:14:19,birdnetpi-b687,Insect,Eastern Double Drummer,0.7894
+2026-12-10T11:14:22,birdnetpi-b687,Insect,Eastern Double Drummer,0.996
+2026-12-10T11:14:25,birdnetpi-b687,Insect,Eastern Double Drummer,0.9958
+2026-12-10T11:14:33,birdnetpi-b687,Insect,Eastern Double Drummer,0.9871
+2026-12-10T11:14:36,birdnetpi-b687,Insect,Eastern Double Drummer,0.9743
+2026-12-10T11:14:39,birdnetpi-b687,Insect,Eastern Double Drummer,0.8604
+2026-12-10T11:14:42,birdnetpi-b687,Insect,Eastern Double Drummer,0.9762
+2026-12-10T11:14:45,birdnetpi-b687,Insect,Eastern Double Drummer,0.8398
+2026-12-10T11:14:48,birdnetpi-b687,Insect,Eastern Double Drummer,0.979
+2026-12-10T11:14:51,birdnetpi-b687,Insect,Eastern Double Drummer,0.9236
+2026-12-10T11:14:57,birdnetpi-b687,Insect,Eastern Double Drummer,0.8925
+2026-12-10T11:15:00,birdnetpi-b687,Insect,Eastern Double Drummer,0.9802
+2026-12-10T11:15:09,birdnetpi-b687,Bird,Satin Bowerbird,0.7725
+2026-12-10T11:15:15,birdnetpi-b687,Bird,Laughing Kookaburra,0.9006
+2026-12-10T11:15:18,birdnetpi-b687,Bird,Laughing Kookaburra,0.9875
+2026-12-10T11:15:24,birdnetpi-b687,Insect,Eastern Double Drummer,0.8003
+2026-12-10T11:15:30,birdnetpi-b687,Insect,Eastern Double Drummer,0.9814
+2026-12-10T11:15:33,birdnetpi-b687,Insect,Eastern Double Drummer,0.8977
+2026-12-10T11:15:45,birdnetpi-b687,Insect,Eastern Double Drummer,0.8747
+2026-12-10T11:15:48,birdnetpi-b687,Insect,Eastern Double Drummer,0.8149
+2026-12-10T11:16:34,birdnetpi-b687,Unknown,Sulphur-crested Cockatoo,0.7458
+2026-12-10T11:17:15,birdnetpi-b687,Insect,Black Prince,0.7204
+2026-12-10T11:18:12,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9025
+2026-12-10T11:18:18,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9654
+2026-12-10T11:18:30,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7252
+2026-12-10T11:18:39,birdnetpi-b687,Bird,Lewin's Honeyeater,0.7449
+2026-12-10T11:18:59,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7416
+2026-12-10T11:19:11,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7607
+2026-12-10T11:19:26,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9375
+2026-12-10T11:19:29,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9752
+2026-12-10T11:19:32,birdnetpi-b687,Bird,Olive-backed Oriole,0.8409
+2026-12-10T11:19:44,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9865
+2026-12-10T11:20:05,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8577
+2026-12-10T11:20:27,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9823
+2026-12-10T11:20:45,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9126
+2026-12-10T11:20:51,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9657
+2026-12-10T11:20:54,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9004
+2026-12-10T11:21:12,birdnetpi-b687,Bird,Scarlet Honeyeater,0.894
+2026-12-10T11:21:18,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9828
+2026-12-10T11:21:21,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9011
+2026-12-10T11:21:37,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9337
+2026-12-10T11:21:40,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9492
+2026-12-10T11:21:46,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9879
+2026-12-10T11:21:49,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7684
+2026-12-10T11:21:52,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9065
+2026-12-10T11:22:01,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9195
+2026-12-10T11:22:10,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9566
+2026-12-10T11:22:13,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7132
+2026-12-10T11:22:16,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7441
+2026-12-10T11:22:22,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8231
+2026-12-10T11:22:25,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9494
+2026-12-10T11:22:28,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8751
+2026-12-10T11:22:34,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9877
+2026-12-10T11:22:37,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9643
+2026-12-10T11:22:52,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9781
+2026-12-10T11:23:28,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9779
+2026-12-10T11:23:40,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7916
+2026-12-10T11:24:04,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9981
+2026-12-10T11:25:04,birdnetpi-b687,Bird,Willie Wagtail,0.8132
+2026-12-10T11:25:49,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9838
+2026-12-10T11:25:55,birdnetpi-b687,Bird,Willie Wagtail,0.8619
+2026-12-10T11:25:58,birdnetpi-b687,Bird,Scarlet Honeyeater,0.858
+2026-12-10T11:26:04,birdnetpi-b687,Bird,White-throated Gerygone,0.7594
+2026-12-10T11:26:13,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8314
+2026-12-10T11:26:37,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8312
+2026-12-10T11:26:46,birdnetpi-b687,Bird,Satin Bowerbird,0.9004
+2026-12-10T11:26:58,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9585
+2026-12-10T11:27:01,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8616
+2026-12-10T11:27:04,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9724
+2026-12-10T11:27:13,birdnetpi-b687,Bird,Scarlet Honeyeater,0.77
+2026-12-10T11:27:19,birdnetpi-b687,Bird,Scarlet Honeyeater,0.716
+2026-12-10T11:27:22,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9476
+2026-12-10T11:27:34,birdnetpi-b687,Bird,Scarlet Honeyeater,0.993
+2026-12-10T11:27:37,birdnetpi-b687,Bird,Scarlet Honeyeater,0.95
+2026-12-10T11:27:46,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8498
+2026-12-10T11:27:52,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7283
+2026-12-10T11:27:58,birdnetpi-b687,Insect,Eastern Double Drummer,0.9902
+2026-12-10T11:28:01,birdnetpi-b687,Insect,Eastern Double Drummer,0.9616
+2026-12-10T11:28:07,birdnetpi-b687,Insect,Eastern Double Drummer,0.9404
+2026-12-10T11:28:10,birdnetpi-b687,Insect,Eastern Double Drummer,0.8079
+2026-12-10T11:28:13,birdnetpi-b687,Insect,Eastern Double Drummer,0.7477
+2026-12-10T11:28:16,birdnetpi-b687,Insect,Eastern Double Drummer,0.9998
+2026-12-10T11:28:19,birdnetpi-b687,Insect,Eastern Double Drummer,0.9996
+2026-12-10T11:28:22,birdnetpi-b687,Insect,Eastern Double Drummer,0.9991
+2026-12-10T11:28:25,birdnetpi-b687,Insect,Eastern Double Drummer,0.9962
+2026-12-10T11:28:28,birdnetpi-b687,Insect,Eastern Double Drummer,0.9986
+2026-12-10T11:28:31,birdnetpi-b687,Insect,Eastern Double Drummer,0.8656
+2026-12-10T11:28:34,birdnetpi-b687,Insect,Eastern Double Drummer,0.9911
+2026-12-10T11:28:57,birdnetpi-b687,Insect,Eastern Double Drummer,0.785
+2026-12-10T11:29:00,birdnetpi-b687,Insect,Eastern Double Drummer,0.9941
+2026-12-10T11:29:03,birdnetpi-b687,Insect,Eastern Double Drummer,0.9941
+2026-12-10T11:29:06,birdnetpi-b687,Insect,Eastern Double Drummer,0.9894
+2026-12-10T11:29:09,birdnetpi-b687,Insect,Eastern Double Drummer,0.9885
+2026-12-10T11:29:12,birdnetpi-b687,Insect,Eastern Double Drummer,0.9941
+2026-12-10T11:29:15,birdnetpi-b687,Insect,Eastern Double Drummer,0.9805
+2026-12-10T11:29:27,birdnetpi-b687,Insect,Black Prince,0.844
+2026-12-10T11:29:33,birdnetpi-b687,Insect,Black Prince,0.7467
+2026-12-10T11:29:42,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7093
+2026-12-10T11:29:45,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9613
+2026-12-10T11:29:57,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7608
+2026-12-10T11:31:16,birdnetpi-b687,Bird,White-throated Treecreeper,0.8869
+2026-12-10T11:31:52,birdnetpi-b687,Bird,White-throated Treecreeper,0.9108
+2026-12-10T11:32:21,birdnetpi-b687,Bird,Olive-backed Oriole,0.8116
+2026-12-10T11:32:27,birdnetpi-b687,Insect,Eastern Double Drummer,0.8457
+2026-12-10T11:32:30,birdnetpi-b687,Bird,Olive-backed Oriole,0.8556
+2026-12-10T11:32:36,birdnetpi-b687,Insect,Eastern Double Drummer,0.9223
+2026-12-10T11:32:39,birdnetpi-b687,Bird,Olive-backed Oriole,0.9898
+2026-12-10T11:32:45,birdnetpi-b687,Insect,Eastern Double Drummer,0.8814
+2026-12-10T11:32:51,birdnetpi-b687,Bird,Olive-backed Oriole,0.9936
+2026-12-10T11:33:00,birdnetpi-b687,Bird,Laughing Kookaburra,0.9098
+2026-12-10T11:33:06,birdnetpi-b687,Insect,Eastern Double Drummer,0.8304
+2026-12-10T11:33:15,birdnetpi-b687,Insect,Eastern Double Drummer,0.9556
+2026-12-10T11:33:18,birdnetpi-b687,Insect,Eastern Double Drummer,0.7745
+2026-12-10T11:33:18,birdnetpi-b687,Bird,Olive-backed Oriole,0.935
+2026-12-10T11:33:21,birdnetpi-b687,Insect,Eastern Double Drummer,0.9765
+2026-12-10T11:33:33,birdnetpi-b687,Bird,Laughing Kookaburra,0.9726
+2026-12-10T11:33:57,birdnetpi-b687,Insect,Eastern Double Drummer,0.981
+2026-12-10T11:34:03,birdnetpi-b687,Bird,Satin Bowerbird,0.7163
+2026-12-10T11:34:06,birdnetpi-b687,Insect,Eastern Double Drummer,0.818
+2026-12-10T11:34:39,birdnetpi-b687,Insect,Eastern Double Drummer,0.8357
+2026-12-10T11:34:51,birdnetpi-b687,Insect,Eastern Double Drummer,0.9663
+2026-12-10T11:35:06,birdnetpi-b687,Insect,Eastern Double Drummer,0.7614
+2026-12-10T11:35:24,birdnetpi-b687,Insect,Eastern Double Drummer,0.9354
+2026-12-10T11:35:27,birdnetpi-b687,Insect,Eastern Double Drummer,0.8195
+2026-12-10T11:35:30,birdnetpi-b687,Insect,Eastern Double Drummer,0.7523
+2026-12-10T11:35:56,birdnetpi-b687,Insect,Eastern Double Drummer,0.9393
+2026-12-10T11:36:08,birdnetpi-b687,Insect,Eastern Double Drummer,0.767
+2026-12-10T11:36:17,birdnetpi-b687,Insect,Eastern Double Drummer,0.8106
+2026-12-10T11:36:20,birdnetpi-b687,Insect,Eastern Double Drummer,0.8157
+2026-12-10T11:36:33,birdnetpi-b687,Insect,Eastern Double Drummer,0.8082
+2026-12-10T11:36:36,birdnetpi-b687,Insect,Eastern Double Drummer,0.9741
+2026-12-10T11:37:00,birdnetpi-b687,Insect,Eastern Double Drummer,0.8682
+2026-12-10T11:37:09,birdnetpi-b687,Insect,Eastern Double Drummer,0.9846
+2026-12-10T11:37:12,birdnetpi-b687,Insect,Eastern Double Drummer,0.8945
+2026-12-10T11:37:33,birdnetpi-b687,Insect,Eastern Double Drummer,0.8386
+2026-12-10T11:37:42,birdnetpi-b687,Insect,Eastern Double Drummer,0.8465
+2026-12-10T11:37:45,birdnetpi-b687,Insect,Eastern Double Drummer,0.8231
+2026-12-10T11:37:51,birdnetpi-b687,Insect,Eastern Double Drummer,0.7392
+2026-12-10T11:38:00,birdnetpi-b687,Bird,Olive-backed Oriole,0.786
+2026-12-10T11:38:03,birdnetpi-b687,Insect,Eastern Double Drummer,0.8255
+2026-12-10T11:38:06,birdnetpi-b687,Insect,Eastern Double Drummer,0.7832
+2026-12-10T11:38:12,birdnetpi-b687,Insect,Eastern Double Drummer,0.9655
+2026-12-10T11:38:15,birdnetpi-b687,Insect,Eastern Double Drummer,0.9965
+2026-12-10T11:38:36,birdnetpi-b687,Insect,Eastern Double Drummer,0.8148
+2026-12-10T11:38:39,birdnetpi-b687,Insect,Eastern Double Drummer,0.7524
+2026-12-10T11:38:42,birdnetpi-b687,Insect,Eastern Double Drummer,0.749
+2026-12-10T11:39:09,birdnetpi-b687,Insect,Eastern Double Drummer,0.8534
+2026-12-10T11:39:12,birdnetpi-b687,Insect,Eastern Double Drummer,0.8072
+2026-12-10T11:39:18,birdnetpi-b687,Insect,Eastern Double Drummer,0.935
+2026-12-10T11:39:21,birdnetpi-b687,Insect,Eastern Double Drummer,0.8632
+2026-12-10T11:39:24,birdnetpi-b687,Insect,Eastern Double Drummer,0.9349
+2026-12-10T11:39:27,birdnetpi-b687,Insect,Eastern Double Drummer,0.9783
+2026-12-10T11:40:59,birdnetpi-b687,Insect,Eastern Double Drummer,0.7133
+2026-12-10T11:41:02,birdnetpi-b687,Insect,Eastern Double Drummer,0.765
+2026-12-10T11:41:11,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9763
+2026-12-10T11:41:26,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7406
+2026-12-10T11:41:29,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9289
+2026-12-10T11:41:35,birdnetpi-b687,Bird,Scarlet Honeyeater,0.729
+2026-12-10T11:41:53,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7069
+2026-12-10T11:41:56,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9079
+2026-12-10T11:41:59,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7678
+2026-12-10T11:42:59,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9553
+2026-12-10T11:43:17,birdnetpi-b687,Bird,Scarlet Honeyeater,0.835
+2026-12-10T11:43:53,birdnetpi-b687,Insect,Eastern Double Drummer,0.8037
+2026-12-10T11:44:11,birdnetpi-b687,Insect,Eastern Double Drummer,0.7356
+2026-12-10T11:44:14,birdnetpi-b687,Insect,Eastern Double Drummer,0.8184
+2026-12-10T11:45:16,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8055
+2026-12-10T11:45:49,birdnetpi-b687,Bird,Scarlet Honeyeater,0.947
+2026-12-10T11:45:58,birdnetpi-b687,Insect,Eastern Double Drummer,0.7653
+2026-12-10T11:46:04,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9535
+2026-12-10T11:46:10,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7344
+2026-12-10T11:46:13,birdnetpi-b687,Insect,Eastern Double Drummer,0.7811
+2026-12-10T11:46:37,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7254
+2026-12-10T11:46:46,birdnetpi-b687,Insect,Eastern Double Drummer,0.8228
+2026-12-10T11:46:49,birdnetpi-b687,Insect,Eastern Double Drummer,0.8249
+2026-12-10T11:46:52,birdnetpi-b687,Insect,Eastern Double Drummer,0.953
+2026-12-10T11:46:58,birdnetpi-b687,Insect,Eastern Double Drummer,0.7683
+2026-12-10T11:47:05,birdnetpi-b687,Insect,Eastern Double Drummer,0.8057
+2026-12-10T11:47:29,birdnetpi-b687,Bird,Satin Bowerbird,0.7856
+2026-12-10T11:48:11,birdnetpi-b687,Bird,Laughing Kookaburra,0.8283
+2026-12-10T11:48:17,birdnetpi-b687,Insect,Eastern Double Drummer,0.7105
+2026-12-10T11:48:32,birdnetpi-b687,Insect,Eastern Double Drummer,0.9029
+2026-12-10T11:49:08,birdnetpi-b687,Insect,Eastern Double Drummer,0.7672
+2026-12-10T11:49:20,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8418
+2026-12-10T11:49:26,birdnetpi-b687,Bird,Olive-backed Oriole,0.7124
+2026-12-10T11:49:29,birdnetpi-b687,Insect,Eastern Double Drummer,0.7514
+2026-12-10T11:49:32,birdnetpi-b687,Insect,Eastern Double Drummer,0.9483
+2026-12-10T11:49:44,birdnetpi-b687,Insect,Eastern Double Drummer,0.9036
+2026-12-10T11:49:53,birdnetpi-b687,Insect,Eastern Double Drummer,0.7008
+2026-12-10T11:50:32,birdnetpi-b687,Bird,Willie Wagtail,0.7323
+2026-12-10T11:50:35,birdnetpi-b687,Insect,Eastern Double Drummer,0.7361
+2026-12-10T11:50:50,birdnetpi-b687,Insect,Eastern Double Drummer,0.9198
+2026-12-10T11:50:59,birdnetpi-b687,Bird,Willie Wagtail,0.9808
+2026-12-10T11:51:14,birdnetpi-b687,Bird,Olive-backed Oriole,0.8395
+2026-12-10T11:51:41,birdnetpi-b687,Bird,Laughing Kookaburra,0.786
+2026-12-10T11:51:47,birdnetpi-b687,Bird,Laughing Kookaburra,0.9021
+2026-12-10T11:52:50,birdnetpi-b687,Bird,Olive-backed Oriole,0.9102
+2026-12-10T11:53:26,birdnetpi-b687,Bird,Laughing Kookaburra,0.8259
+2026-12-10T11:56:00,birdnetpi-b687,Bird,Olive-backed Oriole,0.9764
+2026-12-10T11:56:21,birdnetpi-b687,Bird,Olive-backed Oriole,0.8582
+2026-12-10T11:57:15,birdnetpi-b687,Insect,Black Prince,0.7821
+2026-12-10T11:57:36,birdnetpi-b687,Bird,Olive-backed Oriole,0.9486
+2026-12-10T11:58:00,birdnetpi-b687,Bird,Black-faced Monarch,0.791
+2026-12-10T11:58:44,birdnetpi-b687,Insect,Eastern Double Drummer,0.8812
+2026-12-10T11:59:05,birdnetpi-b687,Bird,Satin Bowerbird,0.8422
