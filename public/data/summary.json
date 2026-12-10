@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-10T12:00:03",
+  "generated_at": "2026-12-10T13:00:04",
   "export_days": 365,
-  "total_detections": 122928,
+  "total_detections": 123193,
   "unique_species": 143,
-  "average_confidence": 0.886,
+  "average_confidence": 0.8859,
   "classes": {
     "Amphibian": 25,
-    "Bird": 102634,
-    "Insect": 18655,
+    "Bird": 102881,
+    "Insect": 18672,
     "Mammal": 26,
-    "Unknown": 1588
+    "Unknown": 1589
   },
   "devices": {
-    "birdnetpi-b687": 122928
+    "birdnetpi-b687": 123193
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 20828
+      "count": 21011
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 18593
+      "count": 18604
     },
     {
       "species": "Black Prince",
-      "count": 9858
+      "count": 9864
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9796
+      "count": 9801
     },
     {
       "species": "Brown Gerygone",
@@ -37,19 +37,19 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 7479
+      "count": 7481
     },
     {
       "species": "Willie Wagtail",
-      "count": 7060
+      "count": 7065
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6694
+      "count": 6697
     },
     {
       "species": "Green Grocer",
-      "count": 5821
+      "count": 5823
     },
     {
       "species": "Sacred Kingfisher",
@@ -57,15 +57,15 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3554
+      "count": 3555
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1855
+      "count": 1856
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1702
+      "count": 1719
     },
     {
       "species": "Paperbark Cicada",
@@ -76,12 +76,12 @@
       "count": 1197
     },
     {
-      "species": "Eastern Whipbird",
-      "count": 1177
+      "species": "Laughing Kookaburra",
+      "count": 1179
     },
     {
-      "species": "Laughing Kookaburra",
-      "count": 1167
+      "species": "Eastern Whipbird",
+      "count": 1177
     },
     {
       "species": "Grey Fantail",
@@ -109,7 +109,7 @@
     "09:00": 8144,
     "10:00": 9423,
     "11:00": 9244,
-    "12:00": 7419,
+    "12:00": 7684,
     "13:00": 7095,
     "14:00": 6708,
     "15:00": 6576,
