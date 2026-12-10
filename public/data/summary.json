@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-10T19:00:06",
+  "generated_at": "2026-12-10T20:00:02",
   "export_days": 365,
-  "total_detections": 124956,
+  "total_detections": 125340,
   "unique_species": 144,
-  "average_confidence": 0.8858,
+  "average_confidence": 0.8859,
   "classes": {
     "Amphibian": 25,
-    "Bird": 104530,
-    "Insect": 18781,
+    "Bird": 104893,
+    "Insect": 18802,
     "Mammal": 26,
     "Unknown": 1594
   },
   "devices": {
-    "birdnetpi-b687": 124956
+    "birdnetpi-b687": 125340
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 22025
+      "count": 22237
     },
     {
       "species": "Olive-backed Oriole",
@@ -28,20 +28,20 @@
       "count": 9891
     },
     {
+      "species": "Brown Gerygone",
+      "count": 9814
+    },
+    {
       "species": "Eastern Yellow Robin",
       "count": 9812
     },
     {
-      "species": "Brown Gerygone",
-      "count": 9702
-    },
-    {
       "species": "Australasian Figbird",
-      "count": 7566
+      "count": 7570
     },
     {
       "species": "Willie Wagtail",
-      "count": 7086
+      "count": 7092
     },
     {
       "species": "White-throated Treecreeper",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3592
+      "count": 3602
     },
     {
       "species": "Grey Shrikethrush",
@@ -73,11 +73,11 @@
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 1295
+      "count": 1302
     },
     {
       "species": "Wonga Pigeon",
-      "count": 1198
+      "count": 1205
     },
     {
       "species": "Eastern Whipbird",
@@ -93,7 +93,7 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 954
+      "count": 975
     }
   ],
   "hourly_counts": {
@@ -115,8 +115,8 @@
     "15:00": 6891,
     "16:00": 6687,
     "17:00": 7745,
-    "18:00": 8275,
-    "19:00": 7592,
+    "18:00": 8279,
+    "19:00": 7972,
     "20:00": 4325,
     "21:00": 76,
     "22:00": 84,
