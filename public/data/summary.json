@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-10T10:00:03",
+  "generated_at": "2026-12-10T11:00:03",
   "export_days": 365,
-  "total_detections": 122366,
+  "total_detections": 122650,
   "unique_species": 143,
-  "average_confidence": 0.8861,
+  "average_confidence": 0.886,
   "classes": {
     "Amphibian": 25,
-    "Bird": 102334,
-    "Insect": 18394,
+    "Bird": 102505,
+    "Insect": 18507,
     "Mammal": 26,
     "Unknown": 1587
   },
   "devices": {
-    "birdnetpi-b687": 122366
+    "birdnetpi-b687": 122650
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 20653
+      "count": 20753
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 18550
+      "count": 18580
+    },
+    {
+      "species": "Black Prince",
+      "count": 9838
     },
     {
       "species": "Eastern Yellow Robin",
       "count": 9790
     },
     {
-      "species": "Black Prince",
-      "count": 9726
-    },
-    {
       "species": "Brown Gerygone",
-      "count": 9535
+      "count": 9536
     },
     {
       "species": "Australasian Figbird",
@@ -45,7 +45,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6687
+      "count": 6691
     },
     {
       "species": "Green Grocer",
@@ -57,15 +57,15 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3544
+      "count": 3551
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1847
+      "count": 1855
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1693
+      "count": 1701
     },
     {
       "species": "Paperbark Cicada",
@@ -77,11 +77,11 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1175
+      "count": 1177
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 1151
+      "count": 1159
     },
     {
       "species": "Grey Fantail",
@@ -89,7 +89,7 @@
     },
     {
       "species": "Noisy Friarbird",
-      "count": 993
+      "count": 994
     },
     {
       "species": "Razor Grinder",
@@ -106,8 +106,8 @@
     "06:00": 8054,
     "07:00": 8029,
     "08:00": 8001,
-    "09:00": 8137,
-    "10:00": 9146,
+    "09:00": 8144,
+    "10:00": 9423,
     "11:00": 8966,
     "12:00": 7419,
     "13:00": 7095,
