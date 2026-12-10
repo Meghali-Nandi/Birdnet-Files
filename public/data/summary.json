@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-11T04:00:01",
+  "generated_at": "2026-12-11T05:00:01",
   "export_days": 365,
-  "total_detections": 125859,
+  "total_detections": 125892,
   "unique_species": 144,
   "average_confidence": 0.886,
   "classes": {
     "Amphibian": 25,
-    "Bird": 104895,
+    "Bird": 104928,
     "Insect": 19318,
     "Mammal": 26,
     "Unknown": 1595
   },
   "devices": {
-    "birdnetpi-b687": 125859
+    "birdnetpi-b687": 125892
   },
   "top_species": [
     {
@@ -28,12 +28,12 @@
       "count": 9891
     },
     {
-      "species": "Brown Gerygone",
-      "count": 9814
+      "species": "Eastern Yellow Robin",
+      "count": 9834
     },
     {
-      "species": "Eastern Yellow Robin",
-      "count": 9812
+      "species": "Brown Gerygone",
+      "count": 9814
     },
     {
       "species": "Australasian Figbird",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1739
+      "count": 1750
     },
     {
       "species": "Paperbark Cicada",
@@ -101,7 +101,7 @@
     "01:00": 156,
     "02:00": 131,
     "03:00": 27,
-    "04:00": 1538,
+    "04:00": 1571,
     "05:00": 8400,
     "06:00": 8054,
     "07:00": 8029,
