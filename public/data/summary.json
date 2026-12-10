@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-10T14:00:04",
+  "generated_at": "2026-12-10T15:00:04",
   "export_days": 365,
-  "total_detections": 123464,
+  "total_detections": 123634,
   "unique_species": 144,
-  "average_confidence": 0.886,
+  "average_confidence": 0.8859,
   "classes": {
     "Amphibian": 25,
-    "Bird": 103131,
-    "Insect": 18692,
+    "Bird": 103248,
+    "Insect": 18743,
     "Mammal": 26,
-    "Unknown": 1590
+    "Unknown": 1592
   },
   "devices": {
-    "birdnetpi-b687": 123464
+    "birdnetpi-b687": 123634
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 21198
+      "count": 21278
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 18606
+      "count": 18614
     },
     {
       "species": "Black Prince",
-      "count": 9874
+      "count": 9890
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9802
+      "count": 9808
     },
     {
       "species": "Brown Gerygone",
@@ -37,7 +37,7 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 7485
+      "count": 7497
     },
     {
       "species": "Willie Wagtail",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3569
+      "count": 3573
     },
     {
       "species": "Grey Shrikethrush",
@@ -72,12 +72,12 @@
       "count": 1396
     },
     {
-      "species": "Wonga Pigeon",
+      "species": "Laughing Kookaburra",
       "count": 1197
     },
     {
-      "species": "Laughing Kookaburra",
-      "count": 1196
+      "species": "Wonga Pigeon",
+      "count": 1197
     },
     {
       "species": "Eastern Whipbird",
@@ -89,7 +89,7 @@
     },
     {
       "species": "Noisy Friarbird",
-      "count": 1000
+      "count": 1001
     },
     {
       "species": "Razor Grinder",
@@ -110,8 +110,8 @@
     "10:00": 9423,
     "11:00": 9244,
     "12:00": 7685,
-    "13:00": 7365,
-    "14:00": 6708,
+    "13:00": 7370,
+    "14:00": 6873,
     "15:00": 6576,
     "16:00": 6358,
     "17:00": 7455,
