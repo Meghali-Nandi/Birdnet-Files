@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-12-11T14:00:04",
+  "generated_at": "2026-12-11T15:00:03",
   "export_days": 365,
-  "total_detections": 129191,
+  "total_detections": 129487,
   "unique_species": 144,
   "average_confidence": 0.8856,
   "classes": {
     "Amphibian": 25,
-    "Bird": 106669,
-    "Insect": 20864,
+    "Bird": 106851,
+    "Insect": 20978,
     "Mammal": 27,
     "Unknown": 1606
   },
   "devices": {
-    "birdnetpi-b687": 129191
+    "birdnetpi-b687": 129487
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 23339
+      "count": 23435
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 18957
+      "count": 18995
     },
     {
       "species": "Black Prince",
-      "count": 11428
+      "count": 11534
     },
     {
       "species": "Brown Gerygone",
-      "count": 9849
+      "count": 9850
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9843
+      "count": 9846
     },
     {
       "species": "Australasian Figbird",
-      "count": 7591
+      "count": 7597
     },
     {
       "species": "Willie Wagtail",
-      "count": 7099
+      "count": 7101
     },
     {
       "species": "White-throated Treecreeper",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3665
+      "count": 3674
     },
     {
       "species": "Grey Shrikethrush",
@@ -69,11 +69,11 @@
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1413
+      "count": 1420
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 1309
+      "count": 1328
     },
     {
       "species": "Wonga Pigeon",
@@ -93,7 +93,7 @@
     },
     {
       "species": "Noisy Friarbird",
-      "count": 1071
+      "count": 1072
     }
   ],
   "hourly_counts": {
@@ -110,8 +110,8 @@
     "10:00": 10056,
     "11:00": 9754,
     "12:00": 8113,
-    "13:00": 7722,
-    "14:00": 6877,
+    "13:00": 7725,
+    "14:00": 7170,
     "15:00": 6891,
     "16:00": 6687,
     "17:00": 7745,
