@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-11T15:00:03",
+  "generated_at": "2026-12-11T16:00:03",
   "export_days": 365,
-  "total_detections": 129487,
+  "total_detections": 129798,
   "unique_species": 144,
-  "average_confidence": 0.8856,
+  "average_confidence": 0.8855,
   "classes": {
     "Amphibian": 25,
-    "Bird": 106851,
-    "Insect": 20978,
+    "Bird": 107039,
+    "Insect": 21099,
     "Mammal": 27,
-    "Unknown": 1606
+    "Unknown": 1608
   },
   "devices": {
-    "birdnetpi-b687": 129487
+    "birdnetpi-b687": 129798
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 23435
+      "count": 23544
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 18995
+      "count": 19032
     },
     {
       "species": "Black Prince",
-      "count": 11534
+      "count": 11652
     },
     {
       "species": "Brown Gerygone",
-      "count": 9850
+      "count": 9851
     },
     {
       "species": "Eastern Yellow Robin",
@@ -45,7 +45,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6771
+      "count": 6775
     },
     {
       "species": "Green Grocer",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3674
+      "count": 3683
     },
     {
       "species": "Grey Shrikethrush",
@@ -69,11 +69,11 @@
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1420
+      "count": 1423
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 1328
+      "count": 1332
     },
     {
       "species": "Wonga Pigeon",
@@ -88,12 +88,12 @@
       "count": 1178
     },
     {
-      "species": "Grey Fantail",
-      "count": 1074
+      "species": "Noisy Friarbird",
+      "count": 1081
     },
     {
-      "species": "Noisy Friarbird",
-      "count": 1072
+      "species": "Grey Fantail",
+      "count": 1077
     }
   ],
   "hourly_counts": {
@@ -111,8 +111,8 @@
     "11:00": 9754,
     "12:00": 8113,
     "13:00": 7725,
-    "14:00": 7170,
-    "15:00": 6891,
+    "14:00": 7171,
+    "15:00": 7201,
     "16:00": 6687,
     "17:00": 7745,
     "18:00": 8279,
