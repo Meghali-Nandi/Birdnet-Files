@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-11T10:00:01",
+  "generated_at": "2026-12-11T11:00:02",
   "export_days": 365,
-  "total_detections": 127266,
+  "total_detections": 127897,
   "unique_species": 144,
-  "average_confidence": 0.8858,
+  "average_confidence": 0.8857,
   "classes": {
     "Amphibian": 25,
-    "Bird": 105753,
-    "Insect": 19861,
+    "Bird": 105919,
+    "Insect": 20326,
     "Mammal": 26,
     "Unknown": 1601
   },
   "devices": {
-    "birdnetpi-b687": 127266
+    "birdnetpi-b687": 127897
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 22706
+      "count": 22816
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 18834
+      "count": 18860
     },
     {
       "species": "Black Prince",
-      "count": 10430
+      "count": 10895
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9836
+      "count": 9840
     },
     {
       "species": "Brown Gerygone",
@@ -41,11 +41,11 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7096
+      "count": 7097
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6755
+      "count": 6761
     },
     {
       "species": "Green Grocer",
@@ -53,11 +53,11 @@
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 5637
+      "count": 5638
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3635
+      "count": 3646
     },
     {
       "species": "Grey Shrikethrush",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1797
+      "count": 1799
     },
     {
       "species": "Paperbark Cicada",
@@ -73,7 +73,7 @@
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 1302
+      "count": 1306
     },
     {
       "species": "Wonga Pigeon",
@@ -106,8 +106,8 @@
     "06:00": 8203,
     "07:00": 8320,
     "08:00": 8321,
-    "09:00": 8604,
-    "10:00": 9423,
+    "09:00": 8606,
+    "10:00": 10052,
     "11:00": 9244,
     "12:00": 7685,
     "13:00": 7370,
