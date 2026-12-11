@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-11T17:00:03",
+  "generated_at": "2026-12-11T18:00:01",
   "export_days": 365,
-  "total_detections": 130064,
+  "total_detections": 130368,
   "unique_species": 144,
   "average_confidence": 0.8856,
   "classes": {
     "Amphibian": 25,
-    "Bird": 107292,
-    "Insect": 21110,
+    "Bird": 107595,
+    "Insect": 21111,
     "Mammal": 27,
     "Unknown": 1610
   },
   "devices": {
-    "birdnetpi-b687": 130064
+    "birdnetpi-b687": 130368
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 23691
+      "count": 23864
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 19060
+      "count": 19173
     },
     {
       "species": "Black Prince",
@@ -37,11 +37,11 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 7597
+      "count": 7600
     },
     {
       "species": "Willie Wagtail",
-      "count": 7110
+      "count": 7117
     },
     {
       "species": "White-throated Treecreeper",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3693
+      "count": 3700
     },
     {
       "species": "Grey Shrikethrush",
@@ -69,7 +69,7 @@
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1426
+      "count": 1427
     },
     {
       "species": "Laughing Kookaburra",
@@ -113,8 +113,8 @@
     "13:00": 7725,
     "14:00": 7171,
     "15:00": 7205,
-    "16:00": 6949,
-    "17:00": 7745,
+    "16:00": 6950,
+    "17:00": 8048,
     "18:00": 8279,
     "19:00": 7976,
     "20:00": 4839,
