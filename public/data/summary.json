@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-11T11:00:02",
+  "generated_at": "2026-12-11T12:00:02",
   "export_days": 365,
-  "total_detections": 127897,
+  "total_detections": 128411,
   "unique_species": 144,
   "average_confidence": 0.8857,
   "classes": {
     "Amphibian": 25,
-    "Bird": 105919,
-    "Insect": 20326,
+    "Bird": 106058,
+    "Insect": 20697,
     "Mammal": 26,
-    "Unknown": 1601
+    "Unknown": 1605
   },
   "devices": {
-    "birdnetpi-b687": 127897
+    "birdnetpi-b687": 128411
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 22816
+      "count": 22927
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 18860
+      "count": 18866
     },
     {
       "species": "Black Prince",
-      "count": 10895
+      "count": 11264
     },
     {
       "species": "Eastern Yellow Robin",
@@ -33,7 +33,7 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 9822
+      "count": 9827
     },
     {
       "species": "Australasian Figbird",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3646
+      "count": 3657
     },
     {
       "species": "Grey Shrikethrush",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1799
+      "count": 1800
     },
     {
       "species": "Paperbark Cicada",
@@ -73,7 +73,7 @@
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 1306
+      "count": 1309
     },
     {
       "species": "Wonga Pigeon",
@@ -93,7 +93,7 @@
     },
     {
       "species": "Noisy Friarbird",
-      "count": 1039
+      "count": 1040
     }
   ],
   "hourly_counts": {
@@ -107,8 +107,8 @@
     "07:00": 8320,
     "08:00": 8321,
     "09:00": 8606,
-    "10:00": 10052,
-    "11:00": 9244,
+    "10:00": 10056,
+    "11:00": 9754,
     "12:00": 7685,
     "13:00": 7370,
     "14:00": 6877,
