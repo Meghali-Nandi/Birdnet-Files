@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-16T08:28:28",
+  "generated_at": "2026-12-16T09:00:04",
   "export_days": 365,
-  "total_detections": 130555,
+  "total_detections": 130711,
   "unique_species": 144,
   "average_confidence": 0.8856,
   "classes": {
     "Amphibian": 25,
-    "Bird": 107775,
-    "Insect": 21118,
+    "Bird": 107924,
+    "Insect": 21124,
     "Mammal": 27,
-    "Unknown": 1610
+    "Unknown": 1611
   },
   "devices": {
-    "birdnetpi-b687": 130555
+    "birdnetpi-b687": 130711
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 23995
+      "count": 24115
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 19177
+      "count": 19198
     },
     {
       "species": "Black Prince",
@@ -65,11 +65,11 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1808
+      "count": 1810
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1428
+      "count": 1433
     },
     {
       "species": "Laughing Kookaburra",
@@ -81,19 +81,19 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 1201
+      "count": 1202
     },
     {
       "species": "Eastern Whipbird",
       "count": 1178
     },
     {
-      "species": "Grey Fantail",
-      "count": 1089
+      "species": "Noisy Friarbird",
+      "count": 1090
     },
     {
-      "species": "Noisy Friarbird",
-      "count": 1085
+      "species": "Grey Fantail",
+      "count": 1089
     }
   ],
   "hourly_counts": {
@@ -105,7 +105,7 @@
     "05:00": 8554,
     "06:00": 8203,
     "07:00": 8320,
-    "08:00": 8321,
+    "08:00": 8475,
     "09:00": 8606,
     "10:00": 10056,
     "11:00": 9754,
@@ -116,7 +116,7 @@
     "16:00": 6950,
     "17:00": 8048,
     "18:00": 8427,
-    "19:00": 8015,
+    "19:00": 8017,
     "20:00": 4839,
     "21:00": 76,
     "22:00": 84,
