@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-16T16:00:07",
+  "generated_at": "2026-12-16T17:00:07",
   "export_days": 365,
-  "total_detections": 132319,
+  "total_detections": 132490,
   "unique_species": 146,
-  "average_confidence": 0.8857,
+  "average_confidence": 0.8858,
   "classes": {
     "Amphibian": 25,
-    "Bird": 109289,
+    "Bird": 109460,
     "Insect": 21357,
     "Mammal": 28,
     "Unknown": 1620
   },
   "devices": {
-    "birdnetpi-b687": 132319
+    "birdnetpi-b687": 132490
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 25176
+      "count": 25288
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 19367
+      "count": 19387
     },
     {
       "species": "Black Prince",
       "count": 11660
     },
     {
-      "species": "Eastern Yellow Robin",
-      "count": 9889
+      "species": "Brown Gerygone",
+      "count": 9901
     },
     {
-      "species": "Brown Gerygone",
-      "count": 9884
+      "species": "Eastern Yellow Robin",
+      "count": 9889
     },
     {
       "species": "Australasian Figbird",
@@ -41,11 +41,11 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7138
+      "count": 7140
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6787
+      "count": 6791
     },
     {
       "species": "Green Grocer",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3731
+      "count": 3737
     },
     {
       "species": "Grey Shrikethrush",
@@ -89,11 +89,11 @@
     },
     {
       "species": "Noisy Friarbird",
-      "count": 1113
+      "count": 1115
     },
     {
       "species": "Grey Fantail",
-      "count": 1094
+      "count": 1095
     }
   ],
   "hourly_counts": {
@@ -113,7 +113,7 @@
     "13:00": 7996,
     "14:00": 7304,
     "15:00": 7311,
-    "16:00": 6950,
+    "16:00": 7121,
     "17:00": 8048,
     "18:00": 8427,
     "19:00": 8017,
