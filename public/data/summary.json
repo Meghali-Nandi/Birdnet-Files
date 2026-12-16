@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-16T20:00:08",
+  "generated_at": "2026-12-16T21:00:08",
   "export_days": 365,
-  "total_detections": 133046,
+  "total_detections": 133398,
   "unique_species": 146,
   "average_confidence": 0.8858,
   "classes": {
     "Amphibian": 25,
     "Bird": 109879,
-    "Insect": 21494,
+    "Insect": 21845,
     "Mammal": 28,
-    "Unknown": 1620
+    "Unknown": 1621
   },
   "devices": {
-    "birdnetpi-b687": 133046
+    "birdnetpi-b687": 133398
   },
   "top_species": [
     {
@@ -49,7 +49,7 @@
     },
     {
       "species": "Green Grocer",
-      "count": 6121
+      "count": 6266
     },
     {
       "species": "Sacred Kingfisher",
@@ -68,12 +68,12 @@
       "count": 1829
     },
     {
-      "species": "Paperbark Cicada",
-      "count": 1469
+      "species": "Razor Grinder",
+      "count": 1610
     },
     {
-      "species": "Razor Grinder",
-      "count": 1404
+      "species": "Paperbark Cicada",
+      "count": 1469
     },
     {
       "species": "Laughing Kookaburra",
@@ -117,7 +117,7 @@
     "17:00": 8241,
     "18:00": 8565,
     "19:00": 8242,
-    "20:00": 4839,
+    "20:00": 5191,
     "21:00": 76,
     "22:00": 84,
     "23:00": 106
