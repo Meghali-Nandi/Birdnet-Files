@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-16T17:00:07",
+  "generated_at": "2026-12-16T18:00:07",
   "export_days": 365,
-  "total_detections": 132490,
+  "total_detections": 132683,
   "unique_species": 146,
   "average_confidence": 0.8858,
   "classes": {
     "Amphibian": 25,
-    "Bird": 109460,
-    "Insect": 21357,
+    "Bird": 109648,
+    "Insect": 21362,
     "Mammal": 28,
     "Unknown": 1620
   },
   "devices": {
-    "birdnetpi-b687": 132490
+    "birdnetpi-b687": 132683
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 25288
+      "count": 25426
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 19387
+      "count": 19408
     },
     {
       "species": "Black Prince",
@@ -29,11 +29,11 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 9901
+      "count": 9904
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9889
+      "count": 9898
     },
     {
       "species": "Australasian Figbird",
@@ -41,11 +41,11 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7140
+      "count": 7141
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6791
+      "count": 6795
     },
     {
       "species": "Green Grocer",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1820
+      "count": 1825
     },
     {
       "species": "Paperbark Cicada",
@@ -114,7 +114,7 @@
     "14:00": 7304,
     "15:00": 7311,
     "16:00": 7121,
-    "17:00": 8048,
+    "17:00": 8241,
     "18:00": 8427,
     "19:00": 8017,
     "20:00": 4839,
