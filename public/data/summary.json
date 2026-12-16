@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-17T08:00:03",
+  "generated_at": "2026-12-17T09:00:03",
   "export_days": 365,
-  "total_detections": 134481,
+  "total_detections": 134782,
   "unique_species": 146,
   "average_confidence": 0.886,
   "classes": {
     "Amphibian": 25,
-    "Bird": 110711,
+    "Bird": 111012,
     "Insect": 22094,
     "Mammal": 28,
     "Unknown": 1623
   },
   "devices": {
-    "birdnetpi-b687": 134481
+    "birdnetpi-b687": 134782
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 26204
+      "count": 26462
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 19420
+      "count": 19434
     },
     {
       "species": "Black Prince",
@@ -29,19 +29,19 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 9911
+      "count": 9913
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 9904
+      "count": 9907
     },
     {
       "species": "Australasian Figbird",
-      "count": 7684
+      "count": 7685
     },
     {
       "species": "Willie Wagtail",
-      "count": 7151
+      "count": 7152
     },
     {
       "species": "White-throated Treecreeper",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1852
+      "count": 1861
     },
     {
       "species": "Razor Grinder",
@@ -104,8 +104,8 @@
     "04:00": 1800,
     "05:00": 8751,
     "06:00": 8470,
-    "07:00": 8709,
-    "08:00": 8477,
+    "07:00": 8710,
+    "08:00": 8777,
     "09:00": 8907,
     "10:00": 10278,
     "11:00": 10038,
