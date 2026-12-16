@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-16T18:00:07",
+  "generated_at": "2026-12-16T19:00:08",
   "export_days": 365,
-  "total_detections": 132683,
+  "total_detections": 132820,
   "unique_species": 146,
   "average_confidence": 0.8858,
   "classes": {
     "Amphibian": 25,
-    "Bird": 109648,
+    "Bird": 109785,
     "Insect": 21362,
     "Mammal": 28,
     "Unknown": 1620
   },
   "devices": {
-    "birdnetpi-b687": 132683
+    "birdnetpi-b687": 132820
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 25426
+      "count": 25529
     },
     {
       "species": "Olive-backed Oriole",
@@ -29,7 +29,7 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 9904
+      "count": 9908
     },
     {
       "species": "Eastern Yellow Robin",
@@ -37,15 +37,15 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 7600
+      "count": 7610
     },
     {
       "species": "Willie Wagtail",
-      "count": 7141
+      "count": 7143
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6795
+      "count": 6809
     },
     {
       "species": "Green Grocer",
@@ -53,7 +53,7 @@
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 5650
+      "count": 5653
     },
     {
       "species": "Lewin's Honeyeater",
@@ -115,7 +115,7 @@
     "15:00": 7311,
     "16:00": 7121,
     "17:00": 8241,
-    "18:00": 8427,
+    "18:00": 8564,
     "19:00": 8017,
     "20:00": 4839,
     "21:00": 76,
