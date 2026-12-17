@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-18T04:00:08",
+  "generated_at": "2026-12-18T05:00:08",
   "export_days": 365,
-  "total_detections": 137480,
+  "total_detections": 137491,
   "unique_species": 147,
   "average_confidence": 0.8861,
   "classes": {
     "Amphibian": 26,
     "Bird": 112855,
-    "Insect": 22937,
+    "Insect": 22948,
     "Mammal": 28,
     "Unknown": 1634
   },
   "devices": {
-    "birdnetpi-b687": 137480
+    "birdnetpi-b687": 137491
   },
   "top_species": [
     {
@@ -49,7 +49,7 @@
     },
     {
       "species": "Green Grocer",
-      "count": 6562
+      "count": 6573
     },
     {
       "species": "Sacred Kingfisher",
@@ -101,7 +101,7 @@
     "01:00": 156,
     "02:00": 131,
     "03:00": 28,
-    "04:00": 1800,
+    "04:00": 1811,
     "05:00": 8751,
     "06:00": 8470,
     "07:00": 8710,
