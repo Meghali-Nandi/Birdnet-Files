@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-18T07:00:08",
+  "generated_at": "2026-12-18T08:00:01",
   "export_days": 365,
-  "total_detections": 137924,
+  "total_detections": 138062,
   "unique_species": 147,
   "average_confidence": 0.8861,
   "classes": {
     "Amphibian": 26,
-    "Bird": 113220,
-    "Insect": 23016,
+    "Bird": 113357,
+    "Insect": 23017,
     "Mammal": 28,
     "Unknown": 1634
   },
   "devices": {
-    "birdnetpi-b687": 137924
+    "birdnetpi-b687": 138062
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 28096
+      "count": 28138
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 19538
+      "count": 19559
     },
     {
       "species": "Black Prince",
-      "count": 11662
+      "count": 11663
     },
     {
       "species": "Eastern Yellow Robin",
@@ -33,15 +33,15 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 9930
+      "count": 9947
     },
     {
       "species": "Australasian Figbird",
-      "count": 7751
+      "count": 7752
     },
     {
       "species": "Willie Wagtail",
-      "count": 7179
+      "count": 7181
     },
     {
       "species": "White-throated Treecreeper",
@@ -53,11 +53,11 @@
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 5666
+      "count": 5701
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3809
+      "count": 3814
     },
     {
       "species": "Razor Grinder",
@@ -69,7 +69,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1873
+      "count": 1874
     },
     {
       "species": "Paperbark Cicada",
@@ -80,12 +80,12 @@
       "count": 1332
     },
     {
-      "species": "Wonga Pigeon",
-      "count": 1205
+      "species": "Eastern Whipbird",
+      "count": 1208
     },
     {
-      "species": "Eastern Whipbird",
-      "count": 1202
+      "species": "Wonga Pigeon",
+      "count": 1205
     },
     {
       "species": "Noisy Friarbird",
@@ -104,7 +104,7 @@
     "04:00": 1813,
     "05:00": 8999,
     "06:00": 8653,
-    "07:00": 8710,
+    "07:00": 8848,
     "08:00": 8779,
     "09:00": 9176,
     "10:00": 10497,
