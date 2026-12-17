@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-17T11:00:04",
+  "generated_at": "2026-12-17T12:00:04",
   "export_days": 365,
-  "total_detections": 135270,
+  "total_detections": 135524,
   "unique_species": 146,
-  "average_confidence": 0.886,
+  "average_confidence": 0.8861,
   "classes": {
     "Amphibian": 25,
-    "Bird": 111438,
-    "Insect": 22156,
+    "Bird": 111630,
+    "Insect": 22218,
     "Mammal": 28,
     "Unknown": 1623
   },
   "devices": {
-    "birdnetpi-b687": 135270
+    "birdnetpi-b687": 135524
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 26790
+      "count": 26946
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 19468
+      "count": 19486
     },
     {
       "species": "Black Prince",
@@ -41,11 +41,11 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7152
+      "count": 7154
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6853
+      "count": 6854
     },
     {
       "species": "Green Grocer",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3766
+      "count": 3772
     },
     {
       "species": "Grey Shrikethrush",
@@ -65,11 +65,11 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1865
+      "count": 1868
     },
     {
       "species": "Razor Grinder",
-      "count": 1687
+      "count": 1739
     },
     {
       "species": "Paperbark Cicada",
@@ -107,8 +107,8 @@
     "07:00": 8710,
     "08:00": 8779,
     "09:00": 9176,
-    "10:00": 10495,
-    "11:00": 10038,
+    "10:00": 10497,
+    "11:00": 10290,
     "12:00": 8402,
     "13:00": 7996,
     "14:00": 7304,
