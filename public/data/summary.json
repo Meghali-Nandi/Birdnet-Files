@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-17T16:00:06",
+  "generated_at": "2026-12-17T17:00:06",
   "export_days": 365,
-  "total_detections": 136368,
+  "total_detections": 136551,
   "unique_species": 146,
   "average_confidence": 0.886,
   "classes": {
     "Amphibian": 26,
-    "Bird": 112270,
-    "Insect": 22419,
+    "Bird": 112451,
+    "Insect": 22421,
     "Mammal": 28,
     "Unknown": 1625
   },
   "devices": {
-    "birdnetpi-b687": 136368
+    "birdnetpi-b687": 136551
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 27362
+      "count": 27500
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 19519
+      "count": 19537
     },
     {
       "species": "Black Prince",
@@ -29,11 +29,11 @@
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 10071
+      "count": 10072
     },
     {
       "species": "Brown Gerygone",
-      "count": 9913
+      "count": 9915
     },
     {
       "species": "Australasian Figbird",
@@ -41,11 +41,11 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7173
+      "count": 7174
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6869
+      "count": 6873
     },
     {
       "species": "Green Grocer",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3781
+      "count": 3790
     },
     {
       "species": "Grey Shrikethrush",
@@ -65,11 +65,11 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1868
+      "count": 1869
     },
     {
       "species": "Razor Grinder",
-      "count": 1814
+      "count": 1816
     },
     {
       "species": "Paperbark Cicada",
@@ -93,7 +93,7 @@
     },
     {
       "species": "Grey Fantail",
-      "count": 1098
+      "count": 1099
     }
   ],
   "hourly_counts": {
@@ -113,7 +113,7 @@
     "13:00": 8247,
     "14:00": 7580,
     "15:00": 7420,
-    "16:00": 7121,
+    "16:00": 7304,
     "17:00": 8241,
     "18:00": 8565,
     "19:00": 8242,
