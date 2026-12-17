@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-18T06:00:08",
+  "generated_at": "2026-12-18T07:00:08",
   "export_days": 365,
-  "total_detections": 137741,
+  "total_detections": 137924,
   "unique_species": 147,
   "average_confidence": 0.8861,
   "classes": {
     "Amphibian": 26,
-    "Bird": 113037,
+    "Bird": 113220,
     "Insect": 23016,
     "Mammal": 28,
     "Unknown": 1634
   },
   "devices": {
-    "birdnetpi-b687": 137741
+    "birdnetpi-b687": 137924
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 27936
+      "count": 28096
     },
     {
       "species": "Olive-backed Oriole",
@@ -33,19 +33,19 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 9926
+      "count": 9930
     },
     {
       "species": "Australasian Figbird",
-      "count": 7750
+      "count": 7751
     },
     {
       "species": "Willie Wagtail",
-      "count": 7177
+      "count": 7179
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6899
+      "count": 6901
     },
     {
       "species": "Green Grocer",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3808
+      "count": 3809
     },
     {
       "species": "Razor Grinder",
@@ -69,7 +69,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1869
+      "count": 1873
     },
     {
       "species": "Paperbark Cicada",
@@ -85,7 +85,7 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1198
+      "count": 1202
     },
     {
       "species": "Noisy Friarbird",
@@ -103,7 +103,7 @@
     "03:00": 28,
     "04:00": 1813,
     "05:00": 8999,
-    "06:00": 8470,
+    "06:00": 8653,
     "07:00": 8710,
     "08:00": 8779,
     "09:00": 9176,
