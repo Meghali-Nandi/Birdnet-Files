@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-17T20:00:07",
+  "generated_at": "2026-12-17T21:00:05",
   "export_days": 365,
-  "total_detections": 137163,
+  "total_detections": 137471,
   "unique_species": 146,
   "average_confidence": 0.8861,
   "classes": {
     "Amphibian": 26,
     "Bird": 112850,
-    "Insect": 22629,
+    "Insect": 22937,
     "Mammal": 28,
     "Unknown": 1630
   },
   "devices": {
-    "birdnetpi-b687": 137163
+    "birdnetpi-b687": 137471
   },
   "top_species": [
     {
@@ -49,7 +49,7 @@
     },
     {
       "species": "Green Grocer",
-      "count": 6495
+      "count": 6562
     },
     {
       "species": "Sacred Kingfisher",
@@ -61,7 +61,7 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 2017
+      "count": 2258
     },
     {
       "species": "Grey Shrikethrush",
@@ -117,7 +117,7 @@
     "17:00": 8477,
     "18:00": 8701,
     "19:00": 8482,
-    "20:00": 5191,
+    "20:00": 5499,
     "21:00": 76,
     "22:00": 84,
     "23:00": 106
