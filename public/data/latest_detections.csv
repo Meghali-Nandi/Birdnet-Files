@@ -135730,3 +135730,255 @@ ts,device,class,species,confidence
 2026-12-17T12:58:36,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9465
 2026-12-17T12:58:42,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8479
 2026-12-17T12:58:48,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9475
+2026-12-17T12:59:48,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9877
+2026-12-17T13:00:56,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9721
+2026-12-17T13:01:20,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9301
+2026-12-17T13:01:38,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7342
+2026-12-17T13:02:08,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7216
+2026-12-17T13:02:11,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9596
+2026-12-17T13:02:17,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9915
+2026-12-17T13:02:26,birdnetpi-b687,Bird,Olive-backed Oriole,0.9391
+2026-12-17T13:02:56,birdnetpi-b687,Bird,Olive-backed Oriole,0.9134
+2026-12-17T13:04:35,birdnetpi-b687,Bird,Yellow-faced Honeyeater,0.7575
+2026-12-17T13:05:53,birdnetpi-b687,Bird,Olive-backed Oriole,0.9647
+2026-12-17T13:06:05,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9776
+2026-12-17T13:06:17,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9268
+2026-12-17T13:06:26,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9559
+2026-12-17T13:06:29,birdnetpi-b687,Bird,Olive-backed Oriole,0.9159
+2026-12-17T13:06:35,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9662
+2026-12-17T13:06:38,birdnetpi-b687,Insect,Eastern Double Drummer,0.7839
+2026-12-17T13:06:41,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9278
+2026-12-17T13:06:50,birdnetpi-b687,Insect,Eastern Double Drummer,0.8523
+2026-12-17T13:06:53,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9687
+2026-12-17T13:06:56,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7752
+2026-12-17T13:07:02,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9901
+2026-12-17T13:07:08,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7224
+2026-12-17T13:07:14,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9945
+2026-12-17T13:07:24,birdnetpi-b687,Insect,Eastern Double Drummer,0.7281
+2026-12-17T13:07:27,birdnetpi-b687,Insect,Eastern Double Drummer,0.9486
+2026-12-17T13:07:30,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9826
+2026-12-17T13:07:39,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9764
+2026-12-17T13:07:48,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9596
+2026-12-17T13:07:54,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9359
+2026-12-17T13:08:00,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9722
+2026-12-17T13:08:06,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7824
+2026-12-17T13:08:12,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9685
+2026-12-17T13:08:40,birdnetpi-b687,Bird,Scarlet Honeyeater,0.992
+2026-12-17T13:08:55,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7294
+2026-12-17T13:09:01,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9875
+2026-12-17T13:09:10,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7323
+2026-12-17T13:09:31,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8069
+2026-12-17T13:10:50,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9746
+2026-12-17T13:10:56,birdnetpi-b687,Bird,Scarlet Honeyeater,0.942
+2026-12-17T13:10:59,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7512
+2026-12-17T13:11:12,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7578
+2026-12-17T13:11:27,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9979
+2026-12-17T13:11:38,birdnetpi-b687,Bird,Olive-backed Oriole,0.8701
+2026-12-17T13:11:47,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8234
+2026-12-17T13:11:53,birdnetpi-b687,Bird,Olive-backed Oriole,0.7202
+2026-12-17T13:12:05,birdnetpi-b687,Bird,Olive-backed Oriole,0.9518
+2026-12-17T13:12:14,birdnetpi-b687,Bird,Australasian Figbird,0.9696
+2026-12-17T13:12:20,birdnetpi-b687,Bird,Australasian Figbird,0.7914
+2026-12-17T13:12:23,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9993
+2026-12-17T13:12:32,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9247
+2026-12-17T13:12:35,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7782
+2026-12-17T13:12:41,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9748
+2026-12-17T13:12:44,birdnetpi-b687,Bird,Olive-backed Oriole,0.747
+2026-12-17T13:12:50,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9987
+2026-12-17T13:12:59,birdnetpi-b687,Bird,Olive-backed Oriole,0.9809
+2026-12-17T13:13:08,birdnetpi-b687,Bird,Olive-backed Oriole,0.972
+2026-12-17T13:13:11,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7836
+2026-12-17T13:13:32,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9627
+2026-12-17T13:13:38,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8437
+2026-12-17T13:14:08,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8045
+2026-12-17T13:16:18,birdnetpi-b687,Bird,Olive-backed Oriole,0.7492
+2026-12-17T13:16:24,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7485
+2026-12-17T13:16:57,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8535
+2026-12-17T13:17:48,birdnetpi-b687,Bird,Scarlet Honeyeater,0.725
+2026-12-17T13:17:54,birdnetpi-b687,Bird,Olive-backed Oriole,0.9793
+2026-12-17T13:18:09,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9251
+2026-12-17T13:18:15,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9674
+2026-12-17T13:18:18,birdnetpi-b687,Bird,Scarlet Honeyeater,0.986
+2026-12-17T13:18:39,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9918
+2026-12-17T13:18:48,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9667
+2026-12-17T13:18:57,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9103
+2026-12-17T13:19:03,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9909
+2026-12-17T13:19:12,birdnetpi-b687,Bird,Scarlet Honeyeater,0.904
+2026-12-17T13:19:49,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9909
+2026-12-17T13:20:32,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9842
+2026-12-17T13:20:44,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9124
+2026-12-17T13:20:50,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9912
+2026-12-17T13:21:05,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9607
+2026-12-17T13:21:17,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8454
+2026-12-17T13:21:32,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9967
+2026-12-17T13:21:38,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9821
+2026-12-17T13:21:47,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9845
+2026-12-17T13:21:56,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9902
+2026-12-17T13:22:17,birdnetpi-b687,Bird,Lewin's Honeyeater,0.8022
+2026-12-17T13:22:38,birdnetpi-b687,Bird,Superb Fairywren,0.754
+2026-12-17T13:23:00,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8702
+2026-12-17T13:23:18,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9817
+2026-12-17T13:23:33,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9117
+2026-12-17T13:23:39,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9108
+2026-12-17T13:23:45,birdnetpi-b687,Bird,Scarlet Honeyeater,0.992
+2026-12-17T13:23:51,birdnetpi-b687,Bird,Scarlet Honeyeater,0.818
+2026-12-17T13:23:57,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9978
+2026-12-17T13:24:00,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8762
+2026-12-17T13:24:03,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9808
+2026-12-17T13:24:09,birdnetpi-b687,Bird,Scarlet Honeyeater,0.937
+2026-12-17T13:24:15,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9812
+2026-12-17T13:24:21,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9915
+2026-12-17T13:24:49,birdnetpi-b687,Bird,Scarlet Honeyeater,0.827
+2026-12-17T13:24:55,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9646
+2026-12-17T13:24:58,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8615
+2026-12-17T13:25:01,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9737
+2026-12-17T13:25:10,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8433
+2026-12-17T13:25:28,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9961
+2026-12-17T13:25:34,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9975
+2026-12-17T13:25:40,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9595
+2026-12-17T13:25:55,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9077
+2026-12-17T13:26:04,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9928
+2026-12-17T13:26:10,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8367
+2026-12-17T13:26:16,birdnetpi-b687,Bird,Scarlet Honeyeater,0.978
+2026-12-17T13:26:32,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8448
+2026-12-17T13:26:38,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9577
+2026-12-17T13:26:44,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7545
+2026-12-17T13:26:53,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9303
+2026-12-17T13:26:56,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9928
+2026-12-17T13:27:02,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9958
+2026-12-17T13:27:08,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9871
+2026-12-17T13:27:14,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9924
+2026-12-17T13:27:26,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9984
+2026-12-17T13:27:38,birdnetpi-b687,Bird,Scarlet Honeyeater,0.993
+2026-12-17T13:27:50,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9975
+2026-12-17T13:28:02,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9895
+2026-12-17T13:28:11,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9764
+2026-12-17T13:28:23,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9621
+2026-12-17T13:28:35,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9794
+2026-12-17T13:28:44,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9976
+2026-12-17T13:29:21,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9923
+2026-12-17T13:31:42,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7488
+2026-12-17T13:32:36,birdnetpi-b687,Insect,Paperbark Cicada,0.8623
+2026-12-17T13:33:25,birdnetpi-b687,Insect,Razor Grinder,0.8436
+2026-12-17T13:33:43,birdnetpi-b687,Insect,Razor Grinder,0.8842
+2026-12-17T13:34:07,birdnetpi-b687,Insect,Razor Grinder,0.869
+2026-12-17T13:34:25,birdnetpi-b687,Insect,Razor Grinder,0.7829
+2026-12-17T13:34:31,birdnetpi-b687,Insect,Razor Grinder,0.9538
+2026-12-17T13:34:34,birdnetpi-b687,Insect,Razor Grinder,0.9871
+2026-12-17T13:34:46,birdnetpi-b687,Insect,Razor Grinder,0.7766
+2026-12-17T13:35:07,birdnetpi-b687,Insect,Razor Grinder,0.9756
+2026-12-17T13:35:10,birdnetpi-b687,Insect,Razor Grinder,0.8679
+2026-12-17T13:35:28,birdnetpi-b687,Insect,Razor Grinder,0.9505
+2026-12-17T13:35:31,birdnetpi-b687,Insect,Razor Grinder,0.8785
+2026-12-17T13:35:34,birdnetpi-b687,Insect,Razor Grinder,0.9082
+2026-12-17T13:35:38,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9553
+2026-12-17T13:35:50,birdnetpi-b687,Insect,Razor Grinder,0.7533
+2026-12-17T13:35:53,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8906
+2026-12-17T13:36:05,birdnetpi-b687,Insect,Razor Grinder,0.7038
+2026-12-17T13:36:33,birdnetpi-b687,Insect,Razor Grinder,0.8187
+2026-12-17T13:36:51,birdnetpi-b687,Insect,Razor Grinder,0.8998
+2026-12-17T13:37:21,birdnetpi-b687,Bird,Scarlet Honeyeater,0.825
+2026-12-17T13:37:24,birdnetpi-b687,Insect,Razor Grinder,0.9097
+2026-12-17T13:37:27,birdnetpi-b687,Insect,Razor Grinder,0.8373
+2026-12-17T13:37:30,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8416
+2026-12-17T13:37:39,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7812
+2026-12-17T13:37:45,birdnetpi-b687,Bird,Scarlet Honeyeater,0.704
+2026-12-17T13:37:48,birdnetpi-b687,Insect,Razor Grinder,0.9
+2026-12-17T13:38:03,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9146
+2026-12-17T13:38:09,birdnetpi-b687,Insect,Razor Grinder,0.8423
+2026-12-17T13:38:22,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9925
+2026-12-17T13:38:28,birdnetpi-b687,Insect,Razor Grinder,0.8718
+2026-12-17T13:39:01,birdnetpi-b687,Insect,Razor Grinder,0.7283
+2026-12-17T13:39:04,birdnetpi-b687,Insect,Razor Grinder,0.9467
+2026-12-17T13:39:07,birdnetpi-b687,Insect,Razor Grinder,0.9329
+2026-12-17T13:39:10,birdnetpi-b687,Insect,Razor Grinder,0.9013
+2026-12-17T13:39:30,birdnetpi-b687,Insect,Razor Grinder,0.8471
+2026-12-17T13:39:33,birdnetpi-b687,Insect,Razor Grinder,0.9185
+2026-12-17T13:40:18,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9936
+2026-12-17T13:40:27,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9564
+2026-12-17T13:40:33,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9241
+2026-12-17T13:41:18,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9489
+2026-12-17T13:41:42,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7949
+2026-12-17T13:41:54,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9294
+2026-12-17T13:42:22,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9145
+2026-12-17T13:42:54,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9494
+2026-12-17T13:42:57,birdnetpi-b687,Bird,Scarlet Honeyeater,0.908
+2026-12-17T13:43:09,birdnetpi-b687,Bird,Scarlet Honeyeater,0.878
+2026-12-17T13:43:48,birdnetpi-b687,Bird,Black-faced Cuckooshrike,0.8709
+2026-12-17T13:45:28,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9443
+2026-12-17T13:47:00,birdnetpi-b687,Bird,Olive-backed Oriole,0.78
+2026-12-17T13:47:06,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8071
+2026-12-17T13:47:09,birdnetpi-b687,Bird,Olive-backed Oriole,0.9109
+2026-12-17T13:47:15,birdnetpi-b687,Bird,Olive-backed Oriole,0.9502
+2026-12-17T13:47:27,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7777
+2026-12-17T13:47:30,birdnetpi-b687,Bird,Olive-backed Oriole,0.9688
+2026-12-17T13:47:33,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9879
+2026-12-17T13:47:36,birdnetpi-b687,Bird,Olive-backed Oriole,0.7732
+2026-12-17T13:47:39,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8108
+2026-12-17T13:47:57,birdnetpi-b687,Bird,Olive-backed Oriole,0.8515
+2026-12-17T13:48:03,birdnetpi-b687,Bird,Olive-backed Oriole,0.7803
+2026-12-17T13:48:03,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9212
+2026-12-17T13:48:06,birdnetpi-b687,Bird,Olive-backed Oriole,0.9574
+2026-12-17T13:48:09,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7049
+2026-12-17T13:48:12,birdnetpi-b687,Bird,Olive-backed Oriole,0.8573
+2026-12-17T13:48:15,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9981
+2026-12-17T13:48:18,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9795
+2026-12-17T13:48:21,birdnetpi-b687,Bird,Olive-backed Oriole,0.9425
+2026-12-17T13:48:27,birdnetpi-b687,Bird,Olive-backed Oriole,0.8402
+2026-12-17T13:48:30,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7031
+2026-12-17T13:48:33,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9254
+2026-12-17T13:48:36,birdnetpi-b687,Bird,Olive-backed Oriole,0.9419
+2026-12-17T13:48:39,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7579
+2026-12-17T13:48:42,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7281
+2026-12-17T13:48:45,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9743
+2026-12-17T13:48:48,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8585
+2026-12-17T13:49:06,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9454
+2026-12-17T13:49:12,birdnetpi-b687,Bird,Olive-backed Oriole,0.933
+2026-12-17T13:49:18,birdnetpi-b687,Bird,Olive-backed Oriole,0.9697
+2026-12-17T13:49:21,birdnetpi-b687,Bird,Silvereye,0.859
+2026-12-17T13:49:24,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9305
+2026-12-17T13:49:43,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9666
+2026-12-17T13:50:14,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9354
+2026-12-17T13:50:20,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9996
+2026-12-17T13:50:32,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9697
+2026-12-17T13:50:41,birdnetpi-b687,Bird,Scarlet Honeyeater,0.999
+2026-12-17T13:50:50,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9047
+2026-12-17T13:50:59,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7761
+2026-12-17T13:51:08,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9704
+2026-12-17T13:51:23,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8425
+2026-12-17T13:51:32,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9837
+2026-12-17T13:51:38,birdnetpi-b687,Bird,Scarlet Honeyeater,0.937
+2026-12-17T13:51:47,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9807
+2026-12-17T13:52:11,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9889
+2026-12-17T13:52:14,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8115
+2026-12-17T13:52:20,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9402
+2026-12-17T13:52:32,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9035
+2026-12-17T13:52:35,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9983
+2026-12-17T13:52:44,birdnetpi-b687,Bird,Scarlet Honeyeater,0.998
+2026-12-17T13:52:59,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9288
+2026-12-17T13:53:08,birdnetpi-b687,Insect,Paperbark Cicada,0.7146
+2026-12-17T13:54:41,birdnetpi-b687,Insect,Paperbark Cicada,0.7207
+2026-12-17T13:55:20,birdnetpi-b687,Insect,Razor Grinder,0.8138
+2026-12-17T13:55:23,birdnetpi-b687,Insect,Razor Grinder,0.8892
+2026-12-17T13:56:17,birdnetpi-b687,Insect,Razor Grinder,0.841
+2026-12-17T13:56:23,birdnetpi-b687,Insect,Razor Grinder,0.7506
+2026-12-17T13:56:29,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7486
+2026-12-17T13:56:32,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8672
+2026-12-17T13:56:35,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8492
+2026-12-17T13:56:47,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8984
+2026-12-17T13:57:05,birdnetpi-b687,Insect,Razor Grinder,0.8673
+2026-12-17T13:58:13,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8829
+2026-12-17T13:58:22,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7892
+2026-12-17T13:58:49,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8812
+2026-12-17T13:58:55,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9071
+2026-12-17T13:58:58,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8742
+2026-12-17T13:59:01,birdnetpi-b687,Bird,Eastern Yellow Robin,0.971
+2026-12-17T13:59:04,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9631
+2026-12-17T13:59:07,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9437
+2026-12-17T13:59:19,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8802
+2026-12-17T13:59:22,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8745
+2026-12-17T13:59:31,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7616
+2026-12-17T13:59:34,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8559
+2026-12-17T13:59:37,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9482
+2026-12-17T13:59:40,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8312
+2026-12-17T13:59:55,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9456
