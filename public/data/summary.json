@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-18T18:00:06",
+  "generated_at": "2026-12-18T19:00:06",
   "export_days": 365,
-  "total_detections": 138699,
+  "total_detections": 138705,
   "unique_species": 149,
   "average_confidence": 0.8862,
   "classes": {
     "Amphibian": 26,
-    "Bird": 113986,
+    "Bird": 113991,
     "Insect": 23017,
     "Mammal": 28,
-    "Unknown": 1642
+    "Unknown": 1643
   },
   "devices": {
-    "birdnetpi-b687": 138699
+    "birdnetpi-b687": 138705
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 28583
+      "count": 28586
     },
     {
       "species": "Olive-backed Oriole",
@@ -33,7 +33,7 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 9966
+      "count": 9967
     },
     {
       "species": "Australasian Figbird",
@@ -115,7 +115,7 @@
     "15:00": 7442,
     "16:00": 7321,
     "17:00": 8490,
-    "18:00": 8701,
+    "18:00": 8707,
     "19:00": 8482,
     "20:00": 5499,
     "21:00": 77,
