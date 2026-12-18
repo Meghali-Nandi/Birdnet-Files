@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-19T07:00:08",
+  "generated_at": "2026-12-19T08:00:07",
   "export_days": 365,
-  "total_detections": 139083,
+  "total_detections": 139191,
   "unique_species": 150,
   "average_confidence": 0.8861,
   "classes": {
     "Amphibian": 26,
-    "Bird": 114254,
+    "Bird": 114362,
     "Insect": 23120,
     "Mammal": 28,
     "Unknown": 1655
   },
   "devices": {
-    "birdnetpi-b687": 139083
+    "birdnetpi-b687": 139191
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 28690
+      "count": 28720
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 19609
+      "count": 19644
     },
     {
       "species": "Black Prince",
@@ -29,7 +29,7 @@
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 10171
+      "count": 10198
     },
     {
       "species": "Brown Gerygone",
@@ -41,11 +41,11 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7210
+      "count": 7214
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6947
+      "count": 6949
     },
     {
       "species": "Green Grocer",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3844
+      "count": 3847
     },
     {
       "species": "Razor Grinder",
@@ -81,7 +81,7 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1217
+      "count": 1219
     },
     {
       "species": "Wonga Pigeon",
@@ -104,7 +104,7 @@
     "04:00": 1818,
     "05:00": 9112,
     "06:00": 8799,
-    "07:00": 8848,
+    "07:00": 8956,
     "08:00": 8916,
     "09:00": 9275,
     "10:00": 10688,
