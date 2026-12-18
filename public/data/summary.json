@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-18T13:00:08",
+  "generated_at": "2026-12-18T14:00:04",
   "export_days": 365,
-  "total_detections": 138612,
+  "total_detections": 138637,
   "unique_species": 148,
   "average_confidence": 0.8862,
   "classes": {
     "Amphibian": 26,
-    "Bird": 113904,
+    "Bird": 113929,
     "Insect": 23017,
     "Mammal": 28,
     "Unknown": 1637
   },
   "devices": {
-    "birdnetpi-b687": 138612
+    "birdnetpi-b687": 138637
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 28560
+      "count": 28575
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 19570
+      "count": 19575
     },
     {
       "species": "Black Prince",
@@ -41,7 +41,7 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7186
+      "count": 7191
     },
     {
       "species": "White-throated Treecreeper",
@@ -110,7 +110,7 @@
     "10:00": 10688,
     "11:00": 10316,
     "12:00": 8707,
-    "13:00": 8247,
+    "13:00": 8272,
     "14:00": 7580,
     "15:00": 7420,
     "16:00": 7304,
