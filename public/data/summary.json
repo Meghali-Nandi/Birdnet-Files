@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-18T11:00:02",
+  "generated_at": "2026-12-18T12:00:03",
   "export_days": 365,
-  "total_detections": 138489,
-  "unique_species": 147,
-  "average_confidence": 0.8862,
+  "total_detections": 138514,
+  "unique_species": 148,
+  "average_confidence": 0.8861,
   "classes": {
     "Amphibian": 26,
-    "Bird": 113784,
+    "Bird": 113806,
     "Insect": 23017,
     "Mammal": 28,
-    "Unknown": 1634
+    "Unknown": 1637
   },
   "devices": {
-    "birdnetpi-b687": 138489
+    "birdnetpi-b687": 138514
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 28459
+      "count": 28474
     },
     {
       "species": "Olive-backed Oriole",
@@ -37,11 +37,11 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 7752
+      "count": 7755
     },
     {
       "species": "Willie Wagtail",
-      "count": 7183
+      "count": 7186
     },
     {
       "species": "White-throated Treecreeper",
@@ -81,7 +81,7 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1216
+      "count": 1217
     },
     {
       "species": "Wonga Pigeon",
@@ -108,7 +108,7 @@
     "08:00": 8916,
     "09:00": 9275,
     "10:00": 10688,
-    "11:00": 10291,
+    "11:00": 10316,
     "12:00": 8609,
     "13:00": 8247,
     "14:00": 7580,
