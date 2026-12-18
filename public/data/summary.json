@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-18T14:00:04",
+  "generated_at": "2026-12-18T15:00:04",
   "export_days": 365,
-  "total_detections": 138637,
+  "total_detections": 138647,
   "unique_species": 148,
   "average_confidence": 0.8862,
   "classes": {
     "Amphibian": 26,
-    "Bird": 113929,
+    "Bird": 113938,
     "Insect": 23017,
     "Mammal": 28,
-    "Unknown": 1637
+    "Unknown": 1638
   },
   "devices": {
-    "birdnetpi-b687": 138637
+    "birdnetpi-b687": 138647
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 28575
+      "count": 28576
     },
     {
       "species": "Olive-backed Oriole",
@@ -29,7 +29,7 @@
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 10129
+      "count": 10133
     },
     {
       "species": "Brown Gerygone",
@@ -41,11 +41,11 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7191
+      "count": 7192
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6905
+      "count": 6907
     },
     {
       "species": "Green Grocer",
@@ -111,7 +111,7 @@
     "11:00": 10316,
     "12:00": 8707,
     "13:00": 8272,
-    "14:00": 7580,
+    "14:00": 7590,
     "15:00": 7420,
     "16:00": 7304,
     "17:00": 8477,
