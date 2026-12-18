@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-18T10:00:02",
+  "generated_at": "2026-12-18T11:00:02",
   "export_days": 365,
-  "total_detections": 138298,
+  "total_detections": 138489,
   "unique_species": 147,
-  "average_confidence": 0.8861,
+  "average_confidence": 0.8862,
   "classes": {
     "Amphibian": 26,
-    "Bird": 113593,
+    "Bird": 113784,
     "Insect": 23017,
     "Mammal": 28,
     "Unknown": 1634
   },
   "devices": {
-    "birdnetpi-b687": 138298
+    "birdnetpi-b687": 138489
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 28284
+      "count": 28459
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 19567
+      "count": 19568
     },
     {
       "species": "Black Prince",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3825
+      "count": 3828
     },
     {
       "species": "Razor Grinder",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1894
+      "count": 1896
     },
     {
       "species": "Black-faced Monarch",
@@ -81,7 +81,7 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1210
+      "count": 1216
     },
     {
       "species": "Wonga Pigeon",
@@ -107,7 +107,7 @@
     "07:00": 8848,
     "08:00": 8916,
     "09:00": 9275,
-    "10:00": 10497,
+    "10:00": 10688,
     "11:00": 10291,
     "12:00": 8609,
     "13:00": 8247,
