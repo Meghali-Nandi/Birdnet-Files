@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-18T20:00:06",
+  "generated_at": "2026-12-18T21:00:06",
   "export_days": 365,
-  "total_detections": 138766,
-  "unique_species": 149,
+  "total_detections": 138816,
+  "unique_species": 150,
   "average_confidence": 0.8861,
   "classes": {
     "Amphibian": 26,
     "Bird": 114010,
-    "Insect": 23053,
+    "Insect": 23102,
     "Mammal": 28,
-    "Unknown": 1649
+    "Unknown": 1650
   },
   "devices": {
-    "birdnetpi-b687": 138766
+    "birdnetpi-b687": 138816
   },
   "top_species": [
     {
@@ -61,7 +61,7 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 2348
+      "count": 2383
     },
     {
       "species": "Grey Shrikethrush",
@@ -116,8 +116,8 @@
     "16:00": 7321,
     "17:00": 8490,
     "18:00": 8707,
-    "19:00": 8543,
-    "20:00": 5499,
+    "19:00": 8545,
+    "20:00": 5547,
     "21:00": 77,
     "22:00": 87,
     "23:00": 110
