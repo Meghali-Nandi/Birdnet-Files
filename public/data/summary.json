@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-19T17:00:04",
+  "generated_at": "2026-12-19T18:00:04",
   "export_days": 365,
-  "total_detections": 140636,
+  "total_detections": 140842,
   "unique_species": 150,
   "average_confidence": 0.8861,
   "classes": {
     "Amphibian": 26,
-    "Bird": 115778,
-    "Insect": 23142,
+    "Bird": 115982,
+    "Insect": 23144,
     "Mammal": 28,
     "Unknown": 1662
   },
   "devices": {
-    "birdnetpi-b687": 140636
+    "birdnetpi-b687": 140842
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 29722
+      "count": 29883
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 19751
+      "count": 19762
     },
     {
       "species": "Black Prince",
@@ -29,15 +29,15 @@
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 10295
+      "count": 10300
     },
     {
       "species": "Brown Gerygone",
-      "count": 9995
+      "count": 9996
     },
     {
       "species": "Australasian Figbird",
-      "count": 7782
+      "count": 7784
     },
     {
       "species": "Willie Wagtail",
@@ -45,7 +45,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6979
+      "count": 6990
     },
     {
       "species": "Green Grocer",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3866
+      "count": 3869
     },
     {
       "species": "Razor Grinder",
@@ -73,7 +73,7 @@
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1504
+      "count": 1506
     },
     {
       "species": "Laughing Kookaburra",
@@ -89,7 +89,7 @@
     },
     {
       "species": "Noisy Friarbird",
-      "count": 1120
+      "count": 1129
     },
     {
       "species": "Grey Fantail",
@@ -114,7 +114,7 @@
     "14:00": 7723,
     "15:00": 7688,
     "16:00": 7589,
-    "17:00": 8490,
+    "17:00": 8696,
     "18:00": 8707,
     "19:00": 8545,
     "20:00": 5547,
