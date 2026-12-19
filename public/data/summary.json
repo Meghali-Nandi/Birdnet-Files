@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-20T04:00:08",
+  "generated_at": "2026-12-20T05:00:08",
   "export_days": 365,
-  "total_detections": 141676,
+  "total_detections": 141686,
   "unique_species": 150,
   "average_confidence": 0.8862,
   "classes": {
     "Amphibian": 26,
-    "Bird": 116593,
+    "Bird": 116603,
     "Insect": 23362,
     "Mammal": 28,
     "Unknown": 1667
   },
   "devices": {
-    "birdnetpi-b687": 141676
+    "birdnetpi-b687": 141686
   },
   "top_species": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 10305
+      "count": 10315
     },
     {
       "species": "Brown Gerygone",
@@ -101,7 +101,7 @@
     "01:00": 156,
     "02:00": 131,
     "03:00": 28,
-    "04:00": 1818,
+    "04:00": 1828,
     "05:00": 9112,
     "06:00": 8799,
     "07:00": 8956,
