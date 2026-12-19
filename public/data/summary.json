@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-19T11:00:01",
+  "generated_at": "2026-12-19T12:00:03",
   "export_days": 365,
-  "total_detections": 139421,
+  "total_detections": 139598,
   "unique_species": 150,
   "average_confidence": 0.8861,
   "classes": {
     "Amphibian": 26,
-    "Bird": 114591,
+    "Bird": 114768,
     "Insect": 23120,
     "Mammal": 28,
     "Unknown": 1656
   },
   "devices": {
-    "birdnetpi-b687": 139421
+    "birdnetpi-b687": 139598
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 28841
+      "count": 28949
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 19668
+      "count": 19683
     },
     {
       "species": "Black Prince",
@@ -33,19 +33,19 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 9968
+      "count": 9976
     },
     {
       "species": "Australasian Figbird",
-      "count": 7771
+      "count": 7776
     },
     {
       "species": "Willie Wagtail",
-      "count": 7215
+      "count": 7216
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 6952
+      "count": 6957
     },
     {
       "species": "Green Grocer",
@@ -57,19 +57,19 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3849
+      "count": 3851
     },
     {
       "species": "Razor Grinder",
       "count": 2401
     },
     {
-      "species": "Grey Shrikethrush",
-      "count": 1901
+      "species": "Black-faced Monarch",
+      "count": 1910
     },
     {
-      "species": "Black-faced Monarch",
-      "count": 1892
+      "species": "Grey Shrikethrush",
+      "count": 1909
     },
     {
       "species": "Paperbark Cicada",
@@ -81,7 +81,7 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1254
+      "count": 1257
     },
     {
       "species": "Wonga Pigeon",
@@ -108,7 +108,7 @@
     "08:00": 8956,
     "09:00": 9393,
     "10:00": 10760,
-    "11:00": 10316,
+    "11:00": 10493,
     "12:00": 8707,
     "13:00": 8272,
     "14:00": 7590,
