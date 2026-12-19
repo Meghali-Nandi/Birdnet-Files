@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-19T20:00:15",
+  "generated_at": "2026-12-19T21:00:05",
   "export_days": 365,
-  "total_detections": 141465,
+  "total_detections": 141669,
   "unique_species": 150,
   "average_confidence": 0.8862,
   "classes": {
     "Amphibian": 26,
-    "Bird": 116581,
-    "Insect": 23168,
+    "Bird": 116590,
+    "Insect": 23362,
     "Mammal": 28,
-    "Unknown": 1662
+    "Unknown": 1663
   },
   "devices": {
-    "birdnetpi-b687": 141465
+    "birdnetpi-b687": 141669
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 30293
+      "count": 30302
     },
     {
       "species": "Olive-backed Oriole",
@@ -61,7 +61,7 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 2401
+      "count": 2578
     },
     {
       "species": "Grey Shrikethrush",
@@ -117,7 +117,7 @@
     "17:00": 8698,
     "18:00": 9017,
     "19:00": 8856,
-    "20:00": 5547,
+    "20:00": 5751,
     "21:00": 78,
     "22:00": 89,
     "23:00": 110
