@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-19T14:00:03",
+  "generated_at": "2026-12-19T15:00:18",
   "export_days": 365,
-  "total_detections": 139988,
+  "total_detections": 140122,
   "unique_species": 150,
   "average_confidence": 0.8861,
   "classes": {
     "Amphibian": 26,
-    "Bird": 115152,
+    "Bird": 115286,
     "Insect": 23121,
     "Mammal": 28,
     "Unknown": 1661
   },
   "devices": {
-    "birdnetpi-b687": 139988
+    "birdnetpi-b687": 140122
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 29245
+      "count": 29318
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 19710
+      "count": 19713
     },
     {
       "species": "Black Prince",
@@ -29,11 +29,11 @@
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 10239
+      "count": 10277
     },
     {
       "species": "Brown Gerygone",
-      "count": 9980
+      "count": 9995
     },
     {
       "species": "Australasian Figbird",
@@ -41,7 +41,7 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7216
+      "count": 7219
     },
     {
       "species": "White-throated Treecreeper",
@@ -110,8 +110,8 @@
     "10:00": 10760,
     "11:00": 10495,
     "12:00": 8900,
-    "13:00": 8467,
-    "14:00": 7590,
+    "13:00": 8468,
+    "14:00": 7723,
     "15:00": 7442,
     "16:00": 7321,
     "17:00": 8490,
