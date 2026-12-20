@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-20T15:00:03",
+  "generated_at": "2026-12-20T16:00:05",
   "export_days": 365,
-  "total_detections": 145425,
+  "total_detections": 145674,
   "unique_species": 150,
   "average_confidence": 0.8861,
   "classes": {
     "Amphibian": 26,
-    "Bird": 117845,
-    "Insect": 25850,
+    "Bird": 118013,
+    "Insect": 25928,
     "Mammal": 29,
-    "Unknown": 1675
+    "Unknown": 1678
   },
   "devices": {
-    "birdnetpi-b687": 145425
+    "birdnetpi-b687": 145674
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 31239
+      "count": 31395
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 19802
+      "count": 19804
     },
     {
       "species": "Black Prince",
-      "count": 13647
+      "count": 13706
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 10325
+      "count": 10331
     },
     {
       "species": "Brown Gerygone",
@@ -45,7 +45,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7026
+      "count": 7027
     },
     {
       "species": "Green Grocer",
@@ -61,7 +61,7 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 2846
+      "count": 2850
     },
     {
       "species": "Black-faced Monarch",
@@ -81,7 +81,7 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1279
+      "count": 1280
     },
     {
       "species": "Wonga Pigeon",
@@ -89,11 +89,11 @@
     },
     {
       "species": "Eastern Double Drummer",
-      "count": 1149
+      "count": 1164
     },
     {
       "species": "Noisy Friarbird",
-      "count": 1129
+      "count": 1130
     }
   ],
   "hourly_counts": {
@@ -112,7 +112,7 @@
     "12:00": 9483,
     "13:00": 8961,
     "14:00": 8188,
-    "15:00": 7688,
+    "15:00": 7937,
     "16:00": 7589,
     "17:00": 8698,
     "18:00": 9017,
