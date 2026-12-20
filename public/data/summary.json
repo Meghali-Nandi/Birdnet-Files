@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-20T20:00:13",
+  "generated_at": "2026-12-20T21:00:03",
   "export_days": 365,
-  "total_detections": 146785,
+  "total_detections": 147391,
   "unique_species": 150,
-  "average_confidence": 0.8862,
+  "average_confidence": 0.8865,
   "classes": {
     "Amphibian": 26,
     "Bird": 118940,
-    "Insect": 26109,
+    "Insect": 26715,
     "Mammal": 29,
     "Unknown": 1681
   },
   "devices": {
-    "birdnetpi-b687": 146785
+    "birdnetpi-b687": 147391
   },
   "top_species": [
     {
@@ -49,7 +49,7 @@
     },
     {
       "species": "Green Grocer",
-      "count": 6587
+      "count": 6745
     },
     {
       "species": "Sacred Kingfisher",
@@ -61,7 +61,7 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 3002
+      "count": 3450
     },
     {
       "species": "Black-faced Monarch",
@@ -116,8 +116,8 @@
     "16:00": 7814,
     "17:00": 9034,
     "18:00": 9347,
-    "19:00": 9076,
-    "20:00": 5751,
+    "19:00": 9082,
+    "20:00": 6351,
     "21:00": 82,
     "22:00": 92,
     "23:00": 110
