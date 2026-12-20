@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-20T14:00:03",
+  "generated_at": "2026-12-20T15:00:03",
   "export_days": 365,
-  "total_detections": 144958,
+  "total_detections": 145425,
   "unique_species": 150,
   "average_confidence": 0.8861,
   "classes": {
     "Amphibian": 26,
-    "Bird": 117685,
-    "Insect": 25550,
+    "Bird": 117845,
+    "Insect": 25850,
     "Mammal": 29,
-    "Unknown": 1668
+    "Unknown": 1675
   },
   "devices": {
-    "birdnetpi-b687": 144958
+    "birdnetpi-b687": 145425
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 31098
+      "count": 31239
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 19787
+      "count": 19802
     },
     {
       "species": "Black Prince",
-      "count": 13356
+      "count": 13647
     },
     {
       "species": "Eastern Yellow Robin",
@@ -33,7 +33,7 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 10071
+      "count": 10072
     },
     {
       "species": "Australasian Figbird",
@@ -57,15 +57,15 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3961
+      "count": 3963
     },
     {
       "species": "Razor Grinder",
-      "count": 2839
+      "count": 2846
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1949
+      "count": 1950
     },
     {
       "species": "Grey Shrikethrush",
@@ -89,7 +89,7 @@
     },
     {
       "species": "Eastern Double Drummer",
-      "count": 1147
+      "count": 1149
     },
     {
       "species": "Noisy Friarbird",
@@ -110,8 +110,8 @@
     "10:00": 11183,
     "11:00": 11053,
     "12:00": 9483,
-    "13:00": 8959,
-    "14:00": 7723,
+    "13:00": 8961,
+    "14:00": 8188,
     "15:00": 7688,
     "16:00": 7589,
     "17:00": 8698,
