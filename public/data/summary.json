@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-21T06:00:07",
+  "generated_at": "2026-12-21T07:00:08",
   "export_days": 365,
-  "total_detections": 147730,
+  "total_detections": 147962,
   "unique_species": 150,
-  "average_confidence": 0.8865,
+  "average_confidence": 0.8864,
   "classes": {
     "Amphibian": 26,
-    "Bird": 119078,
+    "Bird": 119310,
     "Insect": 26907,
     "Mammal": 29,
     "Unknown": 1690
   },
   "devices": {
-    "birdnetpi-b687": 147730
+    "birdnetpi-b687": 147962
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 32262
+      "count": 32474
     },
     {
       "species": "Olive-backed Oriole",
@@ -37,7 +37,7 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 7876
+      "count": 7880
     },
     {
       "species": "Willie Wagtail",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3972
+      "count": 3975
     },
     {
       "species": "Razor Grinder",
@@ -69,7 +69,7 @@
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1933
+      "count": 1936
     },
     {
       "species": "Paperbark Cicada",
@@ -103,7 +103,7 @@
     "03:00": 28,
     "04:00": 1830,
     "05:00": 9410,
-    "06:00": 8937,
+    "06:00": 9169,
     "07:00": 9142,
     "08:00": 9287,
     "09:00": 9797,
