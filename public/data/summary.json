@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-21T07:00:08",
+  "generated_at": "2026-12-21T08:00:08",
   "export_days": 365,
-  "total_detections": 147962,
+  "total_detections": 148165,
   "unique_species": 150,
   "average_confidence": 0.8864,
   "classes": {
     "Amphibian": 26,
-    "Bird": 119310,
-    "Insect": 26907,
+    "Bird": 119510,
+    "Insect": 26909,
     "Mammal": 29,
-    "Unknown": 1690
+    "Unknown": 1691
   },
   "devices": {
-    "birdnetpi-b687": 147962
+    "birdnetpi-b687": 148165
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 32474
+      "count": 32643
     },
     {
       "species": "Olive-backed Oriole",
@@ -25,7 +25,7 @@
     },
     {
       "species": "Black Prince",
-      "count": 13724
+      "count": 13726
     },
     {
       "species": "Eastern Yellow Robin",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 3975
+      "count": 3978
     },
     {
       "species": "Razor Grinder",
@@ -103,8 +103,8 @@
     "03:00": 28,
     "04:00": 1830,
     "05:00": 9410,
-    "06:00": 9169,
-    "07:00": 9142,
+    "06:00": 9170,
+    "07:00": 9344,
     "08:00": 9287,
     "09:00": 9797,
     "10:00": 11183,
