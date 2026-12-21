@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-21T20:00:03",
+  "generated_at": "2026-12-21T21:00:03",
   "export_days": 365,
-  "total_detections": 152638,
+  "total_detections": 152934,
   "unique_species": 150,
   "average_confidence": 0.8864,
   "classes": {
     "Amphibian": 26,
     "Bird": 122419,
-    "Insect": 28471,
+    "Insect": 28767,
     "Mammal": 29,
     "Unknown": 1693
   },
   "devices": {
-    "birdnetpi-b687": 152638
+    "birdnetpi-b687": 152934
   },
   "top_species": [
     {
@@ -49,19 +49,19 @@
     },
     {
       "species": "Green Grocer",
-      "count": 6745
+      "count": 6803
     },
     {
       "species": "Sacred Kingfisher",
       "count": 5727
     },
     {
-      "species": "Lewin's Honeyeater",
-      "count": 4016
+      "species": "Razor Grinder",
+      "count": 4020
     },
     {
-      "species": "Razor Grinder",
-      "count": 3782
+      "species": "Lewin's Honeyeater",
+      "count": 4016
     },
     {
       "species": "Black-faced Monarch",
@@ -116,8 +116,8 @@
     "16:00": 8207,
     "17:00": 9591,
     "18:00": 9763,
-    "19:00": 9349,
-    "20:00": 6351,
+    "19:00": 9356,
+    "20:00": 6640,
     "21:00": 272,
     "22:00": 99,
     "23:00": 110
