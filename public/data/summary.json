@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-21T15:00:05",
+  "generated_at": "2026-12-21T16:00:03",
   "export_days": 365,
-  "total_detections": 150604,
+  "total_detections": 151004,
   "unique_species": 150,
   "average_confidence": 0.8861,
   "classes": {
     "Amphibian": 26,
-    "Bird": 120603,
-    "Insect": 28254,
+    "Bird": 120927,
+    "Insect": 28330,
     "Mammal": 29,
     "Unknown": 1692
   },
   "devices": {
-    "birdnetpi-b687": 150604
+    "birdnetpi-b687": 151004
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 33439
+      "count": 33757
     },
     {
       "species": "Olive-backed Oriole",
@@ -25,7 +25,7 @@
     },
     {
       "species": "Black Prince",
-      "count": 14440
+      "count": 14456
     },
     {
       "species": "Eastern Yellow Robin",
@@ -57,11 +57,11 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4008
+      "count": 4012
     },
     {
       "species": "Razor Grinder",
-      "count": 3654
+      "count": 3657
     },
     {
       "species": "Black-faced Monarch",
@@ -69,15 +69,15 @@
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1946
+      "count": 1947
     },
     {
       "species": "Eastern Double Drummer",
-      "count": 1589
+      "count": 1635
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1556
+      "count": 1567
     },
     {
       "species": "Laughing Kookaburra",
@@ -111,8 +111,8 @@
     "11:00": 11563,
     "12:00": 9837,
     "13:00": 9281,
-    "14:00": 8548,
-    "15:00": 7937,
+    "14:00": 8550,
+    "15:00": 8335,
     "16:00": 7814,
     "17:00": 9034,
     "18:00": 9347,
