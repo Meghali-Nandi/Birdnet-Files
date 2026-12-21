@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-21T13:00:08",
+  "generated_at": "2026-12-21T15:00:05",
   "export_days": 365,
-  "total_detections": 149922,
+  "total_detections": 150604,
   "unique_species": 150,
-  "average_confidence": 0.8863,
+  "average_confidence": 0.8861,
   "classes": {
     "Amphibian": 26,
-    "Bird": 120394,
-    "Insect": 27781,
+    "Bird": 120603,
+    "Insect": 28254,
     "Mammal": 29,
     "Unknown": 1692
   },
   "devices": {
-    "birdnetpi-b687": 149922
+    "birdnetpi-b687": 150604
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 33255
+      "count": 33439
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 19904
+      "count": 19906
     },
     {
       "species": "Black Prince",
-      "count": 14332
+      "count": 14440
     },
     {
       "species": "Eastern Yellow Robin",
@@ -45,7 +45,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7055
+      "count": 7057
     },
     {
       "species": "Green Grocer",
@@ -57,19 +57,23 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4005
+      "count": 4008
     },
     {
       "species": "Razor Grinder",
-      "count": 3644
+      "count": 3654
     },
     {
       "species": "Black-faced Monarch",
-      "count": 1985
+      "count": 1995
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1943
+      "count": 1946
+    },
+    {
+      "species": "Eastern Double Drummer",
+      "count": 1589
     },
     {
       "species": "Paperbark Cicada",
@@ -82,10 +86,6 @@
     {
       "species": "Eastern Whipbird",
       "count": 1291
-    },
-    {
-      "species": "Eastern Double Drummer",
-      "count": 1234
     },
     {
       "species": "Wonga Pigeon",
@@ -109,9 +109,9 @@
     "09:00": 10142,
     "10:00": 11589,
     "11:00": 11563,
-    "12:00": 9835,
-    "13:00": 8961,
-    "14:00": 8188,
+    "12:00": 9837,
+    "13:00": 9281,
+    "14:00": 8548,
     "15:00": 7937,
     "16:00": 7814,
     "17:00": 9034,
