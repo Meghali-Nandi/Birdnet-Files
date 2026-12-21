@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-22T09:00:08",
+  "generated_at": "2026-12-22T10:00:08",
   "export_days": 365,
-  "total_detections": 154989,
+  "total_detections": 155204,
   "unique_species": 150,
-  "average_confidence": 0.8866,
+  "average_confidence": 0.8865,
   "classes": {
     "Amphibian": 26,
-    "Bird": 124002,
-    "Insect": 29232,
+    "Bird": 124053,
+    "Insect": 29396,
     "Mammal": 30,
     "Unknown": 1699
   },
   "devices": {
-    "birdnetpi-b687": 154989
+    "birdnetpi-b687": 155204
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 36587
+      "count": 36607
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 19938
+      "count": 19961
     },
     {
       "species": "Black Prince",
-      "count": 14567
+      "count": 14694
     },
     {
       "species": "Eastern Yellow Robin",
@@ -37,7 +37,7 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 7915
+      "count": 7916
     },
     {
       "species": "Willie Wagtail",
@@ -45,7 +45,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7075
+      "count": 7076
     },
     {
       "species": "Green Grocer",
@@ -57,11 +57,11 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 4189
+      "count": 4211
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4028
+      "count": 4033
     },
     {
       "species": "Black-faced Monarch",
@@ -73,7 +73,7 @@
     },
     {
       "species": "Eastern Double Drummer",
-      "count": 1635
+      "count": 1650
     },
     {
       "species": "Paperbark Cicada",
@@ -106,7 +106,7 @@
     "06:00": 9815,
     "07:00": 9784,
     "08:00": 9717,
-    "09:00": 10142,
+    "09:00": 10357,
     "10:00": 11589,
     "11:00": 11563,
     "12:00": 9837,
