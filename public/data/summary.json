@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-23T06:00:07",
+  "generated_at": "2026-12-23T07:00:07",
   "export_days": 365,
-  "total_detections": 161247,
+  "total_detections": 161659,
   "unique_species": 150,
-  "average_confidence": 0.8874,
+  "average_confidence": 0.8875,
   "classes": {
     "Amphibian": 29,
-    "Bird": 125751,
-    "Insect": 33730,
+    "Bird": 126156,
+    "Insect": 33736,
     "Mammal": 31,
-    "Unknown": 1706
+    "Unknown": 1707
   },
   "devices": {
-    "birdnetpi-b687": 161247
+    "birdnetpi-b687": 161659
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 38072
+      "count": 38454
     },
     {
       "species": "Olive-backed Oriole",
@@ -33,11 +33,11 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 10095
+      "count": 10096
     },
     {
       "species": "Australasian Figbird",
-      "count": 7920
+      "count": 7921
     },
     {
       "species": "Green Grocer",
@@ -45,11 +45,11 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7298
+      "count": 7301
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7111
+      "count": 7116
     },
     {
       "species": "Sacred Kingfisher",
@@ -57,15 +57,15 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 4633
+      "count": 4639
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4063
+      "count": 4066
     },
     {
       "species": "Black-faced Monarch",
-      "count": 2000
+      "count": 2001
     },
     {
       "species": "Grey Shrikethrush",
@@ -93,7 +93,7 @@
     },
     {
       "species": "Noisy Friarbird",
-      "count": 1204
+      "count": 1205
     }
   ],
   "hourly_counts": {
@@ -103,7 +103,7 @@
     "03:00": 29,
     "04:00": 1898,
     "05:00": 10341,
-    "06:00": 9815,
+    "06:00": 10227,
     "07:00": 9784,
     "08:00": 9717,
     "09:00": 10361,
