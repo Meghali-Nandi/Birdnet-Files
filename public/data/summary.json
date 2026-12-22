@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-22T19:00:08",
+  "generated_at": "2026-12-22T20:00:06",
   "export_days": 365,
-  "total_detections": 159840,
+  "total_detections": 160071,
   "unique_species": 150,
   "average_confidence": 0.8873,
   "classes": {
-    "Amphibian": 26,
-    "Bird": 125275,
-    "Insect": 32804,
+    "Amphibian": 29,
+    "Bird": 125396,
+    "Insect": 32910,
     "Mammal": 31,
-    "Unknown": 1704
+    "Unknown": 1705
   },
   "devices": {
-    "birdnetpi-b687": 159840
+    "birdnetpi-b687": 160071
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 37672
+      "count": 37782
     },
     {
       "species": "Olive-backed Oriole",
@@ -41,11 +41,11 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7292
+      "count": 7293
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7087
+      "count": 7096
     },
     {
       "species": "Green Grocer",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 4237
+      "count": 4343
     },
     {
       "species": "Lewin's Honeyeater",
@@ -116,7 +116,7 @@
     "16:00": 8537,
     "17:00": 9943,
     "18:00": 10058,
-    "19:00": 9356,
+    "19:00": 9587,
     "20:00": 6640,
     "21:00": 273,
     "22:00": 193,
