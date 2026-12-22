@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-23T00:00:03",
+  "generated_at": "2026-12-23T01:00:04",
   "export_days": 365,
-  "total_detections": 160511,
+  "total_detections": 160662,
   "unique_species": 150,
-  "average_confidence": 0.8873,
+  "average_confidence": 0.8874,
   "classes": {
     "Amphibian": 29,
     "Bird": 125396,
-    "Insect": 33349,
+    "Insect": 33500,
     "Mammal": 31,
     "Unknown": 1706
   },
   "devices": {
-    "birdnetpi-b687": 160511
+    "birdnetpi-b687": 160662
   },
   "top_species": [
     {
@@ -44,12 +44,12 @@
       "count": 7293
     },
     {
-      "species": "White-throated Treecreeper",
-      "count": 7096
+      "species": "Green Grocer",
+      "count": 7208
     },
     {
-      "species": "Green Grocer",
-      "count": 7057
+      "species": "White-throated Treecreeper",
+      "count": 7096
     },
     {
       "species": "Sacred Kingfisher",
@@ -97,7 +97,7 @@
     }
   ],
   "hourly_counts": {
-    "00:00": 98,
+    "00:00": 249,
     "01:00": 156,
     "02:00": 131,
     "03:00": 29,
