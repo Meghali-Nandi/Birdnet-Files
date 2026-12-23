@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-24T09:00:02",
+  "generated_at": "2026-12-24T10:00:03",
   "export_days": 365,
-  "total_detections": 166646,
+  "total_detections": 167034,
   "unique_species": 150,
-  "average_confidence": 0.8874,
+  "average_confidence": 0.8873,
   "classes": {
     "Amphibian": 29,
-    "Bird": 128229,
-    "Insect": 36646,
+    "Bird": 128260,
+    "Insect": 37003,
     "Mammal": 31,
     "Unknown": 1711
   },
   "devices": {
-    "birdnetpi-b687": 166646
+    "birdnetpi-b687": 167034
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 40038
+      "count": 40059
+    },
+    {
+      "species": "Black Prince",
+      "count": 20050
     },
     {
       "species": "Olive-backed Oriole",
       "count": 20028
-    },
-    {
-      "species": "Black Prince",
-      "count": 19901
     },
     {
       "species": "Eastern Yellow Robin",
@@ -45,11 +45,11 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7329
+      "count": 7330
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7179
+      "count": 7180
     },
     {
       "species": "Sacred Kingfisher",
@@ -57,11 +57,11 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 5391
+      "count": 5599
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4109
+      "count": 4115
     },
     {
       "species": "Black-faced Monarch",
@@ -89,7 +89,7 @@
     },
     {
       "species": "Wonga Pigeon",
-      "count": 1225
+      "count": 1226
     },
     {
       "species": "Noisy Friarbird",
@@ -106,7 +106,7 @@
     "06:00": 10557,
     "07:00": 10132,
     "08:00": 10310,
-    "09:00": 10548,
+    "09:00": 10936,
     "10:00": 12197,
     "11:00": 12778,
     "12:00": 10894,
