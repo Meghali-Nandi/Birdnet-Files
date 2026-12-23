@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-24T00:00:04",
+  "generated_at": "2026-12-24T01:00:04",
   "export_days": 365,
-  "total_detections": 165308,
+  "total_detections": 165383,
   "unique_species": 150,
   "average_confidence": 0.8874,
   "classes": {
     "Amphibian": 29,
     "Bird": 127284,
-    "Insect": 36254,
+    "Insect": 36329,
     "Mammal": 31,
     "Unknown": 1710
   },
   "devices": {
-    "birdnetpi-b687": 165308
+    "birdnetpi-b687": 165383
   },
   "top_species": [
     {
@@ -41,7 +41,7 @@
     },
     {
       "species": "Green Grocer",
-      "count": 7477
+      "count": 7552
     },
     {
       "species": "Willie Wagtail",
@@ -97,7 +97,7 @@
     }
   ],
   "hourly_counts": {
-    "00:00": 249,
+    "00:00": 324,
     "01:00": 328,
     "02:00": 132,
     "03:00": 29,
