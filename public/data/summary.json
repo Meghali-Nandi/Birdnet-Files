@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-23T11:00:08",
+  "generated_at": "2026-12-23T12:00:08",
   "export_days": 365,
-  "total_detections": 162261,
+  "total_detections": 162691,
   "unique_species": 150,
-  "average_confidence": 0.8873,
+  "average_confidence": 0.8872,
   "classes": {
     "Amphibian": 29,
     "Bird": 126305,
-    "Insect": 34188,
+    "Insect": 34618,
     "Mammal": 31,
     "Unknown": 1708
   },
   "devices": {
-    "birdnetpi-b687": 162261
+    "birdnetpi-b687": 162691
   },
   "top_species": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "species": "Black Prince",
-      "count": 18266
+      "count": 18695
     },
     {
       "species": "Eastern Yellow Robin",
@@ -107,8 +107,8 @@
     "07:00": 9921,
     "08:00": 9928,
     "09:00": 10548,
-    "10:00": 12193,
-    "11:00": 12352,
+    "10:00": 12197,
+    "11:00": 12778,
     "12:00": 10537,
     "13:00": 9933,
     "14:00": 9002,
