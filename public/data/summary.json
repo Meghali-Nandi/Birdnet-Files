@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-23T18:00:08",
+  "generated_at": "2026-12-23T19:00:07",
   "export_days": 365,
-  "total_detections": 164678,
+  "total_detections": 164868,
   "unique_species": 150,
   "average_confidence": 0.8874,
   "classes": {
     "Amphibian": 29,
-    "Bird": 127065,
-    "Insect": 35843,
+    "Bird": 127154,
+    "Insect": 35944,
     "Mammal": 31,
     "Unknown": 1710
   },
   "devices": {
-    "birdnetpi-b687": 164678
+    "birdnetpi-b687": 164868
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 39175
+      "count": 39264
     },
     {
       "species": "Olive-backed Oriole",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 4769
+      "count": 4863
     },
     {
       "species": "Lewin's Honeyeater",
@@ -77,7 +77,7 @@
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1607
+      "count": 1614
     },
     {
       "species": "Laughing Kookaburra",
@@ -114,8 +114,8 @@
     "14:00": 9313,
     "15:00": 9070,
     "16:00": 8670,
-    "17:00": 10325,
-    "18:00": 10058,
+    "17:00": 10327,
+    "18:00": 10246,
     "19:00": 9594,
     "20:00": 7039,
     "21:00": 289,
