@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-23T10:00:08",
+  "generated_at": "2026-12-23T11:00:08",
   "export_days": 365,
-  "total_detections": 162194,
+  "total_detections": 162261,
   "unique_species": 150,
   "average_confidence": 0.8873,
   "classes": {
     "Amphibian": 29,
-    "Bird": 126296,
-    "Insect": 34131,
+    "Bird": 126305,
+    "Insect": 34188,
     "Mammal": 31,
-    "Unknown": 1707
+    "Unknown": 1708
   },
   "devices": {
-    "birdnetpi-b687": 162194
+    "birdnetpi-b687": 162261
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 38555
+      "count": 38561
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 20005
+      "count": 20008
     },
     {
       "species": "Black Prince",
-      "count": 18212
+      "count": 18266
     },
     {
       "species": "Eastern Yellow Robin",
@@ -73,7 +73,7 @@
     },
     {
       "species": "Eastern Double Drummer",
-      "count": 1779
+      "count": 1782
     },
     {
       "species": "Paperbark Cicada",
@@ -107,7 +107,7 @@
     "07:00": 9921,
     "08:00": 9928,
     "09:00": 10548,
-    "10:00": 12126,
+    "10:00": 12193,
     "11:00": 12352,
     "12:00": 10537,
     "13:00": 9933,
