@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-23T20:00:07",
+  "generated_at": "2026-12-23T21:00:04",
   "export_days": 365,
-  "total_detections": 164997,
+  "total_detections": 165308,
   "unique_species": 150,
   "average_confidence": 0.8874,
   "classes": {
     "Amphibian": 29,
-    "Bird": 127283,
-    "Insect": 35944,
+    "Bird": 127284,
+    "Insect": 36254,
     "Mammal": 31,
     "Unknown": 1710
   },
   "devices": {
-    "birdnetpi-b687": 164997
+    "birdnetpi-b687": 165308
   },
   "top_species": [
     {
@@ -41,11 +41,11 @@
     },
     {
       "species": "Green Grocer",
-      "count": 7390
+      "count": 7477
     },
     {
       "species": "Willie Wagtail",
-      "count": 7316
+      "count": 7317
     },
     {
       "species": "White-throated Treecreeper",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 4863
+      "count": 5086
     },
     {
       "species": "Lewin's Honeyeater",
@@ -117,7 +117,7 @@
     "17:00": 10327,
     "18:00": 10246,
     "19:00": 9723,
-    "20:00": 7039,
+    "20:00": 7350,
     "21:00": 289,
     "22:00": 211,
     "23:00": 111
