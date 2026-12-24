@@ -169098,3 +169098,74 @@ ts,device,class,species,confidence
 2026-12-24T17:58:20,birdnetpi-b687,Insect,Paperbark Cicada,0.8703
 2026-12-24T17:59:14,birdnetpi-b687,Insect,Paperbark Cicada,0.7147
 2026-12-24T17:59:20,birdnetpi-b687,Unknown,Caspian Tern,0.739
+2026-12-24T18:00:32,birdnetpi-b687,Insect,Southern Mole Cricket,0.7974
+2026-12-24T18:02:08,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9139
+2026-12-24T18:02:28,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7641
+2026-12-24T18:02:46,birdnetpi-b687,Insect,Paperbark Cicada,0.8734
+2026-12-24T18:03:01,birdnetpi-b687,Insect,Paperbark Cicada,0.8154
+2026-12-24T18:03:07,birdnetpi-b687,Insect,Paperbark Cicada,0.8769
+2026-12-24T18:03:10,birdnetpi-b687,Insect,Paperbark Cicada,0.9068
+2026-12-24T18:03:13,birdnetpi-b687,Insect,Paperbark Cicada,0.7967
+2026-12-24T18:03:16,birdnetpi-b687,Insect,Paperbark Cicada,0.8585
+2026-12-24T18:05:07,birdnetpi-b687,Insect,Paperbark Cicada,0.7068
+2026-12-24T18:05:10,birdnetpi-b687,Insect,Paperbark Cicada,0.766
+2026-12-24T18:05:19,birdnetpi-b687,Insect,Paperbark Cicada,0.8169
+2026-12-24T18:06:54,birdnetpi-b687,Bird,Willie Wagtail,0.9703
+2026-12-24T18:07:39,birdnetpi-b687,Insect,Paperbark Cicada,0.8086
+2026-12-24T18:08:00,birdnetpi-b687,Insect,Paperbark Cicada,0.7939
+2026-12-24T18:09:06,birdnetpi-b687,Insect,Paperbark Cicada,0.7602
+2026-12-24T18:14:45,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7316
+2026-12-24T18:15:38,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8301
+2026-12-24T18:16:20,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9065
+2026-12-24T18:20:08,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9052
+2026-12-24T18:20:20,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8124
+2026-12-24T18:20:23,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7662
+2026-12-24T18:20:29,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7827
+2026-12-24T18:21:14,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9658
+2026-12-24T18:21:34,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7659
+2026-12-24T18:21:55,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7408
+2026-12-24T18:30:33,birdnetpi-b687,Insect,Southern Mole Cricket,0.7694
+2026-12-24T18:30:39,birdnetpi-b687,Insect,Southern Mole Cricket,0.7129
+2026-12-24T18:33:31,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8964
+2026-12-24T18:33:43,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7849
+2026-12-24T18:33:49,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8828
+2026-12-24T18:33:52,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9658
+2026-12-24T18:33:55,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7681
+2026-12-24T18:33:58,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9806
+2026-12-24T18:35:04,birdnetpi-b687,Bird,Silvereye,0.8031
+2026-12-24T18:35:16,birdnetpi-b687,Bird,Willie Wagtail,0.9992
+2026-12-24T18:36:27,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9062
+2026-12-24T18:36:36,birdnetpi-b687,Bird,Willie Wagtail,0.9996
+2026-12-24T18:36:39,birdnetpi-b687,Bird,Willie Wagtail,0.9783
+2026-12-24T18:36:45,birdnetpi-b687,Bird,Willie Wagtail,0.9965
+2026-12-24T18:36:48,birdnetpi-b687,Bird,White-throated Treecreeper,0.7837
+2026-12-24T18:36:51,birdnetpi-b687,Bird,Willie Wagtail,0.9996
+2026-12-24T18:36:57,birdnetpi-b687,Bird,Willie Wagtail,0.9999
+2026-12-24T18:37:03,birdnetpi-b687,Bird,Willie Wagtail,0.9981
+2026-12-24T18:37:09,birdnetpi-b687,Bird,Willie Wagtail,0.9992
+2026-12-24T18:37:12,birdnetpi-b687,Bird,Willie Wagtail,0.9991
+2026-12-24T18:37:15,birdnetpi-b687,Bird,Willie Wagtail,0.9997
+2026-12-24T18:37:21,birdnetpi-b687,Bird,Willie Wagtail,0.9998
+2026-12-24T18:37:24,birdnetpi-b687,Bird,White-throated Treecreeper,0.877
+2026-12-24T18:37:27,birdnetpi-b687,Bird,Willie Wagtail,0.9989
+2026-12-24T18:37:33,birdnetpi-b687,Bird,Willie Wagtail,0.999
+2026-12-24T18:37:36,birdnetpi-b687,Bird,Willie Wagtail,0.9962
+2026-12-24T18:37:39,birdnetpi-b687,Bird,Willie Wagtail,0.9966
+2026-12-24T18:37:42,birdnetpi-b687,Bird,Willie Wagtail,0.9475
+2026-12-24T18:37:45,birdnetpi-b687,Bird,Willie Wagtail,0.9996
+2026-12-24T18:41:00,birdnetpi-b687,Bird,White-throated Treecreeper,0.8083
+2026-12-24T18:41:24,birdnetpi-b687,Bird,White-throated Treecreeper,0.7646
+2026-12-24T18:47:28,birdnetpi-b687,Bird,White-throated Treecreeper,0.9086
+2026-12-24T18:47:31,birdnetpi-b687,Bird,White-throated Treecreeper,0.9677
+2026-12-24T18:49:10,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8789
+2026-12-24T18:49:55,birdnetpi-b687,Insect,Southern Mole Cricket,0.7817
+2026-12-24T18:52:22,birdnetpi-b687,Bird,White-throated Treecreeper,0.8414
+2026-12-24T18:54:01,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8981
+2026-12-24T18:54:31,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9626
+2026-12-24T18:54:54,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9041
+2026-12-24T18:55:03,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8855
+2026-12-24T18:55:09,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7204
+2026-12-24T18:55:15,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9873
+2026-12-24T18:55:33,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9245
+2026-12-24T18:55:42,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9261
+2026-12-24T18:58:26,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9817
