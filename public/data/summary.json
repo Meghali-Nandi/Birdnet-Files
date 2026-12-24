@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-25T07:00:14",
+  "generated_at": "2026-12-25T08:00:11",
   "export_days": 365,
-  "total_detections": 169277,
+  "total_detections": 169288,
   "unique_species": 151,
   "average_confidence": 0.887,
   "classes": {
     "Amphibian": 29,
-    "Bird": 129501,
+    "Bird": 129511,
     "Insect": 37998,
     "Mammal": 31,
-    "Unknown": 1718
+    "Unknown": 1719
   },
   "devices": {
-    "birdnetpi-b687": 169277
+    "birdnetpi-b687": 169288
   },
   "top_species": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 10490
+      "count": 10492
     },
     {
       "species": "Brown Gerygone",
@@ -45,11 +45,11 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7435
+      "count": 7437
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7199
+      "count": 7200
     },
     {
       "species": "Razor Grinder",
@@ -61,7 +61,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4151
+      "count": 4156
     },
     {
       "species": "Black-faced Monarch",
@@ -104,7 +104,7 @@
     "04:00": 1898,
     "05:00": 10683,
     "06:00": 10560,
-    "07:00": 10132,
+    "07:00": 10143,
     "08:00": 10310,
     "09:00": 10936,
     "10:00": 12579,
