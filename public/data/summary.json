@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-25T09:00:05",
+  "generated_at": "2026-12-25T10:00:13",
   "export_days": 365,
-  "total_detections": 169307,
+  "total_detections": 169326,
   "unique_species": 151,
   "average_confidence": 0.887,
   "classes": {
     "Amphibian": 29,
-    "Bird": 129530,
+    "Bird": 129549,
     "Insect": 37998,
     "Mammal": 31,
     "Unknown": 1719
   },
   "devices": {
-    "birdnetpi-b687": 169307
+    "birdnetpi-b687": 169326
   },
   "top_species": [
     {
@@ -37,7 +37,7 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 8049
+      "count": 8050
     },
     {
       "species": "Green Grocer",
@@ -49,7 +49,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7200
+      "count": 7209
     },
     {
       "species": "Razor Grinder",
@@ -85,7 +85,7 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1312
+      "count": 1320
     },
     {
       "species": "Wonga Pigeon",
@@ -106,7 +106,7 @@
     "06:00": 10560,
     "07:00": 10143,
     "08:00": 10329,
-    "09:00": 10936,
+    "09:00": 10955,
     "10:00": 12579,
     "11:00": 12965,
     "12:00": 11297,
