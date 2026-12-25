@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-25T12:00:02",
+  "generated_at": "2026-12-25T13:00:04",
   "export_days": 365,
-  "total_detections": 169372,
+  "total_detections": 169406,
   "unique_species": 151,
   "average_confidence": 0.887,
   "classes": {
     "Amphibian": 29,
-    "Bird": 129595,
+    "Bird": 129629,
     "Insect": 37998,
     "Mammal": 31,
     "Unknown": 1719
   },
   "devices": {
-    "birdnetpi-b687": 169372
+    "birdnetpi-b687": 169406
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 40979
+      "count": 40986
     },
     {
       "species": "Black Prince",
@@ -37,7 +37,7 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 8062
+      "count": 8063
     },
     {
       "species": "Green Grocer",
@@ -45,11 +45,11 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7448
+      "count": 7452
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7215
+      "count": 7218
     },
     {
       "species": "Razor Grinder",
@@ -81,7 +81,7 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1336
+      "count": 1345
     },
     {
       "species": "Laughing Kookaburra",
@@ -109,7 +109,7 @@
     "09:00": 10955,
     "10:00": 12620,
     "11:00": 12970,
-    "12:00": 11297,
+    "12:00": 11331,
     "13:00": 10749,
     "14:00": 9578,
     "15:00": 9242,
