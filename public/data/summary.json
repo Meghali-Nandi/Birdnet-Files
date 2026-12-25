@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-25T18:00:04",
+  "generated_at": "2026-12-25T19:00:05",
   "export_days": 365,
-  "total_detections": 170605,
+  "total_detections": 170870,
   "unique_species": 151,
   "average_confidence": 0.887,
   "classes": {
     "Amphibian": 29,
-    "Bird": 130618,
+    "Bird": 130883,
     "Insect": 38207,
     "Mammal": 31,
     "Unknown": 1720
   },
   "devices": {
-    "birdnetpi-b687": 170605
+    "birdnetpi-b687": 170870
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 41795
+      "count": 42052
     },
     {
       "species": "Black Prince",
@@ -37,7 +37,7 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 8077
+      "count": 8078
     },
     {
       "species": "Green Grocer",
@@ -45,11 +45,11 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7457
+      "count": 7460
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7240
+      "count": 7242
     },
     {
       "species": "Razor Grinder",
@@ -61,7 +61,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4173
+      "count": 4174
     },
     {
       "species": "Black-faced Monarch",
@@ -114,8 +114,8 @@
     "14:00": 9631,
     "15:00": 9489,
     "16:00": 9302,
-    "17:00": 10925,
-    "18:00": 10317,
+    "17:00": 10928,
+    "18:00": 10579,
     "19:00": 9792,
     "20:00": 7380,
     "21:00": 289,
