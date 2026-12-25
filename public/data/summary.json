@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-25T11:00:02",
+  "generated_at": "2026-12-25T12:00:02",
   "export_days": 365,
-  "total_detections": 169367,
+  "total_detections": 169372,
   "unique_species": 151,
   "average_confidence": 0.887,
   "classes": {
     "Amphibian": 29,
-    "Bird": 129590,
+    "Bird": 129595,
     "Insect": 37998,
     "Mammal": 31,
     "Unknown": 1719
   },
   "devices": {
-    "birdnetpi-b687": 169367
+    "birdnetpi-b687": 169372
   },
   "top_species": [
     {
@@ -37,7 +37,7 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 8060
+      "count": 8062
     },
     {
       "species": "Green Grocer",
@@ -61,7 +61,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4162
+      "count": 4163
     },
     {
       "species": "Black-faced Monarch",
@@ -81,7 +81,7 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1334
+      "count": 1336
     },
     {
       "species": "Laughing Kookaburra",
@@ -108,7 +108,7 @@
     "08:00": 10329,
     "09:00": 10955,
     "10:00": 12620,
-    "11:00": 12965,
+    "11:00": 12970,
     "12:00": 11297,
     "13:00": 10749,
     "14:00": 9578,
