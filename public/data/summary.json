@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-25T20:00:05",
+  "generated_at": "2026-12-25T21:00:06",
   "export_days": 365,
-  "total_detections": 171170,
+  "total_detections": 171325,
   "unique_species": 151,
   "average_confidence": 0.887,
   "classes": {
     "Amphibian": 29,
-    "Bird": 131102,
-    "Insect": 38287,
+    "Bird": 131107,
+    "Insect": 38379,
     "Mammal": 31,
-    "Unknown": 1721
+    "Unknown": 1779
   },
   "devices": {
-    "birdnetpi-b687": 171170
+    "birdnetpi-b687": 171325
   },
   "top_species": [
     {
@@ -45,7 +45,7 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7468
+      "count": 7470
     },
     {
       "species": "White-throated Treecreeper",
@@ -53,7 +53,7 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 6059
+      "count": 6151
     },
     {
       "species": "Sacred Kingfisher",
@@ -116,8 +116,8 @@
     "16:00": 9302,
     "17:00": 10928,
     "18:00": 10582,
-    "19:00": 10089,
-    "20:00": 7380,
+    "19:00": 10091,
+    "20:00": 7533,
     "21:00": 289,
     "22:00": 212,
     "23:00": 111
