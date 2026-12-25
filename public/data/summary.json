@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-26T07:00:09",
+  "generated_at": "2026-12-26T08:00:09",
   "export_days": 365,
-  "total_detections": 172206,
+  "total_detections": 172502,
   "unique_species": 151,
   "average_confidence": 0.8868,
   "classes": {
     "Amphibian": 29,
-    "Bird": 131245,
+    "Bird": 131536,
     "Insect": 38387,
     "Mammal": 31,
-    "Unknown": 2514
+    "Unknown": 2519
   },
   "devices": {
-    "birdnetpi-b687": 172206
+    "birdnetpi-b687": 172502
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 42318
+      "count": 42591
     },
     {
       "species": "Black Prince",
@@ -33,11 +33,11 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 10123
+      "count": 10125
     },
     {
       "species": "Australasian Figbird",
-      "count": 8096
+      "count": 8103
     },
     {
       "species": "Green Grocer",
@@ -45,7 +45,7 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7474
+      "count": 7477
     },
     {
       "species": "White-throated Treecreeper",
@@ -57,7 +57,7 @@
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 5768
+      "count": 5769
     },
     {
       "species": "Lewin's Honeyeater",
@@ -89,7 +89,7 @@
     },
     {
       "species": "Southern Whirring Tree Frog",
-      "count": 1239
+      "count": 1244
     },
     {
       "species": "Wonga Pigeon",
@@ -103,8 +103,8 @@
     "03:00": 174,
     "04:00": 2143,
     "05:00": 10847,
-    "06:00": 10702,
-    "07:00": 10143,
+    "06:00": 10703,
+    "07:00": 10438,
     "08:00": 10329,
     "09:00": 10955,
     "10:00": 12620,
