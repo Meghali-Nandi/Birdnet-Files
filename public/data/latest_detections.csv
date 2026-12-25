@@ -169509,3 +169509,54 @@ ts,device,class,species,confidence
 2026-12-25T13:55:40,birdnetpi-b687,Bird,Masked Lapwing,0.9436
 2026-12-25T13:56:40,birdnetpi-b687,Bird,Masked Lapwing,0.9942
 2026-12-25T13:56:43,birdnetpi-b687,Bird,Masked Lapwing,0.9993
+2026-12-25T14:08:39,birdnetpi-b687,Bird,White-throated Treecreeper,0.9637
+2026-12-25T14:12:47,birdnetpi-b687,Bird,White-throated Treecreeper,0.9496
+2026-12-25T14:12:50,birdnetpi-b687,Bird,White-throated Treecreeper,0.8236
+2026-12-25T14:31:20,birdnetpi-b687,Bird,Willie Wagtail,0.9615
+2026-12-25T14:31:23,birdnetpi-b687,Bird,White-throated Treecreeper,0.984
+2026-12-25T14:31:26,birdnetpi-b687,Bird,White-throated Treecreeper,0.9956
+2026-12-25T14:31:38,birdnetpi-b687,Bird,White-throated Treecreeper,0.9953
+2026-12-25T14:32:52,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8143
+2026-12-25T14:34:10,birdnetpi-b687,Bird,White-throated Treecreeper,0.9429
+2026-12-25T14:35:07,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9717
+2026-12-25T14:35:28,birdnetpi-b687,Bird,Silvereye,0.8045
+2026-12-25T14:36:31,birdnetpi-b687,Bird,Australasian Figbird,0.7434
+2026-12-25T14:36:43,birdnetpi-b687,Bird,White-throated Treecreeper,0.7366
+2026-12-25T14:36:52,birdnetpi-b687,Bird,Australasian Figbird,0.962
+2026-12-25T14:37:01,birdnetpi-b687,Bird,Australasian Figbird,0.9801
+2026-12-25T14:37:55,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8672
+2026-12-25T14:38:04,birdnetpi-b687,Bird,Australasian Figbird,0.7236
+2026-12-25T14:38:07,birdnetpi-b687,Bird,Australasian Figbird,0.7601
+2026-12-25T14:39:01,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8811
+2026-12-25T14:39:16,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8628
+2026-12-25T14:39:46,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7548
+2026-12-25T14:39:52,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7163
+2026-12-25T14:40:43,birdnetpi-b687,Bird,Scarlet Honeyeater,0.74
+2026-12-25T14:41:55,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7947
+2026-12-25T14:43:18,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7819
+2026-12-25T14:43:54,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7658
+2026-12-25T14:45:35,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9908
+2026-12-25T14:45:50,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8304
+2026-12-25T14:47:20,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9041
+2026-12-25T14:48:02,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8195
+2026-12-25T14:48:53,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9704
+2026-12-25T14:50:11,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9679
+2026-12-25T14:51:56,birdnetpi-b687,Bird,Scarlet Honeyeater,0.897
+2026-12-25T14:52:27,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9572
+2026-12-25T14:52:33,birdnetpi-b687,Bird,White-throated Treecreeper,0.9738
+2026-12-25T14:52:39,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9222
+2026-12-25T14:52:47,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7107
+2026-12-25T14:52:56,birdnetpi-b687,Bird,Australasian Figbird,0.9725
+2026-12-25T14:53:02,birdnetpi-b687,Bird,Australasian Figbird,0.904
+2026-12-25T14:53:20,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9947
+2026-12-25T14:53:26,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9602
+2026-12-25T14:53:29,birdnetpi-b687,Bird,Lewin's Honeyeater,0.9945
+2026-12-25T14:53:32,birdnetpi-b687,Bird,Lewin's Honeyeater,0.9138
+2026-12-25T14:53:47,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9971
+2026-12-25T14:53:50,birdnetpi-b687,Bird,Black-faced Cuckooshrike,0.7198
+2026-12-25T14:54:02,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9833
+2026-12-25T14:54:08,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9734
+2026-12-25T14:54:23,birdnetpi-b687,Bird,Scarlet Honeyeater,0.998
+2026-12-25T14:54:35,birdnetpi-b687,Bird,White-throated Treecreeper,0.969
+2026-12-25T14:54:41,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8674
+2026-12-25T14:55:06,birdnetpi-b687,Bird,Scarlet Honeyeater,0.958
