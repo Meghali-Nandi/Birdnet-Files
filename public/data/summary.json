@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-26T11:00:09",
+  "generated_at": "2026-12-26T12:00:11",
   "export_days": 365,
-  "total_detections": 173650,
+  "total_detections": 174006,
   "unique_species": 151,
-  "average_confidence": 0.8868,
+  "average_confidence": 0.8867,
   "classes": {
     "Amphibian": 29,
-    "Bird": 132143,
-    "Insect": 38916,
+    "Bird": 132191,
+    "Insect": 39224,
     "Mammal": 31,
     "Unknown": 2531
   },
   "devices": {
-    "birdnetpi-b687": 173650
+    "birdnetpi-b687": 174006
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 43104
+      "count": 43134
     },
     {
       "species": "Black Prince",
-      "count": 20793
+      "count": 20968
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 20112
+      "count": 20120
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 10567
+      "count": 10568
     },
     {
       "species": "Brown Gerygone",
@@ -45,7 +45,7 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7477
+      "count": 7481
     },
     {
       "species": "White-throated Treecreeper",
@@ -53,11 +53,11 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 6544
+      "count": 6607
     },
     {
       "species": "Sacred Kingfisher",
-      "count": 5771
+      "count": 5774
     },
     {
       "species": "Lewin's Honeyeater",
@@ -73,11 +73,11 @@
     },
     {
       "species": "Eastern Double Drummer",
-      "count": 1863
+      "count": 1932
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1750
+      "count": 1751
     },
     {
       "species": "Eastern Whipbird",
@@ -107,8 +107,8 @@
     "07:00": 10438,
     "08:00": 10620,
     "09:00": 11364,
-    "10:00": 13068,
-    "11:00": 12970,
+    "10:00": 13069,
+    "11:00": 13325,
     "12:00": 11331,
     "13:00": 10853,
     "14:00": 9631,
