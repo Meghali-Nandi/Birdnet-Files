@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-26T20:00:08",
+  "generated_at": "2026-12-26T21:00:09",
   "export_days": 365,
-  "total_detections": 177188,
+  "total_detections": 177642,
   "unique_species": 152,
   "average_confidence": 0.8867,
   "classes": {
     "Amphibian": 29,
     "Bird": 133208,
-    "Insect": 41388,
+    "Insect": 41787,
     "Mammal": 31,
-    "Unknown": 2532
+    "Unknown": 2587
   },
   "devices": {
-    "birdnetpi-b687": 177188
+    "birdnetpi-b687": 177642
   },
   "top_species": [
     {
@@ -41,7 +41,7 @@
     },
     {
       "species": "Green Grocer",
-      "count": 7552
+      "count": 7803
     },
     {
       "species": "Willie Wagtail",
@@ -53,7 +53,7 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 6905
+      "count": 7053
     },
     {
       "species": "Sacred Kingfisher",
@@ -89,7 +89,7 @@
     },
     {
       "species": "Southern Whirring Tree Frog",
-      "count": 1254
+      "count": 1309
     },
     {
       "species": "Wonga Pigeon",
@@ -116,8 +116,8 @@
     "16:00": 9544,
     "17:00": 11227,
     "18:00": 10814,
-    "19:00": 10342,
-    "20:00": 7533,
+    "19:00": 10346,
+    "20:00": 7983,
     "21:00": 336,
     "22:00": 273,
     "23:00": 112

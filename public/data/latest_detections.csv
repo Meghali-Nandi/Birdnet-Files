@@ -177187,3 +177187,457 @@ ts,device,class,species,confidence
 2026-12-26T19:59:21,birdnetpi-b687,Insect,Razor Grinder,0.7902
 2026-12-26T19:59:24,birdnetpi-b687,Insect,Razor Grinder,0.7492
 2026-12-26T19:59:39,birdnetpi-b687,Insect,Razor Grinder,0.8566
+2026-12-26T19:59:42,birdnetpi-b687,Insect,Razor Grinder,0.939
+2026-12-26T19:59:45,birdnetpi-b687,Insect,Razor Grinder,0.9754
+2026-12-26T19:59:48,birdnetpi-b687,Insect,Razor Grinder,0.8922
+2026-12-26T19:59:51,birdnetpi-b687,Insect,Razor Grinder,0.8105
+2026-12-26T20:00:03,birdnetpi-b687,Insect,Razor Grinder,0.9444
+2026-12-26T20:00:06,birdnetpi-b687,Insect,Razor Grinder,0.7001
+2026-12-26T20:00:35,birdnetpi-b687,Insect,Razor Grinder,0.8147
+2026-12-26T20:00:38,birdnetpi-b687,Insect,Razor Grinder,0.7432
+2026-12-26T20:00:41,birdnetpi-b687,Insect,Razor Grinder,0.8989
+2026-12-26T20:00:44,birdnetpi-b687,Insect,Razor Grinder,0.8835
+2026-12-26T20:00:47,birdnetpi-b687,Insect,Razor Grinder,0.9189
+2026-12-26T20:01:00,birdnetpi-b687,Insect,Razor Grinder,0.7055
+2026-12-26T20:01:03,birdnetpi-b687,Insect,Razor Grinder,0.8838
+2026-12-26T20:01:06,birdnetpi-b687,Insect,Razor Grinder,0.9638
+2026-12-26T20:01:12,birdnetpi-b687,Insect,Razor Grinder,0.8751
+2026-12-26T20:01:32,birdnetpi-b687,Insect,Razor Grinder,0.7215
+2026-12-26T20:01:35,birdnetpi-b687,Insect,Razor Grinder,0.9395
+2026-12-26T20:01:38,birdnetpi-b687,Insect,Razor Grinder,0.8371
+2026-12-26T20:01:41,birdnetpi-b687,Insect,Razor Grinder,0.8034
+2026-12-26T20:01:44,birdnetpi-b687,Insect,Razor Grinder,0.7005
+2026-12-26T20:02:02,birdnetpi-b687,Insect,Razor Grinder,0.9085
+2026-12-26T20:02:05,birdnetpi-b687,Insect,Razor Grinder,0.9419
+2026-12-26T20:02:20,birdnetpi-b687,Insect,Razor Grinder,0.9219
+2026-12-26T20:02:23,birdnetpi-b687,Insect,Razor Grinder,0.9465
+2026-12-26T20:02:26,birdnetpi-b687,Insect,Razor Grinder,0.8374
+2026-12-26T20:02:54,birdnetpi-b687,Insect,Razor Grinder,0.7723
+2026-12-26T20:02:57,birdnetpi-b687,Insect,Razor Grinder,0.9305
+2026-12-26T20:03:00,birdnetpi-b687,Insect,Razor Grinder,0.9343
+2026-12-26T20:03:03,birdnetpi-b687,Insect,Razor Grinder,0.9483
+2026-12-26T20:03:22,birdnetpi-b687,Insect,Razor Grinder,0.9053
+2026-12-26T20:03:28,birdnetpi-b687,Insect,Razor Grinder,0.7802
+2026-12-26T20:03:31,birdnetpi-b687,Insect,Razor Grinder,0.7582
+2026-12-26T20:03:53,birdnetpi-b687,Insect,Razor Grinder,0.8325
+2026-12-26T20:03:56,birdnetpi-b687,Insect,Razor Grinder,0.7691
+2026-12-26T20:04:17,birdnetpi-b687,Insect,Razor Grinder,0.7943
+2026-12-26T20:04:20,birdnetpi-b687,Insect,Razor Grinder,0.8975
+2026-12-26T20:04:26,birdnetpi-b687,Insect,Razor Grinder,0.9014
+2026-12-26T20:04:44,birdnetpi-b687,Insect,Razor Grinder,0.7245
+2026-12-26T20:04:47,birdnetpi-b687,Insect,Razor Grinder,0.7492
+2026-12-26T20:05:11,birdnetpi-b687,Insect,Razor Grinder,0.8849
+2026-12-26T20:05:17,birdnetpi-b687,Insect,Razor Grinder,0.7852
+2026-12-26T20:05:41,birdnetpi-b687,Insect,Razor Grinder,0.8766
+2026-12-26T20:05:44,birdnetpi-b687,Insect,Razor Grinder,0.9002
+2026-12-26T20:05:47,birdnetpi-b687,Insect,Razor Grinder,0.7959
+2026-12-26T20:05:50,birdnetpi-b687,Insect,Razor Grinder,0.7607
+2026-12-26T20:06:05,birdnetpi-b687,Insect,Razor Grinder,0.7036
+2026-12-26T20:06:08,birdnetpi-b687,Insect,Razor Grinder,0.9369
+2026-12-26T20:06:11,birdnetpi-b687,Insect,Razor Grinder,0.9519
+2026-12-26T20:06:26,birdnetpi-b687,Insect,Razor Grinder,0.7348
+2026-12-26T20:06:29,birdnetpi-b687,Insect,Razor Grinder,0.949
+2026-12-26T20:06:35,birdnetpi-b687,Insect,Razor Grinder,0.873
+2026-12-26T20:07:01,birdnetpi-b687,Insect,Razor Grinder,0.7103
+2026-12-26T20:07:04,birdnetpi-b687,Insect,Razor Grinder,0.8922
+2026-12-26T20:07:07,birdnetpi-b687,Insect,Razor Grinder,0.9304
+2026-12-26T20:07:10,birdnetpi-b687,Insect,Razor Grinder,0.8379
+2026-12-26T20:07:13,birdnetpi-b687,Insect,Razor Grinder,0.928
+2026-12-26T20:08:07,birdnetpi-b687,Insect,Razor Grinder,0.9111
+2026-12-26T20:08:10,birdnetpi-b687,Insect,Razor Grinder,0.9027
+2026-12-26T20:08:25,birdnetpi-b687,Insect,Razor Grinder,0.7712
+2026-12-26T20:08:28,birdnetpi-b687,Insect,Razor Grinder,0.825
+2026-12-26T20:08:31,birdnetpi-b687,Insect,Razor Grinder,0.9606
+2026-12-26T20:08:34,birdnetpi-b687,Insect,Razor Grinder,0.9163
+2026-12-26T20:08:37,birdnetpi-b687,Insect,Razor Grinder,0.8026
+2026-12-26T20:08:40,birdnetpi-b687,Insect,Razor Grinder,0.8838
+2026-12-26T20:08:52,birdnetpi-b687,Insect,Razor Grinder,0.7006
+2026-12-26T20:08:55,birdnetpi-b687,Insect,Razor Grinder,0.7324
+2026-12-26T20:08:58,birdnetpi-b687,Insect,Razor Grinder,0.9689
+2026-12-26T20:09:01,birdnetpi-b687,Insect,Razor Grinder,0.9656
+2026-12-26T20:09:04,birdnetpi-b687,Insect,Razor Grinder,0.9715
+2026-12-26T20:09:07,birdnetpi-b687,Insect,Razor Grinder,0.919
+2026-12-26T20:09:10,birdnetpi-b687,Insect,Razor Grinder,0.9448
+2026-12-26T20:09:19,birdnetpi-b687,Insect,Razor Grinder,0.7549
+2026-12-26T20:09:22,birdnetpi-b687,Insect,Razor Grinder,0.9221
+2026-12-26T20:09:25,birdnetpi-b687,Insect,Razor Grinder,0.9804
+2026-12-26T20:10:00,birdnetpi-b687,Insect,Razor Grinder,0.7717
+2026-12-26T20:10:03,birdnetpi-b687,Insect,Razor Grinder,0.844
+2026-12-26T20:10:18,birdnetpi-b687,Insect,Razor Grinder,0.8144
+2026-12-26T20:10:21,birdnetpi-b687,Insect,Razor Grinder,0.7281
+2026-12-26T20:10:24,birdnetpi-b687,Insect,Razor Grinder,0.9519
+2026-12-26T20:10:27,birdnetpi-b687,Insect,Razor Grinder,0.9483
+2026-12-26T20:10:30,birdnetpi-b687,Insect,Razor Grinder,0.9074
+2026-12-26T20:10:33,birdnetpi-b687,Insect,Razor Grinder,0.8986
+2026-12-26T20:10:45,birdnetpi-b687,Insect,Razor Grinder,0.9535
+2026-12-26T20:10:56,birdnetpi-b687,Insect,Razor Grinder,0.9776
+2026-12-26T20:10:59,birdnetpi-b687,Insect,Razor Grinder,0.731
+2026-12-26T20:11:02,birdnetpi-b687,Insect,Razor Grinder,0.8656
+2026-12-26T20:11:05,birdnetpi-b687,Insect,Razor Grinder,0.8011
+2026-12-26T20:11:17,birdnetpi-b687,Insect,Razor Grinder,0.8168
+2026-12-26T20:11:20,birdnetpi-b687,Insect,Razor Grinder,0.9381
+2026-12-26T20:11:23,birdnetpi-b687,Insect,Razor Grinder,0.9237
+2026-12-26T20:11:26,birdnetpi-b687,Insect,Razor Grinder,0.9168
+2026-12-26T20:11:29,birdnetpi-b687,Insect,Razor Grinder,0.9539
+2026-12-26T20:11:32,birdnetpi-b687,Insect,Razor Grinder,0.851
+2026-12-26T20:11:50,birdnetpi-b687,Insect,Razor Grinder,0.7283
+2026-12-26T20:11:53,birdnetpi-b687,Insect,Razor Grinder,0.8733
+2026-12-26T20:12:15,birdnetpi-b687,Insect,Razor Grinder,0.86
+2026-12-26T20:12:18,birdnetpi-b687,Insect,Razor Grinder,0.8578
+2026-12-26T20:12:21,birdnetpi-b687,Insect,Razor Grinder,0.8242
+2026-12-26T20:12:24,birdnetpi-b687,Insect,Razor Grinder,0.8658
+2026-12-26T20:12:42,birdnetpi-b687,Insect,Razor Grinder,0.7157
+2026-12-26T20:12:45,birdnetpi-b687,Insect,Razor Grinder,0.9459
+2026-12-26T20:12:48,birdnetpi-b687,Insect,Razor Grinder,0.9419
+2026-12-26T20:12:51,birdnetpi-b687,Insect,Razor Grinder,0.9369
+2026-12-26T20:12:54,birdnetpi-b687,Insect,Razor Grinder,0.8961
+2026-12-26T20:13:12,birdnetpi-b687,Insect,Razor Grinder,0.8686
+2026-12-26T20:13:15,birdnetpi-b687,Insect,Razor Grinder,0.7707
+2026-12-26T20:13:18,birdnetpi-b687,Insect,Razor Grinder,0.8156
+2026-12-26T20:13:42,birdnetpi-b687,Insect,Razor Grinder,0.8932
+2026-12-26T20:13:51,birdnetpi-b687,Insect,Razor Grinder,0.9848
+2026-12-26T20:13:54,birdnetpi-b687,Insect,Razor Grinder,0.8855
+2026-12-26T20:14:12,birdnetpi-b687,Insect,Razor Grinder,0.714
+2026-12-26T20:14:15,birdnetpi-b687,Insect,Razor Grinder,0.8837
+2026-12-26T20:14:18,birdnetpi-b687,Insect,Razor Grinder,0.9376
+2026-12-26T20:14:21,birdnetpi-b687,Insect,Razor Grinder,0.8588
+2026-12-26T20:15:02,birdnetpi-b687,Insect,Razor Grinder,0.8848
+2026-12-26T20:15:05,birdnetpi-b687,Insect,Razor Grinder,0.8243
+2026-12-26T20:15:08,birdnetpi-b687,Insect,Razor Grinder,0.9784
+2026-12-26T20:15:11,birdnetpi-b687,Insect,Razor Grinder,0.9758
+2026-12-26T20:15:14,birdnetpi-b687,Insect,Razor Grinder,0.9774
+2026-12-26T20:15:17,birdnetpi-b687,Insect,Razor Grinder,0.8424
+2026-12-26T20:15:33,birdnetpi-b687,Insect,Razor Grinder,0.7334
+2026-12-26T20:15:39,birdnetpi-b687,Insect,Razor Grinder,0.8962
+2026-12-26T20:15:42,birdnetpi-b687,Insect,Razor Grinder,0.868
+2026-12-26T20:15:45,birdnetpi-b687,Insect,Razor Grinder,0.8721
+2026-12-26T20:15:51,birdnetpi-b687,Insect,Green Grocer,0.7103
+2026-12-26T20:16:04,birdnetpi-b687,Insect,Razor Grinder,0.95
+2026-12-26T20:16:07,birdnetpi-b687,Insect,Razor Grinder,0.9779
+2026-12-26T20:16:10,birdnetpi-b687,Insect,Razor Grinder,0.9279
+2026-12-26T20:16:13,birdnetpi-b687,Insect,Razor Grinder,0.848
+2026-12-26T20:16:19,birdnetpi-b687,Insect,Green Grocer,0.8801
+2026-12-26T20:16:22,birdnetpi-b687,Insect,Green Grocer,0.7273
+2026-12-26T20:16:25,birdnetpi-b687,Insect,Razor Grinder,0.704
+2026-12-26T20:16:28,birdnetpi-b687,Insect,Razor Grinder,0.8926
+2026-12-26T20:16:31,birdnetpi-b687,Insect,Razor Grinder,0.9283
+2026-12-26T20:16:34,birdnetpi-b687,Insect,Razor Grinder,0.9708
+2026-12-26T20:16:37,birdnetpi-b687,Insect,Razor Grinder,0.9451
+2026-12-26T20:16:52,birdnetpi-b687,Insect,Razor Grinder,0.8356
+2026-12-26T20:16:55,birdnetpi-b687,Insect,Razor Grinder,0.7607
+2026-12-26T20:16:58,birdnetpi-b687,Insect,Razor Grinder,0.7617
+2026-12-26T20:17:01,birdnetpi-b687,Insect,Razor Grinder,0.926
+2026-12-26T20:17:04,birdnetpi-b687,Insect,Razor Grinder,0.8894
+2026-12-26T20:17:07,birdnetpi-b687,Insect,Razor Grinder,0.8463
+2026-12-26T20:17:10,birdnetpi-b687,Insect,Green Grocer,0.7368
+2026-12-26T20:17:13,birdnetpi-b687,Insect,Green Grocer,0.873
+2026-12-26T20:17:16,birdnetpi-b687,Insect,Green Grocer,0.9233
+2026-12-26T20:17:19,birdnetpi-b687,Insect,Green Grocer,0.9363
+2026-12-26T20:17:25,birdnetpi-b687,Insect,Razor Grinder,0.7857
+2026-12-26T20:17:28,birdnetpi-b687,Insect,Razor Grinder,0.7914
+2026-12-26T20:17:31,birdnetpi-b687,Insect,Razor Grinder,0.837
+2026-12-26T20:17:34,birdnetpi-b687,Insect,Razor Grinder,0.8992
+2026-12-26T20:17:43,birdnetpi-b687,Insect,Razor Grinder,0.7963
+2026-12-26T20:17:49,birdnetpi-b687,Insect,Green Grocer,0.7313
+2026-12-26T20:17:52,birdnetpi-b687,Insect,Green Grocer,0.9921
+2026-12-26T20:17:55,birdnetpi-b687,Insect,Green Grocer,0.9705
+2026-12-26T20:17:58,birdnetpi-b687,Insect,Green Grocer,0.9767
+2026-12-26T20:18:21,birdnetpi-b687,Insect,Green Grocer,0.7805
+2026-12-26T20:18:27,birdnetpi-b687,Insect,Razor Grinder,0.7664
+2026-12-26T20:18:30,birdnetpi-b687,Insect,Razor Grinder,0.7429
+2026-12-26T20:18:42,birdnetpi-b687,Insect,Green Grocer,0.9363
+2026-12-26T20:18:45,birdnetpi-b687,Insect,Green Grocer,0.9352
+2026-12-26T20:18:48,birdnetpi-b687,Insect,Green Grocer,0.9796
+2026-12-26T20:18:51,birdnetpi-b687,Insect,Green Grocer,0.9935
+2026-12-26T20:19:00,birdnetpi-b687,Insect,Razor Grinder,0.7455
+2026-12-26T20:19:03,birdnetpi-b687,Insect,Razor Grinder,0.7091
+2026-12-26T20:19:12,birdnetpi-b687,Insect,Green Grocer,0.8157
+2026-12-26T20:19:15,birdnetpi-b687,Insect,Green Grocer,0.8692
+2026-12-26T20:19:18,birdnetpi-b687,Insect,Green Grocer,0.9868
+2026-12-26T20:19:21,birdnetpi-b687,Insect,Green Grocer,0.9688
+2026-12-26T20:19:24,birdnetpi-b687,Insect,Green Grocer,0.9455
+2026-12-26T20:19:42,birdnetpi-b687,Insect,Green Grocer,0.7504
+2026-12-26T20:19:45,birdnetpi-b687,Insect,Green Grocer,0.8837
+2026-12-26T20:19:48,birdnetpi-b687,Insect,Green Grocer,0.9519
+2026-12-26T20:19:52,birdnetpi-b687,Insect,Green Grocer,0.9853
+2026-12-26T20:19:55,birdnetpi-b687,Insect,Green Grocer,0.8715
+2026-12-26T20:19:58,birdnetpi-b687,Insect,Green Grocer,0.7587
+2026-12-26T20:20:01,birdnetpi-b687,Insect,Green Grocer,0.7562
+2026-12-26T20:20:13,birdnetpi-b687,Insect,Green Grocer,0.8129
+2026-12-26T20:20:16,birdnetpi-b687,Insect,Green Grocer,0.98
+2026-12-26T20:20:19,birdnetpi-b687,Insect,Green Grocer,0.9533
+2026-12-26T20:20:22,birdnetpi-b687,Insect,Green Grocer,0.8782
+2026-12-26T20:20:25,birdnetpi-b687,Insect,Green Grocer,0.9828
+2026-12-26T20:20:31,birdnetpi-b687,Insect,Green Grocer,0.959
+2026-12-26T20:20:34,birdnetpi-b687,Insect,Green Grocer,0.9991
+2026-12-26T20:20:37,birdnetpi-b687,Insect,Green Grocer,0.9853
+2026-12-26T20:20:40,birdnetpi-b687,Insect,Green Grocer,0.9071
+2026-12-26T20:20:43,birdnetpi-b687,Insect,Green Grocer,0.9663
+2026-12-26T20:20:46,birdnetpi-b687,Insect,Green Grocer,0.9971
+2026-12-26T20:20:49,birdnetpi-b687,Insect,Green Grocer,0.9945
+2026-12-26T20:21:23,birdnetpi-b687,Insect,Green Grocer,0.9951
+2026-12-26T20:21:26,birdnetpi-b687,Insect,Green Grocer,0.9976
+2026-12-26T20:21:29,birdnetpi-b687,Insect,Green Grocer,0.9981
+2026-12-26T20:21:32,birdnetpi-b687,Insect,Green Grocer,0.9982
+2026-12-26T20:21:35,birdnetpi-b687,Insect,Green Grocer,0.9866
+2026-12-26T20:21:38,birdnetpi-b687,Insect,Green Grocer,0.9977
+2026-12-26T20:21:41,birdnetpi-b687,Insect,Green Grocer,0.9955
+2026-12-26T20:21:44,birdnetpi-b687,Insect,Green Grocer,0.997
+2026-12-26T20:21:47,birdnetpi-b687,Insect,Green Grocer,0.9962
+2026-12-26T20:21:50,birdnetpi-b687,Insect,Green Grocer,0.9973
+2026-12-26T20:21:53,birdnetpi-b687,Insect,Green Grocer,0.9986
+2026-12-26T20:21:56,birdnetpi-b687,Insect,Green Grocer,0.9973
+2026-12-26T20:21:59,birdnetpi-b687,Insect,Green Grocer,0.9986
+2026-12-26T20:22:02,birdnetpi-b687,Insect,Green Grocer,0.9987
+2026-12-26T20:22:05,birdnetpi-b687,Insect,Green Grocer,0.9942
+2026-12-26T20:22:08,birdnetpi-b687,Insect,Green Grocer,0.9979
+2026-12-26T20:22:11,birdnetpi-b687,Insect,Green Grocer,0.998
+2026-12-26T20:22:14,birdnetpi-b687,Insect,Green Grocer,0.9914
+2026-12-26T20:22:17,birdnetpi-b687,Insect,Green Grocer,0.9963
+2026-12-26T20:22:20,birdnetpi-b687,Insect,Green Grocer,0.996
+2026-12-26T20:22:23,birdnetpi-b687,Insect,Green Grocer,0.9979
+2026-12-26T20:22:26,birdnetpi-b687,Insect,Green Grocer,0.9985
+2026-12-26T20:22:29,birdnetpi-b687,Insect,Green Grocer,0.9962
+2026-12-26T20:22:32,birdnetpi-b687,Insect,Green Grocer,0.9892
+2026-12-26T20:22:35,birdnetpi-b687,Insect,Green Grocer,0.9989
+2026-12-26T20:22:38,birdnetpi-b687,Insect,Green Grocer,0.9984
+2026-12-26T20:22:41,birdnetpi-b687,Insect,Green Grocer,0.9981
+2026-12-26T20:22:44,birdnetpi-b687,Insect,Green Grocer,0.9979
+2026-12-26T20:22:47,birdnetpi-b687,Insect,Green Grocer,0.9982
+2026-12-26T20:22:50,birdnetpi-b687,Insect,Green Grocer,0.9835
+2026-12-26T20:22:57,birdnetpi-b687,Insect,Green Grocer,0.9977
+2026-12-26T20:23:00,birdnetpi-b687,Insect,Green Grocer,0.9955
+2026-12-26T20:23:03,birdnetpi-b687,Insect,Green Grocer,0.9955
+2026-12-26T20:23:06,birdnetpi-b687,Insect,Green Grocer,0.9987
+2026-12-26T20:23:09,birdnetpi-b687,Insect,Green Grocer,0.9949
+2026-12-26T20:23:12,birdnetpi-b687,Insect,Green Grocer,0.996
+2026-12-26T20:23:15,birdnetpi-b687,Insect,Green Grocer,0.9865
+2026-12-26T20:23:18,birdnetpi-b687,Insect,Green Grocer,0.9841
+2026-12-26T20:23:21,birdnetpi-b687,Insect,Green Grocer,0.9938
+2026-12-26T20:23:24,birdnetpi-b687,Insect,Green Grocer,0.996
+2026-12-26T20:23:28,birdnetpi-b687,Insect,Green Grocer,0.9967
+2026-12-26T20:23:31,birdnetpi-b687,Insect,Green Grocer,0.9973
+2026-12-26T20:23:34,birdnetpi-b687,Insect,Green Grocer,0.9964
+2026-12-26T20:23:37,birdnetpi-b687,Insect,Green Grocer,0.998
+2026-12-26T20:23:40,birdnetpi-b687,Insect,Green Grocer,0.9749
+2026-12-26T20:23:43,birdnetpi-b687,Insect,Green Grocer,0.9565
+2026-12-26T20:23:46,birdnetpi-b687,Insect,Green Grocer,0.9902
+2026-12-26T20:23:49,birdnetpi-b687,Insect,Green Grocer,0.9718
+2026-12-26T20:23:52,birdnetpi-b687,Insect,Green Grocer,0.9957
+2026-12-26T20:23:55,birdnetpi-b687,Insect,Green Grocer,0.9974
+2026-12-26T20:24:04,birdnetpi-b687,Insect,Green Grocer,0.9922
+2026-12-26T20:24:07,birdnetpi-b687,Insect,Green Grocer,0.9892
+2026-12-26T20:24:10,birdnetpi-b687,Insect,Green Grocer,0.9953
+2026-12-26T20:24:13,birdnetpi-b687,Insect,Green Grocer,0.9936
+2026-12-26T20:24:16,birdnetpi-b687,Insect,Green Grocer,0.9855
+2026-12-26T20:24:19,birdnetpi-b687,Insect,Green Grocer,0.9803
+2026-12-26T20:24:22,birdnetpi-b687,Insect,Green Grocer,0.9714
+2026-12-26T20:24:25,birdnetpi-b687,Insect,Green Grocer,0.9886
+2026-12-26T20:24:28,birdnetpi-b687,Insect,Green Grocer,0.9936
+2026-12-26T20:24:31,birdnetpi-b687,Insect,Green Grocer,0.9948
+2026-12-26T20:24:34,birdnetpi-b687,Insect,Green Grocer,0.9911
+2026-12-26T20:24:37,birdnetpi-b687,Insect,Green Grocer,0.9872
+2026-12-26T20:24:40,birdnetpi-b687,Insect,Green Grocer,0.9971
+2026-12-26T20:24:43,birdnetpi-b687,Insect,Green Grocer,0.9861
+2026-12-26T20:24:46,birdnetpi-b687,Insect,Green Grocer,0.9923
+2026-12-26T20:24:49,birdnetpi-b687,Insect,Green Grocer,0.9793
+2026-12-26T20:24:52,birdnetpi-b687,Insect,Green Grocer,0.9785
+2026-12-26T20:24:55,birdnetpi-b687,Insect,Green Grocer,0.9595
+2026-12-26T20:24:58,birdnetpi-b687,Insect,Green Grocer,0.9663
+2026-12-26T20:25:01,birdnetpi-b687,Insect,Green Grocer,0.9255
+2026-12-26T20:25:07,birdnetpi-b687,Insect,Green Grocer,0.9777
+2026-12-26T20:25:10,birdnetpi-b687,Insect,Green Grocer,0.9397
+2026-12-26T20:25:13,birdnetpi-b687,Insect,Green Grocer,0.767
+2026-12-26T20:25:16,birdnetpi-b687,Insect,Green Grocer,0.9834
+2026-12-26T20:25:19,birdnetpi-b687,Insect,Green Grocer,0.9898
+2026-12-26T20:25:22,birdnetpi-b687,Insect,Green Grocer,0.9706
+2026-12-26T20:25:25,birdnetpi-b687,Insect,Green Grocer,0.9914
+2026-12-26T20:25:28,birdnetpi-b687,Insect,Green Grocer,0.976
+2026-12-26T20:25:31,birdnetpi-b687,Insect,Green Grocer,0.9426
+2026-12-26T20:25:34,birdnetpi-b687,Insect,Green Grocer,0.9387
+2026-12-26T20:26:03,birdnetpi-b687,Insect,Green Grocer,0.9954
+2026-12-26T20:26:06,birdnetpi-b687,Insect,Green Grocer,0.9924
+2026-12-26T20:26:09,birdnetpi-b687,Insect,Green Grocer,0.9919
+2026-12-26T20:26:12,birdnetpi-b687,Insect,Green Grocer,0.9957
+2026-12-26T20:26:15,birdnetpi-b687,Insect,Green Grocer,0.9627
+2026-12-26T20:26:18,birdnetpi-b687,Insect,Green Grocer,0.9904
+2026-12-26T20:26:21,birdnetpi-b687,Insect,Green Grocer,0.9991
+2026-12-26T20:26:24,birdnetpi-b687,Insect,Green Grocer,0.8952
+2026-12-26T20:26:27,birdnetpi-b687,Insect,Green Grocer,0.9953
+2026-12-26T20:26:30,birdnetpi-b687,Insect,Green Grocer,0.9965
+2026-12-26T20:26:56,birdnetpi-b687,Insect,Green Grocer,0.9869
+2026-12-26T20:26:59,birdnetpi-b687,Insect,Green Grocer,0.997
+2026-12-26T20:27:02,birdnetpi-b687,Insect,Green Grocer,0.9883
+2026-12-26T20:27:05,birdnetpi-b687,Insect,Green Grocer,0.9891
+2026-12-26T20:27:08,birdnetpi-b687,Insect,Green Grocer,0.9782
+2026-12-26T20:27:11,birdnetpi-b687,Insect,Green Grocer,0.9932
+2026-12-26T20:27:14,birdnetpi-b687,Insect,Green Grocer,0.9897
+2026-12-26T20:27:17,birdnetpi-b687,Insect,Green Grocer,0.9967
+2026-12-26T20:27:20,birdnetpi-b687,Insect,Green Grocer,0.9799
+2026-12-26T20:27:23,birdnetpi-b687,Insect,Green Grocer,0.9908
+2026-12-26T20:27:27,birdnetpi-b687,Insect,Green Grocer,0.9457
+2026-12-26T20:27:30,birdnetpi-b687,Insect,Green Grocer,0.9718
+2026-12-26T20:27:33,birdnetpi-b687,Insect,Green Grocer,0.9981
+2026-12-26T20:27:36,birdnetpi-b687,Insect,Green Grocer,0.9903
+2026-12-26T20:27:39,birdnetpi-b687,Insect,Green Grocer,0.9785
+2026-12-26T20:27:42,birdnetpi-b687,Insect,Green Grocer,0.9884
+2026-12-26T20:27:45,birdnetpi-b687,Insect,Green Grocer,0.9385
+2026-12-26T20:27:48,birdnetpi-b687,Insect,Green Grocer,0.9456
+2026-12-26T20:27:51,birdnetpi-b687,Insect,Green Grocer,0.9884
+2026-12-26T20:27:54,birdnetpi-b687,Insect,Green Grocer,0.993
+2026-12-26T20:27:57,birdnetpi-b687,Insect,Green Grocer,0.9906
+2026-12-26T20:28:00,birdnetpi-b687,Insect,Green Grocer,0.9844
+2026-12-26T20:28:03,birdnetpi-b687,Insect,Green Grocer,0.9898
+2026-12-26T20:28:06,birdnetpi-b687,Insect,Green Grocer,0.9872
+2026-12-26T20:28:09,birdnetpi-b687,Insect,Green Grocer,0.963
+2026-12-26T20:28:12,birdnetpi-b687,Insect,Green Grocer,0.9798
+2026-12-26T20:28:15,birdnetpi-b687,Insect,Green Grocer,0.99
+2026-12-26T20:28:18,birdnetpi-b687,Insect,Green Grocer,0.9983
+2026-12-26T20:28:21,birdnetpi-b687,Insect,Green Grocer,0.9641
+2026-12-26T20:28:24,birdnetpi-b687,Insect,Green Grocer,0.9805
+2026-12-26T20:28:27,birdnetpi-b687,Insect,Green Grocer,0.9955
+2026-12-26T20:28:30,birdnetpi-b687,Insect,Green Grocer,0.9868
+2026-12-26T20:28:33,birdnetpi-b687,Insect,Green Grocer,0.9929
+2026-12-26T20:28:36,birdnetpi-b687,Insect,Green Grocer,0.9775
+2026-12-26T20:28:39,birdnetpi-b687,Insect,Green Grocer,0.9957
+2026-12-26T20:28:42,birdnetpi-b687,Insect,Green Grocer,0.9984
+2026-12-26T20:28:45,birdnetpi-b687,Insect,Green Grocer,0.9972
+2026-12-26T20:28:48,birdnetpi-b687,Insect,Green Grocer,0.9978
+2026-12-26T20:28:51,birdnetpi-b687,Insect,Green Grocer,0.9974
+2026-12-26T20:28:54,birdnetpi-b687,Insect,Green Grocer,0.9953
+2026-12-26T20:28:57,birdnetpi-b687,Insect,Green Grocer,0.9986
+2026-12-26T20:29:00,birdnetpi-b687,Insect,Green Grocer,0.9972
+2026-12-26T20:29:03,birdnetpi-b687,Insect,Green Grocer,0.9989
+2026-12-26T20:29:06,birdnetpi-b687,Insect,Green Grocer,0.9965
+2026-12-26T20:29:09,birdnetpi-b687,Insect,Green Grocer,0.9872
+2026-12-26T20:29:12,birdnetpi-b687,Insect,Green Grocer,0.9819
+2026-12-26T20:29:15,birdnetpi-b687,Insect,Green Grocer,0.9861
+2026-12-26T20:29:18,birdnetpi-b687,Insect,Green Grocer,0.9949
+2026-12-26T20:29:21,birdnetpi-b687,Insect,Green Grocer,0.9958
+2026-12-26T20:29:24,birdnetpi-b687,Insect,Green Grocer,0.9852
+2026-12-26T20:29:27,birdnetpi-b687,Insect,Green Grocer,0.9772
+2026-12-26T20:29:30,birdnetpi-b687,Insect,Green Grocer,0.9871
+2026-12-26T20:29:33,birdnetpi-b687,Insect,Green Grocer,0.9892
+2026-12-26T20:29:36,birdnetpi-b687,Insect,Green Grocer,0.9844
+2026-12-26T20:29:39,birdnetpi-b687,Insect,Green Grocer,0.9235
+2026-12-26T20:29:42,birdnetpi-b687,Insect,Green Grocer,0.974
+2026-12-26T20:29:45,birdnetpi-b687,Insect,Green Grocer,0.9995
+2026-12-26T20:29:48,birdnetpi-b687,Insect,Green Grocer,0.9962
+2026-12-26T20:29:51,birdnetpi-b687,Insect,Green Grocer,0.9984
+2026-12-26T20:29:54,birdnetpi-b687,Insect,Green Grocer,0.9865
+2026-12-26T20:30:01,birdnetpi-b687,Insect,Green Grocer,0.9866
+2026-12-26T20:30:04,birdnetpi-b687,Insect,Green Grocer,0.9598
+2026-12-26T20:30:07,birdnetpi-b687,Insect,Green Grocer,0.8082
+2026-12-26T20:30:10,birdnetpi-b687,Insect,Green Grocer,0.9956
+2026-12-26T20:30:13,birdnetpi-b687,Insect,Green Grocer,0.9987
+2026-12-26T20:30:16,birdnetpi-b687,Insect,Green Grocer,0.9957
+2026-12-26T20:30:19,birdnetpi-b687,Insect,Green Grocer,0.9967
+2026-12-26T20:30:22,birdnetpi-b687,Insect,Green Grocer,0.991
+2026-12-26T20:30:25,birdnetpi-b687,Insect,Green Grocer,0.997
+2026-12-26T20:30:28,birdnetpi-b687,Insect,Green Grocer,0.9978
+2026-12-26T20:30:34,birdnetpi-b687,Insect,Green Grocer,0.9984
+2026-12-26T20:30:37,birdnetpi-b687,Insect,Green Grocer,0.9946
+2026-12-26T20:30:40,birdnetpi-b687,Insect,Green Grocer,0.9985
+2026-12-26T20:30:43,birdnetpi-b687,Insect,Green Grocer,0.99
+2026-12-26T20:30:46,birdnetpi-b687,Insect,Green Grocer,0.9802
+2026-12-26T20:30:49,birdnetpi-b687,Insect,Green Grocer,0.997
+2026-12-26T20:30:52,birdnetpi-b687,Insect,Green Grocer,0.8446
+2026-12-26T20:30:55,birdnetpi-b687,Insect,Green Grocer,0.9937
+2026-12-26T20:30:58,birdnetpi-b687,Insect,Green Grocer,0.9941
+2026-12-26T20:31:01,birdnetpi-b687,Insect,Green Grocer,0.9963
+2026-12-26T20:31:16,birdnetpi-b687,Insect,Green Grocer,0.9673
+2026-12-26T20:31:19,birdnetpi-b687,Insect,Green Grocer,0.9958
+2026-12-26T20:31:22,birdnetpi-b687,Insect,Green Grocer,0.9971
+2026-12-26T20:31:25,birdnetpi-b687,Insect,Green Grocer,0.9994
+2026-12-26T20:31:28,birdnetpi-b687,Insect,Green Grocer,0.9968
+2026-12-26T20:31:31,birdnetpi-b687,Insect,Green Grocer,0.9992
+2026-12-26T20:31:34,birdnetpi-b687,Insect,Green Grocer,0.9996
+2026-12-26T20:31:37,birdnetpi-b687,Insect,Green Grocer,0.999
+2026-12-26T20:31:40,birdnetpi-b687,Insect,Green Grocer,0.9983
+2026-12-26T20:31:43,birdnetpi-b687,Insect,Green Grocer,0.9982
+2026-12-26T20:32:00,birdnetpi-b687,Insect,Green Grocer,0.9948
+2026-12-26T20:32:03,birdnetpi-b687,Insect,Green Grocer,0.9979
+2026-12-26T20:32:06,birdnetpi-b687,Insect,Green Grocer,0.998
+2026-12-26T20:32:09,birdnetpi-b687,Insect,Green Grocer,0.9781
+2026-12-26T20:32:12,birdnetpi-b687,Insect,Green Grocer,0.835
+2026-12-26T20:32:18,birdnetpi-b687,Insect,Green Grocer,0.9742
+2026-12-26T20:32:21,birdnetpi-b687,Insect,Green Grocer,0.9759
+2026-12-26T20:32:24,birdnetpi-b687,Insect,Green Grocer,0.9621
+2026-12-26T20:32:27,birdnetpi-b687,Insect,Green Grocer,0.8825
+2026-12-26T20:32:41,birdnetpi-b687,Insect,Green Grocer,0.9112
+2026-12-26T20:32:44,birdnetpi-b687,Insect,Green Grocer,0.9635
+2026-12-26T20:32:50,birdnetpi-b687,Insect,Green Grocer,0.9417
+2026-12-26T20:32:53,birdnetpi-b687,Insect,Green Grocer,0.8466
+2026-12-26T20:32:56,birdnetpi-b687,Insect,Green Grocer,0.9652
+2026-12-26T20:32:59,birdnetpi-b687,Insect,Green Grocer,0.9791
+2026-12-26T20:33:05,birdnetpi-b687,Insect,Green Grocer,0.8912
+2026-12-26T20:33:08,birdnetpi-b687,Insect,Green Grocer,0.8158
+2026-12-26T20:33:11,birdnetpi-b687,Insect,Green Grocer,0.7733
+2026-12-26T20:33:17,birdnetpi-b687,Insect,Green Grocer,0.7478
+2026-12-26T20:33:23,birdnetpi-b687,Insect,Green Grocer,0.9133
+2026-12-26T20:33:35,birdnetpi-b687,Insect,Green Grocer,0.8364
+2026-12-26T20:34:02,birdnetpi-b687,Insect,Green Grocer,0.8871
+2026-12-26T20:34:05,birdnetpi-b687,Insect,Green Grocer,0.7782
+2026-12-26T20:34:08,birdnetpi-b687,Insect,Green Grocer,0.7049
+2026-12-26T20:34:11,birdnetpi-b687,Insect,Green Grocer,0.9604
+2026-12-26T20:34:23,birdnetpi-b687,Insect,Green Grocer,0.7661
+2026-12-26T20:34:29,birdnetpi-b687,Insect,Green Grocer,0.9001
+2026-12-26T20:34:36,birdnetpi-b687,Insect,Green Grocer,0.7975
+2026-12-26T20:34:39,birdnetpi-b687,Insect,Green Grocer,0.8284
+2026-12-26T20:34:51,birdnetpi-b687,Insect,Green Grocer,0.9373
+2026-12-26T20:36:03,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.8503
+2026-12-26T20:36:36,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.8113
+2026-12-26T20:37:00,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.9885
+2026-12-26T20:38:06,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.7945
+2026-12-26T20:38:59,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.851
+2026-12-26T20:40:51,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.8842
+2026-12-26T20:41:21,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.8118
+2026-12-26T20:42:00,birdnetpi-b687,Insect,Green Grocer,0.7401
+2026-12-26T20:42:27,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.7884
+2026-12-26T20:42:58,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.9056
+2026-12-26T20:43:16,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.9159
+2026-12-26T20:43:40,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.9774
+2026-12-26T20:43:58,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.915
+2026-12-26T20:44:01,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.9756
+2026-12-26T20:44:13,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.9064
+2026-12-26T20:45:33,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.9339
+2026-12-26T20:47:53,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.8846
+2026-12-26T20:47:56,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.9302
+2026-12-26T20:48:14,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.9576
+2026-12-26T20:48:32,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.8739
+2026-12-26T20:48:38,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.9758
+2026-12-26T20:48:48,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.8273
+2026-12-26T20:48:51,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.9734
+2026-12-26T20:49:06,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.9311
+2026-12-26T20:49:33,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.8857
+2026-12-26T20:49:45,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.9068
+2026-12-26T20:49:54,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.7207
+2026-12-26T20:50:18,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.7702
+2026-12-26T20:50:43,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.7437
+2026-12-26T20:51:02,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.9407
+2026-12-26T20:51:20,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.7581
+2026-12-26T20:51:32,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.9336
+2026-12-26T20:51:35,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.7504
+2026-12-26T20:51:47,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.8304
+2026-12-26T20:52:17,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.936
+2026-12-26T20:52:20,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.7821
+2026-12-26T20:52:23,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.777
+2026-12-26T20:52:26,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.8121
+2026-12-26T20:52:41,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.7745
+2026-12-26T20:52:50,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.8478
+2026-12-26T20:53:11,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.7823
+2026-12-26T20:53:20,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.956
+2026-12-26T20:53:23,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.9018
+2026-12-26T20:53:29,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.7035
+2026-12-26T20:53:41,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.9193
+2026-12-26T20:53:50,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.9552
+2026-12-26T20:53:53,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.7242
+2026-12-26T20:54:51,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.7366
+2026-12-26T20:54:54,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.73
+2026-12-26T20:55:30,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.9033
+2026-12-26T20:55:45,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.7894
+2026-12-26T20:56:36,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.8014
+2026-12-26T20:56:48,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.8627
+2026-12-26T20:57:09,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.9222
+2026-12-26T20:57:30,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.7923
+2026-12-26T20:58:35,birdnetpi-b687,Unknown,Southern Whirring Tree Frog,0.7812
