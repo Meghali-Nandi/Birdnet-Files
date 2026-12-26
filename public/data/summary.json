@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-27T08:00:09",
+  "generated_at": "2026-12-27T09:00:09",
   "export_days": 365,
-  "total_detections": 179412,
+  "total_detections": 179498,
   "unique_species": 152,
   "average_confidence": 0.8865,
   "classes": {
     "Amphibian": 29,
-    "Bird": 133524,
-    "Insect": 41853,
+    "Bird": 133541,
+    "Insect": 41922,
     "Mammal": 31,
     "Unknown": 3975
   },
   "devices": {
-    "birdnetpi-b687": 179412
+    "birdnetpi-b687": 179498
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 44242
+      "count": 44246
     },
     {
       "species": "Black Prince",
-      "count": 21437
+      "count": 21443
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 20159
+      "count": 20162
     },
     {
       "species": "Eastern Yellow Robin",
@@ -37,7 +37,7 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 8136
+      "count": 8137
     },
     {
       "species": "Green Grocer",
@@ -45,15 +45,15 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7498
+      "count": 7501
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7284
+      "count": 7286
     },
     {
       "species": "Razor Grinder",
-      "count": 7119
+      "count": 7156
     },
     {
       "species": "Sacred Kingfisher",
@@ -61,11 +61,11 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4258
+      "count": 4259
     },
     {
       "species": "Eastern Double Drummer",
-      "count": 3321
+      "count": 3347
     },
     {
       "species": "Southern Whirring Tree Frog",
@@ -85,7 +85,7 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1346
+      "count": 1347
     },
     {
       "species": "Laughing Kookaburra",
@@ -104,8 +104,8 @@
     "04:00": 2147,
     "05:00": 10936,
     "06:00": 10847,
-    "07:00": 10574,
-    "08:00": 10620,
+    "07:00": 10576,
+    "08:00": 10704,
     "09:00": 11364,
     "10:00": 13069,
     "11:00": 13326,
