@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T21:00:09",
+  "generated_at": "2026-12-26T22:00:05",
   "export_days": 365,
-  "total_detections": 177642,
+  "total_detections": 177727,
   "unique_species": 152,
   "average_confidence": 0.8867,
   "classes": {
@@ -9,10 +9,10 @@
     "Bird": 133208,
     "Insect": 41787,
     "Mammal": 31,
-    "Unknown": 2587
+    "Unknown": 2672
   },
   "devices": {
-    "birdnetpi-b687": 177642
+    "birdnetpi-b687": 177727
   },
   "top_species": [
     {
@@ -80,16 +80,16 @@
       "count": 1752
     },
     {
+      "species": "Southern Whirring Tree Frog",
+      "count": 1394
+    },
+    {
       "species": "Eastern Whipbird",
       "count": 1345
     },
     {
       "species": "Laughing Kookaburra",
       "count": 1337
-    },
-    {
-      "species": "Southern Whirring Tree Frog",
-      "count": 1309
     },
     {
       "species": "Wonga Pigeon",
@@ -118,7 +118,7 @@
     "18:00": 10814,
     "19:00": 10346,
     "20:00": 7983,
-    "21:00": 336,
+    "21:00": 421,
     "22:00": 273,
     "23:00": 112
   }
