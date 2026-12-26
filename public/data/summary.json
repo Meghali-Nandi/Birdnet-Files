@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-27T07:00:08",
+  "generated_at": "2026-12-27T08:00:09",
   "export_days": 365,
-  "total_detections": 179276,
+  "total_detections": 179412,
   "unique_species": 152,
   "average_confidence": 0.8865,
   "classes": {
     "Amphibian": 29,
-    "Bird": 133453,
-    "Insect": 41788,
+    "Bird": 133524,
+    "Insect": 41853,
     "Mammal": 31,
     "Unknown": 3975
   },
   "devices": {
-    "birdnetpi-b687": 179276
+    "birdnetpi-b687": 179412
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 44189
+      "count": 44242
     },
     {
       "species": "Black Prince",
@@ -33,11 +33,11 @@
     },
     {
       "species": "Brown Gerygone",
-      "count": 10130
+      "count": 10131
     },
     {
       "species": "Australasian Figbird",
-      "count": 8135
+      "count": 8136
     },
     {
       "species": "Green Grocer",
@@ -49,11 +49,11 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7282
+      "count": 7284
     },
     {
       "species": "Razor Grinder",
-      "count": 7054
+      "count": 7119
     },
     {
       "species": "Sacred Kingfisher",
@@ -61,7 +61,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4256
+      "count": 4258
     },
     {
       "species": "Eastern Double Drummer",
@@ -85,7 +85,7 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1345
+      "count": 1346
     },
     {
       "species": "Laughing Kookaburra",
@@ -104,7 +104,7 @@
     "04:00": 2147,
     "05:00": 10936,
     "06:00": 10847,
-    "07:00": 10438,
+    "07:00": 10574,
     "08:00": 10620,
     "09:00": 11364,
     "10:00": 13069,
