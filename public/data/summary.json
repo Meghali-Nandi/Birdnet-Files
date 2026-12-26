@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-26T23:00:06",
+  "generated_at": "2026-12-27T00:00:06",
   "export_days": 365,
-  "total_detections": 177978,
+  "total_detections": 178355,
   "unique_species": 152,
   "average_confidence": 0.8866,
   "classes": {
     "Amphibian": 29,
-    "Bird": 133208,
+    "Bird": 133209,
     "Insect": 41787,
     "Mammal": 31,
-    "Unknown": 2923
+    "Unknown": 3299
   },
   "devices": {
-    "birdnetpi-b687": 177978
+    "birdnetpi-b687": 178355
   },
   "top_species": [
     {
@@ -68,6 +68,10 @@
       "count": 3321
     },
     {
+      "species": "Southern Whirring Tree Frog",
+      "count": 2021
+    },
+    {
       "species": "Black-faced Monarch",
       "count": 2007
     },
@@ -78,10 +82,6 @@
     {
       "species": "Paperbark Cicada",
       "count": 1752
-    },
-    {
-      "species": "Southern Whirring Tree Frog",
-      "count": 1645
     },
     {
       "species": "Eastern Whipbird",
@@ -119,7 +119,7 @@
     "19:00": 10346,
     "20:00": 7983,
     "21:00": 421,
-    "22:00": 524,
-    "23:00": 112
+    "22:00": 525,
+    "23:00": 488
   }
 }
