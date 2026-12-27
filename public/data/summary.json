@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-27T10:00:13",
+  "generated_at": "2026-12-27T11:00:10",
   "export_days": 365,
-  "total_detections": 179672,
+  "total_detections": 179817,
   "unique_species": 152,
   "average_confidence": 0.8864,
   "classes": {
     "Amphibian": 29,
-    "Bird": 133548,
-    "Insect": 42089,
+    "Bird": 133589,
+    "Insect": 42193,
     "Mammal": 31,
     "Unknown": 3975
   },
   "devices": {
-    "birdnetpi-b687": 179672
+    "birdnetpi-b687": 179817
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 44251
+      "count": 44264
     },
     {
       "species": "Black Prince",
-      "count": 21526
+      "count": 21569
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 20162
+      "count": 20182
     },
     {
       "species": "Eastern Yellow Robin",
@@ -53,7 +53,7 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 7240
+      "count": 7275
     },
     {
       "species": "Sacred Kingfisher",
@@ -61,11 +61,11 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4261
+      "count": 4268
     },
     {
       "species": "Eastern Double Drummer",
-      "count": 3347
+      "count": 3373
     },
     {
       "species": "Southern Whirring Tree Frog",
@@ -89,7 +89,7 @@
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 1337
+      "count": 1338
     },
     {
       "species": "Wonga Pigeon",
@@ -106,8 +106,8 @@
     "06:00": 10847,
     "07:00": 10576,
     "08:00": 10704,
-    "09:00": 11538,
-    "10:00": 13069,
+    "09:00": 11540,
+    "10:00": 13212,
     "11:00": 13326,
     "12:00": 11694,
     "13:00": 11424,
