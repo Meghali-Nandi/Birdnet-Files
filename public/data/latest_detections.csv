@@ -180018,3 +180018,377 @@ ts,device,class,species,confidence
 2026-12-27T11:57:20,birdnetpi-b687,Insect,Razor Grinder,0.71
 2026-12-27T11:58:02,birdnetpi-b687,Insect,Black Prince,0.848
 2026-12-27T11:58:05,birdnetpi-b687,Insect,Black Prince,0.8416
+2026-12-27T12:02:30,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8626
+2026-12-27T12:02:48,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9341
+2026-12-27T12:02:57,birdnetpi-b687,Bird,Scarlet Honeyeater,0.752
+2026-12-27T12:03:09,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8374
+2026-12-27T12:03:30,birdnetpi-b687,Insect,Black Prince,0.7531
+2026-12-27T12:03:33,birdnetpi-b687,Insect,Black Prince,0.7978
+2026-12-27T12:03:39,birdnetpi-b687,Insect,Razor Grinder,0.777
+2026-12-27T12:03:42,birdnetpi-b687,Insect,Razor Grinder,0.858
+2026-12-27T12:03:45,birdnetpi-b687,Insect,Razor Grinder,0.8382
+2026-12-27T12:03:48,birdnetpi-b687,Insect,Razor Grinder,0.7369
+2026-12-27T12:03:51,birdnetpi-b687,Insect,Black Prince,0.8316
+2026-12-27T12:03:57,birdnetpi-b687,Insect,Black Prince,0.7064
+2026-12-27T12:04:00,birdnetpi-b687,Insect,Black Prince,0.7204
+2026-12-27T12:04:03,birdnetpi-b687,Insect,Black Prince,0.8051
+2026-12-27T12:04:03,birdnetpi-b687,Insect,Razor Grinder,0.8589
+2026-12-27T12:04:06,birdnetpi-b687,Insect,Razor Grinder,0.7204
+2026-12-27T12:04:06,birdnetpi-b687,Insect,Black Prince,0.9028
+2026-12-27T12:04:12,birdnetpi-b687,Insect,Black Prince,0.8556
+2026-12-27T12:04:15,birdnetpi-b687,Insect,Black Prince,0.7435
+2026-12-27T12:04:18,birdnetpi-b687,Insect,Black Prince,0.7697
+2026-12-27T12:04:21,birdnetpi-b687,Insect,Black Prince,0.8888
+2026-12-27T12:04:24,birdnetpi-b687,Insect,Black Prince,0.7951
+2026-12-27T12:04:27,birdnetpi-b687,Insect,Black Prince,0.7988
+2026-12-27T12:04:30,birdnetpi-b687,Insect,Black Prince,0.807
+2026-12-27T12:04:30,birdnetpi-b687,Insect,Razor Grinder,0.9399
+2026-12-27T12:04:55,birdnetpi-b687,Insect,Razor Grinder,0.9928
+2026-12-27T12:04:58,birdnetpi-b687,Insect,Razor Grinder,0.9927
+2026-12-27T12:05:01,birdnetpi-b687,Insect,Razor Grinder,0.9452
+2026-12-27T12:05:07,birdnetpi-b687,Insect,Razor Grinder,0.7964
+2026-12-27T12:05:10,birdnetpi-b687,Insect,Razor Grinder,0.8115
+2026-12-27T12:05:13,birdnetpi-b687,Insect,Razor Grinder,0.9417
+2026-12-27T12:05:23,birdnetpi-b687,Insect,Black Prince,0.775
+2026-12-27T12:05:23,birdnetpi-b687,Insect,Razor Grinder,0.9682
+2026-12-27T12:05:26,birdnetpi-b687,Insect,Razor Grinder,0.9883
+2026-12-27T12:05:29,birdnetpi-b687,Insect,Razor Grinder,0.9111
+2026-12-27T12:05:32,birdnetpi-b687,Insect,Black Prince,0.7743
+2026-12-27T12:05:32,birdnetpi-b687,Insect,Razor Grinder,0.9856
+2026-12-27T12:05:35,birdnetpi-b687,Insect,Razor Grinder,0.9339
+2026-12-27T12:05:38,birdnetpi-b687,Insect,Razor Grinder,0.8673
+2026-12-27T12:05:41,birdnetpi-b687,Insect,Razor Grinder,0.8239
+2026-12-27T12:05:44,birdnetpi-b687,Insect,Razor Grinder,0.8405
+2026-12-27T12:05:47,birdnetpi-b687,Insect,Razor Grinder,0.986
+2026-12-27T12:05:50,birdnetpi-b687,Insect,Razor Grinder,0.9959
+2026-12-27T12:05:53,birdnetpi-b687,Insect,Razor Grinder,0.9954
+2026-12-27T12:05:56,birdnetpi-b687,Insect,Razor Grinder,0.9985
+2026-12-27T12:05:59,birdnetpi-b687,Insect,Razor Grinder,0.916
+2026-12-27T12:06:02,birdnetpi-b687,Insect,Razor Grinder,0.9637
+2026-12-27T12:06:14,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9108
+2026-12-27T12:06:17,birdnetpi-b687,Insect,Razor Grinder,0.8798
+2026-12-27T12:06:23,birdnetpi-b687,Insect,Razor Grinder,0.7573
+2026-12-27T12:06:26,birdnetpi-b687,Insect,Razor Grinder,0.7057
+2026-12-27T12:06:38,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9759
+2026-12-27T12:06:47,birdnetpi-b687,Bird,Scarlet Honeyeater,0.718
+2026-12-27T12:06:50,birdnetpi-b687,Insect,Razor Grinder,0.8133
+2026-12-27T12:06:59,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9799
+2026-12-27T12:07:02,birdnetpi-b687,Bird,Willie Wagtail,0.8047
+2026-12-27T12:07:05,birdnetpi-b687,Bird,Willie Wagtail,0.8108
+2026-12-27T12:07:28,birdnetpi-b687,Insect,Razor Grinder,0.9655
+2026-12-27T12:07:31,birdnetpi-b687,Insect,Razor Grinder,0.7748
+2026-12-27T12:07:40,birdnetpi-b687,Insect,Razor Grinder,0.8114
+2026-12-27T12:07:46,birdnetpi-b687,Insect,Black Prince,0.7885
+2026-12-27T12:08:04,birdnetpi-b687,Insect,Black Prince,0.7453
+2026-12-27T12:08:16,birdnetpi-b687,Insect,Black Prince,0.8925
+2026-12-27T12:08:25,birdnetpi-b687,Insect,Black Prince,0.8468
+2026-12-27T12:09:08,birdnetpi-b687,Insect,Black Prince,0.8358
+2026-12-27T12:09:23,birdnetpi-b687,Insect,Razor Grinder,0.8926
+2026-12-27T12:09:29,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9696
+2026-12-27T12:09:35,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9533
+2026-12-27T12:09:41,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8851
+2026-12-27T12:09:50,birdnetpi-b687,Bird,Scarlet Honeyeater,0.913
+2026-12-27T12:10:02,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9308
+2026-12-27T12:10:11,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7539
+2026-12-27T12:10:17,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8128
+2026-12-27T12:10:26,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8926
+2026-12-27T12:10:29,birdnetpi-b687,Insect,Black Prince,0.9066
+2026-12-27T12:10:35,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7708
+2026-12-27T12:10:44,birdnetpi-b687,Insect,Black Prince,0.7173
+2026-12-27T12:11:08,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8114
+2026-12-27T12:11:17,birdnetpi-b687,Bird,Black-faced Monarch,0.9018
+2026-12-27T12:11:59,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9678
+2026-12-27T12:12:14,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8902
+2026-12-27T12:12:23,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9494
+2026-12-27T12:12:32,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7203
+2026-12-27T12:12:35,birdnetpi-b687,Insect,Eastern Double Drummer,0.8643
+2026-12-27T12:13:08,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7975
+2026-12-27T12:13:23,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8503
+2026-12-27T12:13:32,birdnetpi-b687,Bird,Scarlet Honeyeater,0.971
+2026-12-27T12:13:44,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7743
+2026-12-27T12:13:50,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8963
+2026-12-27T12:13:59,birdnetpi-b687,Insect,Razor Grinder,0.7423
+2026-12-27T12:14:35,birdnetpi-b687,Insect,Black Prince,0.7284
+2026-12-27T12:14:47,birdnetpi-b687,Insect,Razor Grinder,0.7576
+2026-12-27T12:16:50,birdnetpi-b687,Insect,Black Prince,0.7499
+2026-12-27T12:16:53,birdnetpi-b687,Insect,Black Prince,0.8059
+2026-12-27T12:17:17,birdnetpi-b687,Insect,Black Prince,0.834
+2026-12-27T12:17:20,birdnetpi-b687,Insect,Black Prince,0.7453
+2026-12-27T12:17:23,birdnetpi-b687,Insect,Black Prince,0.8727
+2026-12-27T12:17:29,birdnetpi-b687,Insect,Black Prince,0.9473
+2026-12-27T12:17:32,birdnetpi-b687,Insect,Black Prince,0.8626
+2026-12-27T12:17:35,birdnetpi-b687,Insect,Black Prince,0.7422
+2026-12-27T12:18:51,birdnetpi-b687,Insect,Redeye Cicada,0.8062
+2026-12-27T12:18:57,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7899
+2026-12-27T12:19:03,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9936
+2026-12-27T12:19:09,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7123
+2026-12-27T12:19:18,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9075
+2026-12-27T12:19:24,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8409
+2026-12-27T12:19:33,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8898
+2026-12-27T12:19:36,birdnetpi-b687,Insect,Eastern Double Drummer,0.7223
+2026-12-27T12:19:42,birdnetpi-b687,Bird,Scarlet Honeyeater,0.92
+2026-12-27T12:19:54,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9614
+2026-12-27T12:20:00,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8975
+2026-12-27T12:20:09,birdnetpi-b687,Insect,Razor Grinder,0.926
+2026-12-27T12:20:12,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9304
+2026-12-27T12:20:21,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9974
+2026-12-27T12:20:27,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9683
+2026-12-27T12:20:33,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9362
+2026-12-27T12:21:00,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8156
+2026-12-27T12:21:09,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9668
+2026-12-27T12:21:18,birdnetpi-b687,Bird,Scarlet Honeyeater,0.996
+2026-12-27T12:21:33,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7226
+2026-12-27T12:21:42,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8796
+2026-12-27T12:22:30,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9549
+2026-12-27T12:22:58,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8089
+2026-12-27T12:23:25,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8934
+2026-12-27T12:23:28,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9631
+2026-12-27T12:23:37,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7078
+2026-12-27T12:23:44,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8747
+2026-12-27T12:23:53,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7696
+2026-12-27T12:24:05,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8798
+2026-12-27T12:24:25,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9563
+2026-12-27T12:24:46,birdnetpi-b687,Insect,Eastern Double Drummer,0.7227
+2026-12-27T12:24:58,birdnetpi-b687,Insect,Eastern Double Drummer,0.7104
+2026-12-27T12:25:04,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9808
+2026-12-27T12:25:07,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9882
+2026-12-27T12:25:10,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9379
+2026-12-27T12:25:13,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7805
+2026-12-27T12:25:19,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9836
+2026-12-27T12:25:37,birdnetpi-b687,Insect,Eastern Double Drummer,0.8573
+2026-12-27T12:25:40,birdnetpi-b687,Insect,Eastern Double Drummer,0.7773
+2026-12-27T12:25:43,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7307
+2026-12-27T12:25:47,birdnetpi-b687,Insect,Eastern Double Drummer,0.7626
+2026-12-27T12:25:53,birdnetpi-b687,Insect,Eastern Double Drummer,0.7501
+2026-12-27T12:25:59,birdnetpi-b687,Insect,Eastern Double Drummer,0.8328
+2026-12-27T12:26:02,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7243
+2026-12-27T12:26:08,birdnetpi-b687,Insect,Eastern Double Drummer,0.9814
+2026-12-27T12:26:11,birdnetpi-b687,Insect,Eastern Double Drummer,0.8119
+2026-12-27T12:26:24,birdnetpi-b687,Insect,Eastern Double Drummer,0.8125
+2026-12-27T12:26:27,birdnetpi-b687,Insect,Eastern Double Drummer,0.9498
+2026-12-27T12:26:33,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9172
+2026-12-27T12:26:36,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7242
+2026-12-27T12:26:42,birdnetpi-b687,Bird,Scarlet Honeyeater,0.811
+2026-12-27T12:26:45,birdnetpi-b687,Insect,Eastern Double Drummer,0.9681
+2026-12-27T12:26:48,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8955
+2026-12-27T12:26:51,birdnetpi-b687,Insect,Eastern Double Drummer,0.8952
+2026-12-27T12:26:58,birdnetpi-b687,Insect,Eastern Double Drummer,0.9927
+2026-12-27T12:27:01,birdnetpi-b687,Insect,Eastern Double Drummer,0.8444
+2026-12-27T12:27:07,birdnetpi-b687,Insect,Eastern Double Drummer,0.9794
+2026-12-27T12:27:10,birdnetpi-b687,Insect,Eastern Double Drummer,0.8762
+2026-12-27T12:27:13,birdnetpi-b687,Insect,Eastern Double Drummer,0.9127
+2026-12-27T12:27:16,birdnetpi-b687,Insect,Eastern Double Drummer,0.7673
+2026-12-27T12:27:19,birdnetpi-b687,Insect,Eastern Double Drummer,0.9211
+2026-12-27T12:27:22,birdnetpi-b687,Insect,Eastern Double Drummer,0.8602
+2026-12-27T12:27:36,birdnetpi-b687,Insect,Eastern Double Drummer,0.9847
+2026-12-27T12:27:42,birdnetpi-b687,Insect,Eastern Double Drummer,0.9165
+2026-12-27T12:27:45,birdnetpi-b687,Insect,Eastern Double Drummer,0.8046
+2026-12-27T12:27:48,birdnetpi-b687,Insect,Eastern Double Drummer,0.9504
+2026-12-27T12:27:51,birdnetpi-b687,Insect,Eastern Double Drummer,0.804
+2026-12-27T12:27:54,birdnetpi-b687,Insect,Eastern Double Drummer,0.8824
+2026-12-27T12:27:57,birdnetpi-b687,Insect,Eastern Double Drummer,0.7193
+2026-12-27T12:28:00,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8919
+2026-12-27T12:28:03,birdnetpi-b687,Insect,Eastern Double Drummer,0.7506
+2026-12-27T12:28:06,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8115
+2026-12-27T12:28:09,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9942
+2026-12-27T12:28:12,birdnetpi-b687,Insect,Eastern Double Drummer,0.8787
+2026-12-27T12:28:15,birdnetpi-b687,Insect,Eastern Double Drummer,0.918
+2026-12-27T12:28:18,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8037
+2026-12-27T12:28:21,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9202
+2026-12-27T12:28:24,birdnetpi-b687,Insect,Eastern Double Drummer,0.8122
+2026-12-27T12:28:30,birdnetpi-b687,Insect,Eastern Double Drummer,0.9128
+2026-12-27T12:28:33,birdnetpi-b687,Insect,Eastern Double Drummer,0.9448
+2026-12-27T12:28:36,birdnetpi-b687,Insect,Eastern Double Drummer,0.7662
+2026-12-27T12:28:39,birdnetpi-b687,Insect,Eastern Double Drummer,0.7144
+2026-12-27T12:28:57,birdnetpi-b687,Insect,Eastern Double Drummer,0.8065
+2026-12-27T12:31:52,birdnetpi-b687,Unknown,Sahul Brush Cuckoo,0.7948
+2026-12-27T12:32:07,birdnetpi-b687,Insect,Eastern Double Drummer,0.7999
+2026-12-27T12:32:16,birdnetpi-b687,Unknown,Sahul Brush Cuckoo,0.9185
+2026-12-27T12:32:19,birdnetpi-b687,Unknown,Sahul Brush Cuckoo,0.7212
+2026-12-27T12:32:25,birdnetpi-b687,Insect,Razor Grinder,0.967
+2026-12-27T12:32:28,birdnetpi-b687,Insect,Razor Grinder,0.992
+2026-12-27T12:32:31,birdnetpi-b687,Insect,Razor Grinder,0.9636
+2026-12-27T12:32:43,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8361
+2026-12-27T12:33:43,birdnetpi-b687,Insect,Black Prince,0.8368
+2026-12-27T12:34:06,birdnetpi-b687,Insect,Black Prince,0.892
+2026-12-27T12:34:12,birdnetpi-b687,Insect,Black Prince,0.7073
+2026-12-27T12:35:06,birdnetpi-b687,Insect,Black Prince,0.942
+2026-12-27T12:35:12,birdnetpi-b687,Bird,Black-faced Monarch,0.7039
+2026-12-27T12:35:18,birdnetpi-b687,Insect,Black Prince,0.9174
+2026-12-27T12:35:21,birdnetpi-b687,Insect,Black Prince,0.7928
+2026-12-27T12:35:51,birdnetpi-b687,Insect,Eastern Double Drummer,0.8418
+2026-12-27T12:35:54,birdnetpi-b687,Insect,Eastern Double Drummer,0.8226
+2026-12-27T12:35:57,birdnetpi-b687,Insect,Eastern Double Drummer,0.9564
+2026-12-27T12:36:03,birdnetpi-b687,Insect,Eastern Double Drummer,0.8687
+2026-12-27T12:36:06,birdnetpi-b687,Insect,Eastern Double Drummer,0.8567
+2026-12-27T12:36:09,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8431
+2026-12-27T12:36:12,birdnetpi-b687,Insect,Eastern Double Drummer,0.7319
+2026-12-27T12:36:21,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7434
+2026-12-27T12:36:24,birdnetpi-b687,Insect,Eastern Double Drummer,0.8204
+2026-12-27T12:36:30,birdnetpi-b687,Insect,Eastern Double Drummer,0.9272
+2026-12-27T12:36:42,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8045
+2026-12-27T12:36:48,birdnetpi-b687,Insect,Eastern Double Drummer,0.8151
+2026-12-27T12:36:51,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9607
+2026-12-27T12:36:54,birdnetpi-b687,Insect,Eastern Double Drummer,0.8785
+2026-12-27T12:37:00,birdnetpi-b687,Insect,Eastern Double Drummer,0.7223
+2026-12-27T12:37:04,birdnetpi-b687,Insect,Eastern Double Drummer,0.9394
+2026-12-27T12:37:13,birdnetpi-b687,Insect,Eastern Double Drummer,0.9168
+2026-12-27T12:37:16,birdnetpi-b687,Insect,Eastern Double Drummer,0.8166
+2026-12-27T12:37:19,birdnetpi-b687,Insect,Eastern Double Drummer,0.9468
+2026-12-27T12:37:28,birdnetpi-b687,Insect,Eastern Double Drummer,0.7298
+2026-12-27T12:37:31,birdnetpi-b687,Insect,Eastern Double Drummer,0.9079
+2026-12-27T12:37:44,birdnetpi-b687,Insect,Eastern Double Drummer,0.8988
+2026-12-27T12:37:47,birdnetpi-b687,Insect,Eastern Double Drummer,0.8617
+2026-12-27T12:37:50,birdnetpi-b687,Insect,Eastern Double Drummer,0.7112
+2026-12-27T12:37:59,birdnetpi-b687,Insect,Eastern Double Drummer,0.9595
+2026-12-27T12:38:02,birdnetpi-b687,Insect,Eastern Double Drummer,0.9099
+2026-12-27T12:38:18,birdnetpi-b687,Insect,Eastern Double Drummer,0.9624
+2026-12-27T12:38:27,birdnetpi-b687,Insect,Eastern Double Drummer,0.8019
+2026-12-27T12:38:59,birdnetpi-b687,Insect,Black Prince,0.8956
+2026-12-27T12:39:02,birdnetpi-b687,Insect,Black Prince,0.7977
+2026-12-27T12:39:14,birdnetpi-b687,Insect,Black Prince,0.9232
+2026-12-27T12:39:17,birdnetpi-b687,Insect,Black Prince,0.8385
+2026-12-27T12:39:20,birdnetpi-b687,Insect,Black Prince,0.9307
+2026-12-27T12:39:23,birdnetpi-b687,Insect,Black Prince,0.9244
+2026-12-27T12:39:29,birdnetpi-b687,Insect,Black Prince,0.9091
+2026-12-27T12:39:32,birdnetpi-b687,Insect,Black Prince,0.8207
+2026-12-27T12:39:35,birdnetpi-b687,Insect,Black Prince,0.8804
+2026-12-27T12:39:38,birdnetpi-b687,Insect,Black Prince,0.7975
+2026-12-27T12:39:41,birdnetpi-b687,Insect,Black Prince,0.892
+2026-12-27T12:39:44,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9381
+2026-12-27T12:39:47,birdnetpi-b687,Insect,Black Prince,0.7909
+2026-12-27T12:39:50,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9149
+2026-12-27T12:39:53,birdnetpi-b687,Insect,Black Prince,0.848
+2026-12-27T12:40:02,birdnetpi-b687,Insect,Eastern Double Drummer,0.8258
+2026-12-27T12:41:17,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7179
+2026-12-27T12:41:32,birdnetpi-b687,Insect,Eastern Double Drummer,0.7534
+2026-12-27T12:41:35,birdnetpi-b687,Insect,Eastern Double Drummer,0.7293
+2026-12-27T12:41:38,birdnetpi-b687,Bird,Scarlet Honeyeater,0.803
+2026-12-27T12:41:56,birdnetpi-b687,Bird,White-throated Treecreeper,0.855
+2026-12-27T12:42:02,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7847
+2026-12-27T12:42:05,birdnetpi-b687,Insect,Eastern Double Drummer,0.9217
+2026-12-27T12:42:11,birdnetpi-b687,Insect,Eastern Double Drummer,0.9559
+2026-12-27T12:42:37,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9513
+2026-12-27T12:42:52,birdnetpi-b687,Insect,Eastern Double Drummer,0.801
+2026-12-27T12:42:58,birdnetpi-b687,Insect,Eastern Double Drummer,0.9685
+2026-12-27T12:43:04,birdnetpi-b687,Insect,Eastern Double Drummer,0.9714
+2026-12-27T12:43:16,birdnetpi-b687,Bird,White-throated Treecreeper,0.7012
+2026-12-27T12:43:19,birdnetpi-b687,Insect,Eastern Double Drummer,0.7651
+2026-12-27T12:43:22,birdnetpi-b687,Insect,Eastern Double Drummer,0.7111
+2026-12-27T12:43:40,birdnetpi-b687,Bird,White-throated Treecreeper,0.7656
+2026-12-27T12:43:46,birdnetpi-b687,Insect,Eastern Double Drummer,0.778
+2026-12-27T12:43:55,birdnetpi-b687,Insect,Eastern Double Drummer,0.7348
+2026-12-27T12:44:01,birdnetpi-b687,Insect,Eastern Double Drummer,0.9527
+2026-12-27T12:44:04,birdnetpi-b687,Insect,Eastern Double Drummer,0.7724
+2026-12-27T12:44:10,birdnetpi-b687,Insect,Eastern Double Drummer,0.951
+2026-12-27T12:44:16,birdnetpi-b687,Insect,Eastern Double Drummer,0.8301
+2026-12-27T12:44:19,birdnetpi-b687,Insect,Razor Grinder,0.8985
+2026-12-27T12:44:28,birdnetpi-b687,Insect,Black Prince,0.7191
+2026-12-27T12:44:31,birdnetpi-b687,Insect,Black Prince,0.8116
+2026-12-27T12:45:09,birdnetpi-b687,Insect,Black Prince,0.7899
+2026-12-27T12:45:12,birdnetpi-b687,Insect,Black Prince,0.7396
+2026-12-27T12:45:15,birdnetpi-b687,Insect,Black Prince,0.7366
+2026-12-27T12:45:18,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7231
+2026-12-27T12:45:21,birdnetpi-b687,Insect,Black Prince,0.8207
+2026-12-27T12:45:30,birdnetpi-b687,Insect,Black Prince,0.8715
+2026-12-27T12:45:33,birdnetpi-b687,Insect,Black Prince,0.8847
+2026-12-27T12:45:45,birdnetpi-b687,Insect,Black Prince,0.9123
+2026-12-27T12:45:48,birdnetpi-b687,Insect,Black Prince,0.8675
+2026-12-27T12:45:51,birdnetpi-b687,Insect,Black Prince,0.9612
+2026-12-27T12:45:54,birdnetpi-b687,Insect,Black Prince,0.9532
+2026-12-27T12:46:39,birdnetpi-b687,Insect,Razor Grinder,0.7397
+2026-12-27T12:47:05,birdnetpi-b687,Insect,Black Prince,0.8954
+2026-12-27T12:47:11,birdnetpi-b687,Insect,Black Prince,0.768
+2026-12-27T12:47:35,birdnetpi-b687,Insect,Black Prince,0.9093
+2026-12-27T12:47:38,birdnetpi-b687,Insect,Black Prince,0.9332
+2026-12-27T12:47:41,birdnetpi-b687,Insect,Black Prince,0.9501
+2026-12-27T12:47:47,birdnetpi-b687,Insect,Black Prince,0.8087
+2026-12-27T12:47:50,birdnetpi-b687,Insect,Black Prince,0.9006
+2026-12-27T12:47:53,birdnetpi-b687,Insect,Black Prince,0.7197
+2026-12-27T12:47:59,birdnetpi-b687,Insect,Black Prince,0.8147
+2026-12-27T12:48:02,birdnetpi-b687,Insect,Black Prince,0.8512
+2026-12-27T12:48:05,birdnetpi-b687,Insect,Black Prince,0.788
+2026-12-27T12:48:17,birdnetpi-b687,Insect,Black Prince,0.9372
+2026-12-27T12:48:20,birdnetpi-b687,Insect,Black Prince,0.9008
+2026-12-27T12:48:23,birdnetpi-b687,Insect,Black Prince,0.9211
+2026-12-27T12:48:26,birdnetpi-b687,Insect,Black Prince,0.8742
+2026-12-27T12:48:29,birdnetpi-b687,Insect,Black Prince,0.9056
+2026-12-27T12:48:38,birdnetpi-b687,Insect,Black Prince,0.7939
+2026-12-27T12:48:44,birdnetpi-b687,Insect,Eastern Double Drummer,0.7711
+2026-12-27T12:49:00,birdnetpi-b687,Insect,Razor Grinder,0.7743
+2026-12-27T12:49:21,birdnetpi-b687,Insect,Razor Grinder,0.7075
+2026-12-27T12:50:33,birdnetpi-b687,Insect,Razor Grinder,0.8078
+2026-12-27T12:50:42,birdnetpi-b687,Insect,Black Prince,0.9517
+2026-12-27T12:50:48,birdnetpi-b687,Insect,Razor Grinder,0.8177
+2026-12-27T12:50:51,birdnetpi-b687,Insect,Razor Grinder,0.9899
+2026-12-27T12:50:54,birdnetpi-b687,Insect,Razor Grinder,0.9449
+2026-12-27T12:50:57,birdnetpi-b687,Insect,Black Prince,0.8048
+2026-12-27T12:51:00,birdnetpi-b687,Insect,Black Prince,0.9357
+2026-12-27T12:51:03,birdnetpi-b687,Insect,Black Prince,0.7367
+2026-12-27T12:51:21,birdnetpi-b687,Insect,Black Prince,0.9596
+2026-12-27T12:51:24,birdnetpi-b687,Insect,Black Prince,0.8467
+2026-12-27T12:51:27,birdnetpi-b687,Insect,Black Prince,0.7696
+2026-12-27T12:51:27,birdnetpi-b687,Insect,Razor Grinder,0.8392
+2026-12-27T12:51:33,birdnetpi-b687,Insect,Black Prince,0.8062
+2026-12-27T12:51:33,birdnetpi-b687,Insect,Razor Grinder,0.8462
+2026-12-27T12:51:36,birdnetpi-b687,Insect,Black Prince,0.7164
+2026-12-27T12:51:39,birdnetpi-b687,Insect,Black Prince,0.8576
+2026-12-27T12:51:57,birdnetpi-b687,Insect,Black Prince,0.7865
+2026-12-27T12:52:00,birdnetpi-b687,Insect,Black Prince,0.93
+2026-12-27T12:52:06,birdnetpi-b687,Insect,Black Prince,0.8696
+2026-12-27T12:52:18,birdnetpi-b687,Insect,Black Prince,0.7293
+2026-12-27T12:52:21,birdnetpi-b687,Insect,Black Prince,0.8185
+2026-12-27T12:52:24,birdnetpi-b687,Insect,Black Prince,0.8502
+2026-12-27T12:52:33,birdnetpi-b687,Insect,Black Prince,0.7276
+2026-12-27T12:52:39,birdnetpi-b687,Insect,Black Prince,0.8724
+2026-12-27T12:52:42,birdnetpi-b687,Insect,Black Prince,0.8464
+2026-12-27T12:52:45,birdnetpi-b687,Insect,Black Prince,0.9601
+2026-12-27T12:52:48,birdnetpi-b687,Insect,Black Prince,0.7945
+2026-12-27T12:52:51,birdnetpi-b687,Insect,Razor Grinder,0.8199
+2026-12-27T12:52:57,birdnetpi-b687,Insect,Black Prince,0.8865
+2026-12-27T12:53:06,birdnetpi-b687,Insect,Black Prince,0.8623
+2026-12-27T12:53:12,birdnetpi-b687,Insect,Razor Grinder,0.7321
+2026-12-27T12:53:21,birdnetpi-b687,Insect,Black Prince,0.7519
+2026-12-27T12:53:24,birdnetpi-b687,Insect,Black Prince,0.878
+2026-12-27T12:53:27,birdnetpi-b687,Insect,Black Prince,0.7353
+2026-12-27T12:53:42,birdnetpi-b687,Insect,Razor Grinder,0.9697
+2026-12-27T12:53:45,birdnetpi-b687,Insect,Razor Grinder,0.9253
+2026-12-27T12:53:48,birdnetpi-b687,Insect,Razor Grinder,0.8069
+2026-12-27T12:54:35,birdnetpi-b687,Insect,Black Prince,0.7969
+2026-12-27T12:54:35,birdnetpi-b687,Insect,Razor Grinder,0.9333
+2026-12-27T12:54:50,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7973
+2026-12-27T12:54:56,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8116
+2026-12-27T12:55:02,birdnetpi-b687,Insect,Razor Grinder,0.9062
+2026-12-27T12:55:05,birdnetpi-b687,Insect,Razor Grinder,0.928
+2026-12-27T12:55:08,birdnetpi-b687,Insect,Razor Grinder,0.9735
+2026-12-27T12:55:11,birdnetpi-b687,Insect,Razor Grinder,0.9715
+2026-12-27T12:55:14,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9023
+2026-12-27T12:55:20,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7665
+2026-12-27T12:55:23,birdnetpi-b687,Bird,Scarlet Honeyeater,0.866
+2026-12-27T12:55:26,birdnetpi-b687,Insect,Razor Grinder,0.861
+2026-12-27T12:55:29,birdnetpi-b687,Insect,Razor Grinder,0.9734
+2026-12-27T12:55:32,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9189
+2026-12-27T12:55:50,birdnetpi-b687,Insect,Razor Grinder,0.9372
+2026-12-27T12:56:08,birdnetpi-b687,Insect,Razor Grinder,0.9993
+2026-12-27T12:56:11,birdnetpi-b687,Insect,Razor Grinder,0.9841
+2026-12-27T12:56:21,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9354
+2026-12-27T12:56:56,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9859
+2026-12-27T12:57:05,birdnetpi-b687,Insect,Razor Grinder,0.8842
+2026-12-27T12:57:08,birdnetpi-b687,Insect,Razor Grinder,0.7712
+2026-12-27T12:57:26,birdnetpi-b687,Insect,Razor Grinder,0.9101
+2026-12-27T12:57:35,birdnetpi-b687,Insect,Razor Grinder,0.9673
+2026-12-27T12:57:38,birdnetpi-b687,Insect,Razor Grinder,0.9933
+2026-12-27T12:57:41,birdnetpi-b687,Insect,Black Prince,0.767
+2026-12-27T12:57:44,birdnetpi-b687,Insect,Black Prince,0.8384
+2026-12-27T12:57:47,birdnetpi-b687,Insect,Black Prince,0.7769
+2026-12-27T12:58:25,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8637
+2026-12-27T12:58:34,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9332
+2026-12-27T12:58:43,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7595
+2026-12-27T12:58:55,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9217
+2026-12-27T12:59:07,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7875
+2026-12-27T12:59:10,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7521
+2026-12-27T12:59:16,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7496
+2026-12-27T12:59:19,birdnetpi-b687,Insect,Black Prince,0.8438
+2026-12-27T12:59:28,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9737
+2026-12-27T12:59:37,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8593
+2026-12-27T12:59:40,birdnetpi-b687,Insect,Black Prince,0.9005
