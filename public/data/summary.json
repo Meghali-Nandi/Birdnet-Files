@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-28T06:00:05",
+  "generated_at": "2026-12-28T07:00:06",
   "export_days": 365,
-  "total_detections": 182965,
+  "total_detections": 183159,
   "unique_species": 152,
   "average_confidence": 0.8863,
   "classes": {
     "Amphibian": 29,
-    "Bird": 134466,
+    "Bird": 134659,
     "Insect": 44459,
     "Mammal": 31,
-    "Unknown": 3980
+    "Unknown": 3981
   },
   "devices": {
-    "birdnetpi-b687": 182965
+    "birdnetpi-b687": 183159
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 44996
+      "count": 45095
     },
     {
       "species": "Black Prince",
@@ -41,7 +41,7 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 8162
+      "count": 8171
     },
     {
       "species": "Green Grocer",
@@ -49,11 +49,11 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7525
+      "count": 7528
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7304
+      "count": 7334
     },
     {
       "species": "Sacred Kingfisher",
@@ -73,7 +73,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 2016
+      "count": 2018
     },
     {
       "species": "Grey Shrikethrush",
@@ -85,7 +85,7 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1348
+      "count": 1368
     },
     {
       "species": "Laughing Kookaburra",
@@ -103,7 +103,7 @@
     "03:00": 200,
     "04:00": 2147,
     "05:00": 11117,
-    "06:00": 10847,
+    "06:00": 11041,
     "07:00": 10576,
     "08:00": 10704,
     "09:00": 11540,
