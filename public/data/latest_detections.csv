@@ -182775,3 +182775,5 @@ ts,device,class,species,confidence
 2026-12-28T01:36:49,birdnetpi-b687,Bird,Masked Lapwing,0.983
 2026-12-28T01:36:52,birdnetpi-b687,Bird,Masked Lapwing,0.8794
 2026-12-28T01:36:55,birdnetpi-b687,Bird,Masked Lapwing,0.9746
+2026-12-28T02:25:13,birdnetpi-b687,Insect,Green Grocer,0.7355
+2026-12-28T02:25:55,birdnetpi-b687,Insect,Green Grocer,0.7115
