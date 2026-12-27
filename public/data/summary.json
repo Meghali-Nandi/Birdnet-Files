@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-27T14:00:11",
+  "generated_at": "2026-12-27T15:00:13",
   "export_days": 365,
-  "total_detections": 180703,
+  "total_detections": 181043,
   "unique_species": 152,
   "average_confidence": 0.8862,
   "classes": {
     "Amphibian": 29,
-    "Bird": 133767,
-    "Insect": 42897,
+    "Bird": 133876,
+    "Insect": 43128,
     "Mammal": 31,
     "Unknown": 3979
   },
   "devices": {
-    "birdnetpi-b687": 180703
+    "birdnetpi-b687": 181043
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 44419
+      "count": 44517
     },
     {
       "species": "Black Prince",
-      "count": 21936
+      "count": 21975
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 20183
+      "count": 20186
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 10577
+      "count": 10578
     },
     {
       "species": "Brown Gerygone",
@@ -37,7 +37,7 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 8138
+      "count": 8139
     },
     {
       "species": "Green Grocer",
@@ -45,15 +45,15 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 7507
+      "count": 7605
     },
     {
       "species": "Willie Wagtail",
-      "count": 7504
+      "count": 7506
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7294
+      "count": 7295
     },
     {
       "species": "Sacred Kingfisher",
@@ -61,7 +61,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4270
+      "count": 4271
     },
     {
       "species": "Eastern Double Drummer",
@@ -110,8 +110,8 @@
     "10:00": 13212,
     "11:00": 13528,
     "12:00": 12072,
-    "13:00": 11730,
-    "14:00": 10300,
+    "13:00": 11734,
+    "14:00": 10636,
     "15:00": 10043,
     "16:00": 9544,
     "17:00": 11227,
