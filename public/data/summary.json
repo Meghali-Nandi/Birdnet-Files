@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-27T20:00:03",
+  "generated_at": "2026-12-27T21:00:04",
   "export_days": 365,
-  "total_detections": 182301,
+  "total_detections": 182737,
   "unique_species": 152,
-  "average_confidence": 0.8863,
+  "average_confidence": 0.8864,
   "classes": {
     "Amphibian": 29,
     "Bird": 134333,
-    "Insect": 43929,
+    "Insect": 44365,
     "Mammal": 31,
     "Unknown": 3979
   },
   "devices": {
-    "birdnetpi-b687": 182301
+    "birdnetpi-b687": 182737
   },
   "top_species": [
     {
@@ -37,7 +37,7 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 8322
+      "count": 8758
     },
     {
       "species": "Australasian Figbird",
@@ -116,8 +116,8 @@
     "16:00": 9845,
     "17:00": 11347,
     "18:00": 10935,
-    "19:00": 10762,
-    "20:00": 7983,
+    "19:00": 10767,
+    "20:00": 8414,
     "21:00": 421,
     "22:00": 525,
     "23:00": 491
