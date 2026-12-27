@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-27T17:00:07",
+  "generated_at": "2026-12-27T18:00:03",
   "export_days": 365,
-  "total_detections": 181644,
+  "total_detections": 181764,
   "unique_species": 152,
   "average_confidence": 0.8862,
   "classes": {
     "Amphibian": 29,
-    "Bird": 134151,
-    "Insect": 43454,
+    "Bird": 134200,
+    "Insect": 43525,
     "Mammal": 31,
     "Unknown": 3979
   },
   "devices": {
-    "birdnetpi-b687": 181644
+    "birdnetpi-b687": 181764
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 44755
+      "count": 44794
     },
     {
       "species": "Black Prince",
@@ -37,11 +37,11 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 8150
+      "count": 8153
     },
     {
       "species": "Razor Grinder",
-      "count": 7872
+      "count": 7925
     },
     {
       "species": "Green Grocer",
@@ -49,7 +49,7 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7511
+      "count": 7512
     },
     {
       "species": "White-throated Treecreeper",
@@ -61,11 +61,11 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4272
+      "count": 4277
     },
     {
       "species": "Eastern Double Drummer",
-      "count": 3499
+      "count": 3517
     },
     {
       "species": "Southern Whirring Tree Frog",
@@ -114,7 +114,7 @@
     "14:00": 10636,
     "15:00": 10343,
     "16:00": 9845,
-    "17:00": 11227,
+    "17:00": 11347,
     "18:00": 10814,
     "19:00": 10346,
     "20:00": 7983,
