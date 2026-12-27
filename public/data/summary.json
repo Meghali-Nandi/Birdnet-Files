@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-27T18:00:03",
+  "generated_at": "2026-12-27T19:00:03",
   "export_days": 365,
-  "total_detections": 181764,
+  "total_detections": 181883,
   "unique_species": 152,
   "average_confidence": 0.8862,
   "classes": {
     "Amphibian": 29,
-    "Bird": 134200,
-    "Insect": 43525,
+    "Bird": 134310,
+    "Insect": 43534,
     "Mammal": 31,
     "Unknown": 3979
   },
   "devices": {
-    "birdnetpi-b687": 181764
+    "birdnetpi-b687": 181883
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 44794
+      "count": 44893
     },
     {
       "species": "Black Prince",
@@ -41,7 +41,7 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 7925
+      "count": 7931
     },
     {
       "species": "Green Grocer",
@@ -49,11 +49,11 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7512
+      "count": 7513
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7300
+      "count": 7304
     },
     {
       "species": "Sacred Kingfisher",
@@ -61,7 +61,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4277
+      "count": 4282
     },
     {
       "species": "Eastern Double Drummer",
@@ -115,7 +115,7 @@
     "15:00": 10343,
     "16:00": 9845,
     "17:00": 11347,
-    "18:00": 10814,
+    "18:00": 10933,
     "19:00": 10346,
     "20:00": 7983,
     "21:00": 421,
