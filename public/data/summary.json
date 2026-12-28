@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-28T21:00:03",
+  "generated_at": "2026-12-28T22:00:03",
   "export_days": 365,
-  "total_detections": 186844,
+  "total_detections": 186846,
   "unique_species": 153,
   "average_confidence": 0.886,
   "classes": {
     "Amphibian": 29,
     "Bird": 134743,
-    "Insect": 48053,
+    "Insect": 48054,
     "Mammal": 31,
-    "Unknown": 3988
+    "Unknown": 3989
   },
   "devices": {
-    "birdnetpi-b687": 186844
+    "birdnetpi-b687": 186846
   },
   "top_species": [
     {
@@ -118,7 +118,7 @@
     "18:00": 11250,
     "19:00": 11340,
     "20:00": 8845,
-    "21:00": 421,
+    "21:00": 423,
     "22:00": 526,
     "23:00": 500
   }
