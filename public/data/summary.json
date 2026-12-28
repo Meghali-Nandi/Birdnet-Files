@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-28T18:00:11",
+  "generated_at": "2026-12-28T19:00:04",
   "export_days": 365,
-  "total_detections": 185525,
+  "total_detections": 185838,
   "unique_species": 153,
   "average_confidence": 0.8858,
   "classes": {
     "Amphibian": 29,
     "Bird": 134741,
-    "Insect": 46736,
+    "Insect": 47049,
     "Mammal": 31,
     "Unknown": 3988
   },
   "devices": {
-    "birdnetpi-b687": 185525
+    "birdnetpi-b687": 185838
   },
   "top_species": [
     {
@@ -32,12 +32,12 @@
       "count": 10579
     },
     {
-      "species": "Brown Gerygone",
-      "count": 10132
+      "species": "Razor Grinder",
+      "count": 10367
     },
     {
-      "species": "Razor Grinder",
-      "count": 10059
+      "species": "Brown Gerygone",
+      "count": 10132
     },
     {
       "species": "Australasian Figbird",
@@ -61,7 +61,7 @@
     },
     {
       "species": "Eastern Double Drummer",
-      "count": 4360
+      "count": 4365
     },
     {
       "species": "Lewin's Honeyeater",
@@ -115,7 +115,7 @@
     "15:00": 10397,
     "16:00": 10025,
     "17:00": 11666,
-    "18:00": 10935,
+    "18:00": 11248,
     "19:00": 10767,
     "20:00": 8414,
     "21:00": 421,
