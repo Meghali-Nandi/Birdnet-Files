@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-28T11:00:09",
+  "generated_at": "2026-12-28T12:00:09",
   "export_days": 365,
-  "total_detections": 184241,
+  "total_detections": 184481,
   "unique_species": 153,
-  "average_confidence": 0.8862,
+  "average_confidence": 0.8861,
   "classes": {
     "Amphibian": 29,
-    "Bird": 134706,
-    "Insect": 45493,
+    "Bird": 134733,
+    "Insect": 45705,
     "Mammal": 31,
-    "Unknown": 3982
+    "Unknown": 3983
   },
   "devices": {
-    "birdnetpi-b687": 184241
+    "birdnetpi-b687": 184481
   },
   "top_species": [
     {
@@ -21,15 +21,15 @@
     },
     {
       "species": "Black Prince",
-      "count": 22010
+      "count": 22012
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 20188
+      "count": 20192
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 10578
+      "count": 10579
     },
     {
       "species": "Brown Gerygone",
@@ -37,7 +37,7 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 9718
+      "count": 9781
     },
     {
       "species": "Australasian Figbird",
@@ -49,11 +49,11 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7529
+      "count": 7530
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7334
+      "count": 7336
     },
     {
       "species": "Sacred Kingfisher",
@@ -61,11 +61,11 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4307
+      "count": 4321
     },
     {
       "species": "Eastern Double Drummer",
-      "count": 3563
+      "count": 3661
     },
     {
       "species": "Southern Whirring Tree Frog",
@@ -89,7 +89,7 @@
     },
     {
       "species": "Laughing Kookaburra",
-      "count": 1338
+      "count": 1343
     },
     {
       "species": "Wonga Pigeon",
@@ -107,8 +107,8 @@
     "07:00": 10832,
     "08:00": 11044,
     "09:00": 11693,
-    "10:00": 13544,
-    "11:00": 13528,
+    "10:00": 13547,
+    "11:00": 13765,
     "12:00": 12072,
     "13:00": 11734,
     "14:00": 10636,
