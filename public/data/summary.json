@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-29T09:00:07",
+  "generated_at": "2026-12-29T10:00:11",
   "export_days": 365,
-  "total_detections": 187632,
+  "total_detections": 187705,
   "unique_species": 153,
   "average_confidence": 0.8858,
   "classes": {
     "Amphibian": 29,
-    "Bird": 134777,
-    "Insect": 48806,
-    "Mammal": 31,
+    "Bird": 134779,
+    "Insect": 48876,
+    "Mammal": 32,
     "Unknown": 3989
   },
   "devices": {
-    "birdnetpi-b687": 187632
+    "birdnetpi-b687": 187705
   },
   "top_species": [
     {
@@ -21,15 +21,15 @@
     },
     {
       "species": "Black Prince",
-      "count": 22028
+      "count": 22050
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 20192
+      "count": 20193
     },
     {
       "species": "Razor Grinder",
-      "count": 11979
+      "count": 12027
     },
     {
       "species": "Eastern Yellow Robin",
@@ -73,7 +73,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 2023
+      "count": 2024
     },
     {
       "species": "Grey Shrikethrush",
@@ -105,8 +105,8 @@
     "05:00": 11326,
     "06:00": 11112,
     "07:00": 10928,
-    "08:00": 11358,
-    "09:00": 11693,
+    "08:00": 11361,
+    "09:00": 11763,
     "10:00": 13547,
     "11:00": 13766,
     "12:00": 12319,
