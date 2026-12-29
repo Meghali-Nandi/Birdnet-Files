@@ -189597,3 +189597,6 @@ ts,device,class,species,confidence
 2026-12-29T20:38:00,birdnetpi-b687,Insect,Green Grocer,0.8509
 2026-12-29T20:38:03,birdnetpi-b687,Insect,Green Grocer,0.7456
 2026-12-29T20:38:09,birdnetpi-b687,Insect,Green Grocer,0.8364
+2026-12-29T22:16:11,birdnetpi-b687,Bird,Australian Raven,0.722
+2026-12-29T22:40:12,birdnetpi-b687,Unknown,Domestic Dog,0.8377
+2026-12-29T22:41:18,birdnetpi-b687,Bird,White-bellied Sea-Eagle,0.8652
