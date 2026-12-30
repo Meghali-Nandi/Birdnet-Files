@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-31T09:00:05",
+  "generated_at": "2026-12-31T10:00:05",
   "export_days": 365,
-  "total_detections": 195656,
+  "total_detections": 195988,
   "unique_species": 160,
-  "average_confidence": 0.8855,
+  "average_confidence": 0.8854,
   "classes": {
     "Amphibian": 33,
     "Bird": 135561,
-    "Insect": 56012,
+    "Insect": 56344,
     "Mammal": 35,
     "Unknown": 4015
   },
   "devices": {
-    "birdnetpi-b687": 195656
+    "birdnetpi-b687": 195988
   },
   "top_species": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 17699
+      "count": 18031
     },
     {
       "species": "Eastern Yellow Robin",
@@ -105,8 +105,8 @@
     "05:00": 12052,
     "06:00": 11494,
     "07:00": 11369,
-    "08:00": 12209,
-    "09:00": 12124,
+    "08:00": 12214,
+    "09:00": 12451,
     "10:00": 14082,
     "11:00": 14320,
     "12:00": 12751,
