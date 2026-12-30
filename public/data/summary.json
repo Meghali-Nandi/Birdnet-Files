@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-31T06:00:04",
+  "generated_at": "2026-12-31T07:00:04",
   "export_days": 365,
-  "total_detections": 194988,
+  "total_detections": 195138,
   "unique_species": 160,
   "average_confidence": 0.8854,
   "classes": {
     "Amphibian": 33,
-    "Bird": 135247,
+    "Bird": 135397,
     "Insect": 55658,
     "Mammal": 35,
     "Unknown": 4015
   },
   "devices": {
-    "birdnetpi-b687": 194988
+    "birdnetpi-b687": 195138
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 45317
+      "count": 45381
     },
     {
       "species": "Black Prince",
@@ -25,7 +25,7 @@
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 20198
+      "count": 20200
     },
     {
       "species": "Razor Grinder",
@@ -33,7 +33,7 @@
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 10606
+      "count": 10622
     },
     {
       "species": "Brown Gerygone",
@@ -45,15 +45,15 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 8186
+      "count": 8201
     },
     {
       "species": "Willie Wagtail",
-      "count": 7554
+      "count": 7556
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7397
+      "count": 7435
     },
     {
       "species": "Sacred Kingfisher",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4403
+      "count": 4407
     },
     {
       "species": "Southern Whirring Tree Frog",
@@ -73,7 +73,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 2038
+      "count": 2039
     },
     {
       "species": "Grey Shrikethrush",
@@ -85,7 +85,7 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1372
+      "count": 1373
     },
     {
       "species": "Laughing Kookaburra",
@@ -102,8 +102,8 @@
     "02:00": 466,
     "03:00": 276,
     "04:00": 2162,
-    "05:00": 12051,
-    "06:00": 11345,
+    "05:00": 12052,
+    "06:00": 11494,
     "07:00": 11160,
     "08:00": 11900,
     "09:00": 12124,
