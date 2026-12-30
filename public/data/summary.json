@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-31T05:00:03",
+  "generated_at": "2026-12-31T06:00:04",
   "export_days": 365,
-  "total_detections": 194636,
-  "unique_species": 159,
+  "total_detections": 194988,
+  "unique_species": 160,
   "average_confidence": 0.8854,
   "classes": {
     "Amphibian": 33,
-    "Bird": 135130,
-    "Insect": 55423,
+    "Bird": 135247,
+    "Insect": 55658,
     "Mammal": 35,
     "Unknown": 4015
   },
   "devices": {
-    "birdnetpi-b687": 194636
+    "birdnetpi-b687": 194988
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 45245
+      "count": 45317
     },
     {
       "species": "Black Prince",
@@ -25,15 +25,15 @@
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 20194
+      "count": 20198
     },
     {
       "species": "Razor Grinder",
-      "count": 17110
+      "count": 17345
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 10597
+      "count": 10606
     },
     {
       "species": "Brown Gerygone",
@@ -49,11 +49,11 @@
     },
     {
       "species": "Willie Wagtail",
-      "count": 7548
+      "count": 7554
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7393
+      "count": 7397
     },
     {
       "species": "Sacred Kingfisher",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4402
+      "count": 4403
     },
     {
       "species": "Southern Whirring Tree Frog",
@@ -73,7 +73,7 @@
     },
     {
       "species": "Black-faced Monarch",
-      "count": 2036
+      "count": 2038
     },
     {
       "species": "Grey Shrikethrush",
@@ -102,7 +102,7 @@
     "02:00": 466,
     "03:00": 276,
     "04:00": 2162,
-    "05:00": 11699,
+    "05:00": 12051,
     "06:00": 11345,
     "07:00": 11160,
     "08:00": 11900,
