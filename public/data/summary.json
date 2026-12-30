@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-30T19:00:10",
+  "generated_at": "2026-12-30T21:00:11",
   "export_days": 365,
-  "total_detections": 193947,
+  "total_detections": 194626,
   "unique_species": 159,
-  "average_confidence": 0.8853,
+  "average_confidence": 0.8854,
   "classes": {
     "Amphibian": 33,
-    "Bird": 135121,
-    "Insect": 54745,
+    "Bird": 135122,
+    "Insect": 55423,
     "Mammal": 35,
     "Unknown": 4013
   },
   "devices": {
-    "birdnetpi-b687": 193947
+    "birdnetpi-b687": 194626
   },
   "top_species": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 16459
+      "count": 17110
     },
     {
       "species": "Eastern Yellow Robin",
@@ -41,7 +41,7 @@
     },
     {
       "species": "Green Grocer",
-      "count": 8230
+      "count": 8257
     },
     {
       "species": "Australasian Figbird",
@@ -115,9 +115,9 @@
     "15:00": 10591,
     "16:00": 10263,
     "17:00": 11866,
-    "18:00": 11788,
-    "19:00": 11853,
-    "20:00": 9206,
+    "18:00": 11790,
+    "19:00": 12166,
+    "20:00": 9570,
     "21:00": 423,
     "22:00": 529,
     "23:00": 501
