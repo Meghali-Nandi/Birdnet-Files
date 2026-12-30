@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-30T12:00:07",
+  "generated_at": "2026-12-30T13:00:05",
   "export_days": 365,
-  "total_detections": 192325,
-  "unique_species": 156,
-  "average_confidence": 0.8855,
+  "total_detections": 192652,
+  "unique_species": 157,
+  "average_confidence": 0.8854,
   "classes": {
     "Amphibian": 32,
-    "Bird": 135059,
-    "Insect": 53200,
+    "Bird": 135070,
+    "Insect": 53514,
     "Mammal": 33,
-    "Unknown": 4001
+    "Unknown": 4003
   },
   "devices": {
-    "birdnetpi-b687": 192325
+    "birdnetpi-b687": 192652
   },
   "top_species": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "species": "Black Prince",
-      "count": 22518
+      "count": 22708
     },
     {
       "species": "Olive-backed Oriole",
@@ -29,11 +29,11 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 15468
+      "count": 15511
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 10593
+      "count": 10594
     },
     {
       "species": "Brown Gerygone",
@@ -61,11 +61,11 @@
     },
     {
       "species": "Eastern Double Drummer",
-      "count": 4511
+      "count": 4580
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4366
+      "count": 4372
     },
     {
       "species": "Southern Whirring Tree Frog",
@@ -108,8 +108,8 @@
     "08:00": 11900,
     "09:00": 12124,
     "10:00": 14082,
-    "11:00": 14317,
-    "12:00": 12427,
+    "11:00": 14320,
+    "12:00": 12751,
     "13:00": 12014,
     "14:00": 10945,
     "15:00": 10444,
