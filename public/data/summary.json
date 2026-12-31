@@ -1,23 +1,23 @@
 {
-  "generated_at": "2027-01-01T06:00:03",
+  "generated_at": "2027-01-01T07:00:06",
   "export_days": 365,
-  "total_detections": 198227,
+  "total_detections": 198282,
   "unique_species": 161,
   "average_confidence": 0.8856,
   "classes": {
     "Amphibian": 35,
-    "Bird": 135743,
+    "Bird": 135797,
     "Insect": 58100,
     "Mammal": 37,
-    "Unknown": 4312
+    "Unknown": 4313
   },
   "devices": {
-    "birdnetpi-b687": 198227
+    "birdnetpi-b687": 198282
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 45489
+      "count": 45497
     },
     {
       "species": "Black Prince",
@@ -25,7 +25,7 @@
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 20217
+      "count": 20222
     },
     {
       "species": "Razor Grinder",
@@ -33,7 +33,7 @@
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 10628
+      "count": 10633
     },
     {
       "species": "Brown Gerygone",
@@ -45,7 +45,7 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 8288
+      "count": 8295
     },
     {
       "species": "Willie Wagtail",
@@ -53,7 +53,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7458
+      "count": 7472
     },
     {
       "species": "Sacred Kingfisher",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4467
+      "count": 4475
     },
     {
       "species": "Southern Whirring Tree Frog",
@@ -103,7 +103,7 @@
     "03:00": 407,
     "04:00": 2197,
     "05:00": 12230,
-    "06:00": 11494,
+    "06:00": 11549,
     "07:00": 11369,
     "08:00": 12214,
     "09:00": 12451,
