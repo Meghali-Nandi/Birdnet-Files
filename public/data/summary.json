@@ -1,23 +1,23 @@
 {
-  "generated_at": "2027-01-01T07:00:06",
+  "generated_at": "2027-01-01T08:00:03",
   "export_days": 365,
-  "total_detections": 198282,
+  "total_detections": 198347,
   "unique_species": 161,
   "average_confidence": 0.8856,
   "classes": {
     "Amphibian": 35,
-    "Bird": 135797,
-    "Insect": 58100,
+    "Bird": 135847,
+    "Insect": 58115,
     "Mammal": 37,
     "Unknown": 4313
   },
   "devices": {
-    "birdnetpi-b687": 198282
+    "birdnetpi-b687": 198347
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 45497
+      "count": 45514
     },
     {
       "species": "Black Prince",
@@ -29,11 +29,11 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 19705
+      "count": 19720
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 10633
+      "count": 10634
     },
     {
       "species": "Brown Gerygone",
@@ -45,15 +45,15 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 8295
+      "count": 8297
     },
     {
       "species": "Willie Wagtail",
-      "count": 7563
+      "count": 7564
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7472
+      "count": 7482
     },
     {
       "species": "Sacred Kingfisher",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4475
+      "count": 4483
     },
     {
       "species": "Southern Whirring Tree Frog",
@@ -77,7 +77,7 @@
     },
     {
       "species": "Grey Shrikethrush",
-      "count": 1954
+      "count": 1955
     },
     {
       "species": "Paperbark Cicada",
@@ -85,7 +85,7 @@
     },
     {
       "species": "Eastern Whipbird",
-      "count": 1373
+      "count": 1375
     },
     {
       "species": "Laughing Kookaburra",
@@ -104,7 +104,7 @@
     "04:00": 2197,
     "05:00": 12230,
     "06:00": 11549,
-    "07:00": 11369,
+    "07:00": 11434,
     "08:00": 12214,
     "09:00": 12451,
     "10:00": 14549,
