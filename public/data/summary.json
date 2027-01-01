@@ -1,23 +1,23 @@
 {
-  "generated_at": "2027-01-01T19:00:07",
+  "generated_at": "2027-01-01T20:00:08",
   "export_days": 365,
-  "total_detections": 200154,
+  "total_detections": 200164,
   "unique_species": 162,
   "average_confidence": 0.8857,
   "classes": {
     "Amphibian": 37,
-    "Bird": 136224,
+    "Bird": 136231,
     "Insect": 59532,
     "Mammal": 38,
-    "Unknown": 4323
+    "Unknown": 4326
   },
   "devices": {
-    "birdnetpi-b687": 200154
+    "birdnetpi-b687": 200164
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 45735
+      "count": 45740
     },
     {
       "species": "Black Prince",
@@ -116,7 +116,7 @@
     "16:00": 10502,
     "17:00": 12167,
     "18:00": 11862,
-    "19:00": 12281,
+    "19:00": 12291,
     "20:00": 9805,
     "21:00": 425,
     "22:00": 532,
