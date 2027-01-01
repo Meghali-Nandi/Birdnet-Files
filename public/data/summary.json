@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T03:00:12",
+  "generated_at": "2027-01-02T04:00:10",
   "export_days": 365,
-  "total_detections": 201416,
+  "total_detections": 201419,
   "unique_species": 162,
   "average_confidence": 0.8857,
   "classes": {
@@ -9,10 +9,10 @@
     "Bird": 136231,
     "Insect": 59776,
     "Mammal": 38,
-    "Unknown": 5334
+    "Unknown": 5337
   },
   "devices": {
-    "birdnetpi-b687": 201416
+    "birdnetpi-b687": 201419
   },
   "top_species": [
     {
@@ -69,7 +69,7 @@
     },
     {
       "species": "Southern Whirring Tree Frog",
-      "count": 3970
+      "count": 3973
     },
     {
       "species": "Black-faced Monarch",
@@ -100,7 +100,7 @@
     "00:00": 976,
     "01:00": 767,
     "02:00": 637,
-    "03:00": 407,
+    "03:00": 410,
     "04:00": 2197,
     "05:00": 12230,
     "06:00": 11549,
