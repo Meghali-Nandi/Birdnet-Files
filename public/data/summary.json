@@ -1,23 +1,23 @@
 {
-  "generated_at": "2027-01-01T17:00:07",
+  "generated_at": "2027-01-01T18:00:07",
   "export_days": 365,
-  "total_detections": 199796,
+  "total_detections": 200091,
   "unique_species": 161,
   "average_confidence": 0.8857,
   "classes": {
     "Amphibian": 37,
-    "Bird": 136070,
-    "Insect": 59333,
+    "Bird": 136165,
+    "Insect": 59532,
     "Mammal": 38,
-    "Unknown": 4318
+    "Unknown": 4319
   },
   "devices": {
-    "birdnetpi-b687": 199796
+    "birdnetpi-b687": 200091
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 45637
+      "count": 45693
     },
     {
       "species": "Black Prince",
@@ -33,7 +33,7 @@
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 10685
+      "count": 10710
     },
     {
       "species": "Brown Gerygone",
@@ -53,7 +53,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7503
+      "count": 7508
     },
     {
       "species": "Sacred Kingfisher",
@@ -61,11 +61,11 @@
     },
     {
       "species": "Eastern Double Drummer",
-      "count": 4675
+      "count": 4867
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4498
+      "count": 4499
     },
     {
       "species": "Southern Whirring Tree Frog",
@@ -81,7 +81,7 @@
     },
     {
       "species": "Paperbark Cicada",
-      "count": 1786
+      "count": 1793
     },
     {
       "species": "Eastern Whipbird",
@@ -113,8 +113,8 @@
     "13:00": 12561,
     "14:00": 11485,
     "15:00": 10821,
-    "16:00": 10496,
-    "17:00": 11878,
+    "16:00": 10502,
+    "17:00": 12167,
     "18:00": 11799,
     "19:00": 12281,
     "20:00": 9805,
