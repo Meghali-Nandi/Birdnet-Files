@@ -1,18 +1,18 @@
 {
-  "generated_at": "2027-01-01T11:00:04",
+  "generated_at": "2027-01-01T12:00:05",
   "export_days": 365,
-  "total_detections": 198903,
+  "total_detections": 198908,
   "unique_species": 161,
   "average_confidence": 0.8857,
   "classes": {
     "Amphibian": 36,
-    "Bird": 135869,
+    "Bird": 135874,
     "Insect": 58648,
     "Mammal": 37,
     "Unknown": 4313
   },
   "devices": {
-    "birdnetpi-b687": 198903
+    "birdnetpi-b687": 198908
   },
   "top_species": [
     {
@@ -33,7 +33,7 @@
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 10636
+      "count": 10637
     },
     {
       "species": "Brown Gerygone",
@@ -53,7 +53,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7485
+      "count": 7487
     },
     {
       "species": "Sacred Kingfisher",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4484
+      "count": 4486
     },
     {
       "species": "Southern Whirring Tree Frog",
@@ -108,7 +108,7 @@
     "08:00": 12239,
     "09:00": 12677,
     "10:00": 14851,
-    "11:00": 14647,
+    "11:00": 14652,
     "12:00": 13068,
     "13:00": 12429,
     "14:00": 11201,
