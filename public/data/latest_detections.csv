@@ -200090,3 +200090,66 @@ ts,device,class,species,confidence
 2027-01-01T17:58:00,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9627
 2027-01-01T17:58:21,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9545
 2027-01-01T17:58:30,birdnetpi-b687,Bird,White-throated Gerygone,0.9989
+2027-01-01T18:02:41,birdnetpi-b687,Bird,Lewin's Honeyeater,0.9985
+2027-01-01T18:02:44,birdnetpi-b687,Bird,Lewin's Honeyeater,0.9938
+2027-01-01T18:05:37,birdnetpi-b687,Bird,Silvereye,0.7633
+2027-01-01T18:05:40,birdnetpi-b687,Bird,Silvereye,0.9449
+2027-01-01T18:05:43,birdnetpi-b687,Bird,Silvereye,0.8793
+2027-01-01T18:05:49,birdnetpi-b687,Bird,Silvereye,0.7844
+2027-01-01T18:08:19,birdnetpi-b687,Unknown,Large-billed Scrubwren,0.7175
+2027-01-01T18:10:23,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9721
+2027-01-01T18:10:56,birdnetpi-b687,Bird,Willie Wagtail,0.9763
+2027-01-01T18:11:03,birdnetpi-b687,Bird,White-throated Treecreeper,0.9396
+2027-01-01T18:11:27,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8057
+2027-01-01T18:11:44,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7866
+2027-01-01T18:11:47,birdnetpi-b687,Bird,Scarlet Honeyeater,0.934
+2027-01-01T18:11:56,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9943
+2027-01-01T18:12:08,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7345
+2027-01-01T18:12:17,birdnetpi-b687,Bird,Willie Wagtail,0.818
+2027-01-01T18:12:53,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9329
+2027-01-01T18:12:59,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8303
+2027-01-01T18:13:29,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9254
+2027-01-01T18:13:50,birdnetpi-b687,Bird,White-throated Treecreeper,0.8752
+2027-01-01T18:13:53,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9531
+2027-01-01T18:13:56,birdnetpi-b687,Bird,Scarlet Honeyeater,0.904
+2027-01-01T18:14:02,birdnetpi-b687,Bird,Rainbow Lorikeet,0.8749
+2027-01-01T18:14:32,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8287
+2027-01-01T18:14:44,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9864
+2027-01-01T18:15:05,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8195
+2027-01-01T18:15:29,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9405
+2027-01-01T18:18:12,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7295
+2027-01-01T18:18:21,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8123
+2027-01-01T18:19:38,birdnetpi-b687,Bird,White-throated Gerygone,0.8666
+2027-01-01T18:20:30,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9581
+2027-01-01T18:21:00,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9265
+2027-01-01T18:21:09,birdnetpi-b687,Bird,White-throated Gerygone,0.9099
+2027-01-01T18:21:12,birdnetpi-b687,Bird,Scarlet Honeyeater,0.996
+2027-01-01T18:21:24,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9312
+2027-01-01T18:21:33,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7428
+2027-01-01T18:21:45,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7593
+2027-01-01T18:21:52,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9222
+2027-01-01T18:22:13,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9884
+2027-01-01T18:22:22,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9103
+2027-01-01T18:22:28,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9709
+2027-01-01T18:22:31,birdnetpi-b687,Bird,Scarlet Honeyeater,0.99
+2027-01-01T18:22:34,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9863
+2027-01-01T18:22:37,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9984
+2027-01-01T18:22:40,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9913
+2027-01-01T18:22:49,birdnetpi-b687,Bird,White-throated Gerygone,0.9886
+2027-01-01T18:24:07,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7238
+2027-01-01T18:24:31,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9564
+2027-01-01T18:24:46,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9742
+2027-01-01T18:25:49,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9495
+2027-01-01T18:26:04,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9818
+2027-01-01T18:26:23,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8022
+2027-01-01T18:26:29,birdnetpi-b687,Bird,Scarlet Honeyeater,0.887
+2027-01-01T18:26:38,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7847
+2027-01-01T18:26:50,birdnetpi-b687,Bird,Scarlet Honeyeater,0.9581
+2027-01-01T18:26:59,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8456
+2027-01-01T18:27:53,birdnetpi-b687,Bird,Eastern Shrike-tit,0.9627
+2027-01-01T18:36:20,birdnetpi-b687,Bird,Willie Wagtail,0.9772
+2027-01-01T18:39:30,birdnetpi-b687,Unknown,Crested Pigeon,0.7993
+2027-01-01T18:43:28,birdnetpi-b687,Unknown,Cat,0.7575
+2027-01-01T18:45:52,birdnetpi-b687,Unknown,Double-barred Finch,0.7266
+2027-01-01T18:47:33,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7569
+2027-01-01T18:54:30,birdnetpi-b687,Bird,Lewin's Honeyeater,0.9982
