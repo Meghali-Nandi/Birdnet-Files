@@ -1,31 +1,31 @@
 {
-  "generated_at": "2027-01-01T14:00:08",
+  "generated_at": "2027-01-01T15:00:06",
   "export_days": 365,
-  "total_detections": 199055,
+  "total_detections": 199338,
   "unique_species": 161,
   "average_confidence": 0.8857,
   "classes": {
     "Amphibian": 37,
-    "Bird": 135889,
-    "Insect": 58779,
+    "Bird": 135951,
+    "Insect": 58997,
     "Mammal": 37,
-    "Unknown": 4313
+    "Unknown": 4316
   },
   "devices": {
-    "birdnetpi-b687": 199055
+    "birdnetpi-b687": 199338
   },
   "top_species": [
     {
       "species": "Scarlet Honeyeater",
-      "count": 45528
+      "count": 45585
     },
     {
       "species": "Black Prince",
-      "count": 22978
+      "count": 22981
     },
     {
       "species": "Razor Grinder",
-      "count": 20384
+      "count": 20599
     },
     {
       "species": "Olive-backed Oriole",
@@ -45,7 +45,7 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 8300
+      "count": 8301
     },
     {
       "species": "Willie Wagtail",
@@ -53,7 +53,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7487
+      "count": 7489
     },
     {
       "species": "Sacred Kingfisher",
@@ -111,7 +111,7 @@
     "11:00": 14652,
     "12:00": 13083,
     "13:00": 12561,
-    "14:00": 11201,
+    "14:00": 11484,
     "15:00": 10592,
     "16:00": 10268,
     "17:00": 11878,
