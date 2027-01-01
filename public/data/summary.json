@@ -1,18 +1,18 @@
 {
-  "generated_at": "2027-01-01T20:00:08",
+  "generated_at": "2027-01-01T21:00:13",
   "export_days": 365,
-  "total_detections": 200164,
+  "total_detections": 200476,
   "unique_species": 162,
   "average_confidence": 0.8857,
   "classes": {
     "Amphibian": 37,
     "Bird": 136231,
-    "Insect": 59532,
+    "Insect": 59776,
     "Mammal": 38,
-    "Unknown": 4326
+    "Unknown": 4394
   },
   "devices": {
-    "birdnetpi-b687": 200164
+    "birdnetpi-b687": 200476
   },
   "top_species": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 20810
+      "count": 21025
     },
     {
       "species": "Olive-backed Oriole",
@@ -41,7 +41,7 @@
     },
     {
       "species": "Green Grocer",
-      "count": 8309
+      "count": 8338
     },
     {
       "species": "Australasian Figbird",
@@ -69,7 +69,7 @@
     },
     {
       "species": "Southern Whirring Tree Frog",
-      "count": 2964
+      "count": 3031
     },
     {
       "species": "Black-faced Monarch",
@@ -117,7 +117,7 @@
     "17:00": 12167,
     "18:00": 11862,
     "19:00": 12291,
-    "20:00": 9805,
+    "20:00": 10117,
     "21:00": 425,
     "22:00": 532,
     "23:00": 505
