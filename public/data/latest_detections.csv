@@ -199337,3 +199337,232 @@ ts,device,class,species,confidence
 2027-01-01T14:58:14,birdnetpi-b687,Bird,Scarlet Honeyeater,0.7565
 2027-01-01T14:59:03,birdnetpi-b687,Insect,Razor Grinder,0.7382
 2027-01-01T14:59:24,birdnetpi-b687,Insect,Razor Grinder,0.7098
+2027-01-01T14:59:51,birdnetpi-b687,Bird,Scarlet Honeyeater,0.8791
+2027-01-01T15:00:18,birdnetpi-b687,Bird,Lewin's Honeyeater,0.9751
+2027-01-01T15:04:32,birdnetpi-b687,Insect,Razor Grinder,0.9024
+2027-01-01T15:04:35,birdnetpi-b687,Insect,Razor Grinder,0.9807
+2027-01-01T15:04:50,birdnetpi-b687,Insect,Razor Grinder,0.8252
+2027-01-01T15:04:53,birdnetpi-b687,Insect,Razor Grinder,0.9436
+2027-01-01T15:04:56,birdnetpi-b687,Insect,Razor Grinder,0.9616
+2027-01-01T15:04:59,birdnetpi-b687,Insect,Razor Grinder,0.9026
+2027-01-01T15:05:14,birdnetpi-b687,Insect,Razor Grinder,0.9768
+2027-01-01T15:05:17,birdnetpi-b687,Insect,Razor Grinder,0.9184
+2027-01-01T15:05:20,birdnetpi-b687,Insect,Razor Grinder,0.8645
+2027-01-01T15:05:23,birdnetpi-b687,Insect,Razor Grinder,0.875
+2027-01-01T15:05:32,birdnetpi-b687,Insect,Razor Grinder,0.8739
+2027-01-01T15:05:35,birdnetpi-b687,Insect,Razor Grinder,0.9742
+2027-01-01T15:05:38,birdnetpi-b687,Insect,Razor Grinder,0.7906
+2027-01-01T15:05:41,birdnetpi-b687,Insect,Razor Grinder,0.9322
+2027-01-01T15:05:53,birdnetpi-b687,Insect,Razor Grinder,0.8743
+2027-01-01T15:05:56,birdnetpi-b687,Insect,Razor Grinder,0.9547
+2027-01-01T15:05:59,birdnetpi-b687,Insect,Razor Grinder,0.9641
+2027-01-01T15:06:07,birdnetpi-b687,Insect,Razor Grinder,0.9734
+2027-01-01T15:06:10,birdnetpi-b687,Insect,Razor Grinder,0.794
+2027-01-01T15:06:19,birdnetpi-b687,Insect,Razor Grinder,0.8878
+2027-01-01T15:06:22,birdnetpi-b687,Insect,Razor Grinder,0.832
+2027-01-01T15:06:25,birdnetpi-b687,Insect,Razor Grinder,0.9721
+2027-01-01T15:06:28,birdnetpi-b687,Insect,Razor Grinder,0.9852
+2027-01-01T15:06:31,birdnetpi-b687,Insect,Razor Grinder,0.9675
+2027-01-01T15:06:34,birdnetpi-b687,Insect,Razor Grinder,0.987
+2027-01-01T15:06:37,birdnetpi-b687,Insect,Razor Grinder,0.9401
+2027-01-01T15:06:40,birdnetpi-b687,Insect,Razor Grinder,0.913
+2027-01-01T15:06:43,birdnetpi-b687,Insect,Razor Grinder,0.9224
+2027-01-01T15:06:46,birdnetpi-b687,Insect,Razor Grinder,0.827
+2027-01-01T15:06:49,birdnetpi-b687,Insect,Razor Grinder,0.9782
+2027-01-01T15:06:52,birdnetpi-b687,Insect,Razor Grinder,0.9792
+2027-01-01T15:07:04,birdnetpi-b687,Insect,Razor Grinder,0.9716
+2027-01-01T15:07:10,birdnetpi-b687,Insect,Razor Grinder,0.931
+2027-01-01T15:07:13,birdnetpi-b687,Insect,Razor Grinder,0.9716
+2027-01-01T15:07:16,birdnetpi-b687,Insect,Razor Grinder,0.9839
+2027-01-01T15:07:19,birdnetpi-b687,Insect,Razor Grinder,0.9296
+2027-01-01T15:07:25,birdnetpi-b687,Insect,Razor Grinder,0.9309
+2027-01-01T15:07:28,birdnetpi-b687,Insect,Razor Grinder,0.9445
+2027-01-01T15:07:31,birdnetpi-b687,Insect,Razor Grinder,0.995
+2027-01-01T15:07:34,birdnetpi-b687,Insect,Razor Grinder,0.9673
+2027-01-01T15:07:37,birdnetpi-b687,Insect,Razor Grinder,0.9757
+2027-01-01T15:07:43,birdnetpi-b687,Insect,Razor Grinder,0.7332
+2027-01-01T15:07:49,birdnetpi-b687,Insect,Razor Grinder,0.9956
+2027-01-01T15:07:52,birdnetpi-b687,Insect,Razor Grinder,0.9786
+2027-01-01T15:07:55,birdnetpi-b687,Insect,Razor Grinder,0.9793
+2027-01-01T15:07:58,birdnetpi-b687,Insect,Razor Grinder,0.9911
+2027-01-01T15:08:31,birdnetpi-b687,Insect,Razor Grinder,0.9893
+2027-01-01T15:08:34,birdnetpi-b687,Insect,Razor Grinder,0.9908
+2027-01-01T15:08:37,birdnetpi-b687,Insect,Razor Grinder,0.9894
+2027-01-01T15:08:40,birdnetpi-b687,Insect,Razor Grinder,0.9879
+2027-01-01T15:08:52,birdnetpi-b687,Insect,Razor Grinder,0.9831
+2027-01-01T15:08:55,birdnetpi-b687,Insect,Razor Grinder,0.9828
+2027-01-01T15:08:58,birdnetpi-b687,Insect,Razor Grinder,0.9855
+2027-01-01T15:09:01,birdnetpi-b687,Insect,Razor Grinder,0.9942
+2027-01-01T15:09:04,birdnetpi-b687,Insect,Razor Grinder,0.8816
+2027-01-01T15:09:19,birdnetpi-b687,Insect,Razor Grinder,0.9801
+2027-01-01T15:09:22,birdnetpi-b687,Insect,Razor Grinder,0.975
+2027-01-01T15:09:25,birdnetpi-b687,Insect,Razor Grinder,0.9948
+2027-01-01T15:09:28,birdnetpi-b687,Insect,Razor Grinder,0.9709
+2027-01-01T15:09:40,birdnetpi-b687,Insect,Razor Grinder,0.8166
+2027-01-01T15:09:43,birdnetpi-b687,Insect,Razor Grinder,0.8028
+2027-01-01T15:09:52,birdnetpi-b687,Insect,Razor Grinder,0.7361
+2027-01-01T15:09:55,birdnetpi-b687,Insect,Razor Grinder,0.9722
+2027-01-01T15:10:18,birdnetpi-b687,Insect,Razor Grinder,0.7058
+2027-01-01T15:10:21,birdnetpi-b687,Insect,Razor Grinder,0.8257
+2027-01-01T15:10:24,birdnetpi-b687,Insect,Razor Grinder,0.9942
+2027-01-01T15:10:27,birdnetpi-b687,Insect,Razor Grinder,0.9913
+2027-01-01T15:10:30,birdnetpi-b687,Insect,Razor Grinder,0.9468
+2027-01-01T15:10:39,birdnetpi-b687,Insect,Razor Grinder,0.7348
+2027-01-01T15:10:42,birdnetpi-b687,Insect,Razor Grinder,0.9522
+2027-01-01T15:10:46,birdnetpi-b687,Insect,Razor Grinder,0.7806
+2027-01-01T15:10:49,birdnetpi-b687,Insect,Razor Grinder,0.9731
+2027-01-01T15:10:52,birdnetpi-b687,Insect,Razor Grinder,0.8626
+2027-01-01T15:10:52,birdnetpi-b687,Insect,Black Prince,0.8659
+2027-01-01T15:10:55,birdnetpi-b687,Insect,Black Prince,0.8042
+2027-01-01T15:11:01,birdnetpi-b687,Insect,Razor Grinder,0.7118
+2027-01-01T15:11:04,birdnetpi-b687,Insect,Razor Grinder,0.9864
+2027-01-01T15:11:07,birdnetpi-b687,Insect,Razor Grinder,0.7981
+2027-01-01T15:11:25,birdnetpi-b687,Insect,Razor Grinder,0.9452
+2027-01-01T15:11:31,birdnetpi-b687,Insect,Razor Grinder,0.9656
+2027-01-01T15:11:34,birdnetpi-b687,Insect,Razor Grinder,0.9757
+2027-01-01T15:11:37,birdnetpi-b687,Insect,Razor Grinder,0.8818
+2027-01-01T15:11:40,birdnetpi-b687,Insect,Razor Grinder,0.7601
+2027-01-01T15:12:28,birdnetpi-b687,Insect,Razor Grinder,0.7506
+2027-01-01T15:12:46,birdnetpi-b687,Insect,Razor Grinder,0.7067
+2027-01-01T15:12:49,birdnetpi-b687,Insect,Razor Grinder,0.7336
+2027-01-01T15:15:03,birdnetpi-b687,Insect,Paperbark Cicada,0.7553
+2027-01-01T15:15:06,birdnetpi-b687,Bird,Eastern Yellow Robin,0.753
+2027-01-01T15:15:12,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8029
+2027-01-01T15:15:41,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9798
+2027-01-01T15:15:44,birdnetpi-b687,Insect,Paperbark Cicada,0.7028
+2027-01-01T15:15:44,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7841
+2027-01-01T15:15:50,birdnetpi-b687,Insect,Paperbark Cicada,0.8189
+2027-01-01T15:16:02,birdnetpi-b687,Insect,Paperbark Cicada,0.7597
+2027-01-01T15:17:11,birdnetpi-b687,Bird,White-throated Treecreeper,0.8527
+2027-01-01T15:17:56,birdnetpi-b687,Insect,Paperbark Cicada,0.8126
+2027-01-01T15:18:45,birdnetpi-b687,Insect,Paperbark Cicada,0.7818
+2027-01-01T15:20:18,birdnetpi-b687,Insect,Paperbark Cicada,0.7142
+2027-01-01T15:20:48,birdnetpi-b687,Insect,Razor Grinder,0.7666
+2027-01-01T15:21:18,birdnetpi-b687,Insect,Paperbark Cicada,0.7282
+2027-01-01T15:22:54,birdnetpi-b687,Insect,Razor Grinder,0.8192
+2027-01-01T15:22:57,birdnetpi-b687,Insect,Razor Grinder,0.9687
+2027-01-01T15:23:00,birdnetpi-b687,Insect,Razor Grinder,0.9535
+2027-01-01T15:23:27,birdnetpi-b687,Bird,Eastern Yellow Robin,0.959
+2027-01-01T15:23:30,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9574
+2027-01-01T15:23:33,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9024
+2027-01-01T15:23:39,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9194
+2027-01-01T15:23:48,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8427
+2027-01-01T15:23:51,birdnetpi-b687,Bird,Eastern Yellow Robin,0.892
+2027-01-01T15:23:54,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7023
+2027-01-01T15:23:57,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8863
+2027-01-01T15:24:00,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8206
+2027-01-01T15:24:03,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7163
+2027-01-01T15:24:09,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7823
+2027-01-01T15:24:21,birdnetpi-b687,Bird,White-throated Treecreeper,0.721
+2027-01-01T15:24:40,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7279
+2027-01-01T15:26:54,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8561
+2027-01-01T15:27:03,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7774
+2027-01-01T15:27:09,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9373
+2027-01-01T15:27:12,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8713
+2027-01-01T15:27:15,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8836
+2027-01-01T15:27:18,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7485
+2027-01-01T15:27:21,birdnetpi-b687,Bird,Eastern Yellow Robin,0.993
+2027-01-01T15:27:24,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9985
+2027-01-01T15:27:27,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8346
+2027-01-01T15:27:30,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9711
+2027-01-01T15:27:36,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9299
+2027-01-01T15:27:39,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9722
+2027-01-01T15:27:42,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9874
+2027-01-01T15:27:45,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9891
+2027-01-01T15:27:48,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8508
+2027-01-01T15:27:51,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9926
+2027-01-01T15:27:54,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9565
+2027-01-01T15:27:57,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9916
+2027-01-01T15:28:00,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7125
+2027-01-01T15:28:03,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9974
+2027-01-01T15:28:09,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9217
+2027-01-01T15:29:03,birdnetpi-b687,Insect,Paperbark Cicada,0.797
+2027-01-01T15:30:46,birdnetpi-b687,Insect,Paperbark Cicada,0.7607
+2027-01-01T15:33:53,birdnetpi-b687,Insect,Razor Grinder,0.9078
+2027-01-01T15:39:49,birdnetpi-b687,Insect,Razor Grinder,0.7926
+2027-01-01T15:39:52,birdnetpi-b687,Insect,Razor Grinder,0.846
+2027-01-01T15:40:19,birdnetpi-b687,Insect,Razor Grinder,0.8562
+2027-01-01T15:40:34,birdnetpi-b687,Insect,Razor Grinder,0.7389
+2027-01-01T15:40:40,birdnetpi-b687,Insect,Razor Grinder,0.8237
+2027-01-01T15:40:43,birdnetpi-b687,Insect,Razor Grinder,0.8112
+2027-01-01T15:40:46,birdnetpi-b687,Insect,Razor Grinder,0.8063
+2027-01-01T15:41:01,birdnetpi-b687,Insect,Razor Grinder,0.9358
+2027-01-01T15:41:04,birdnetpi-b687,Insect,Razor Grinder,0.7323
+2027-01-01T15:43:44,birdnetpi-b687,Insect,Silver Princess,0.7088
+2027-01-01T15:45:03,birdnetpi-b687,Bird,Willie Wagtail,0.72
+2027-01-01T15:47:18,birdnetpi-b687,Insect,Razor Grinder,0.8257
+2027-01-01T15:47:21,birdnetpi-b687,Insect,Razor Grinder,0.754
+2027-01-01T15:47:27,birdnetpi-b687,Insect,Razor Grinder,0.8966
+2027-01-01T15:47:39,birdnetpi-b687,Insect,Razor Grinder,0.9619
+2027-01-01T15:47:42,birdnetpi-b687,Insect,Razor Grinder,0.9189
+2027-01-01T15:47:45,birdnetpi-b687,Insect,Razor Grinder,0.7922
+2027-01-01T15:47:51,birdnetpi-b687,Insect,Razor Grinder,0.7803
+2027-01-01T15:48:26,birdnetpi-b687,Insect,Razor Grinder,0.95
+2027-01-01T15:48:29,birdnetpi-b687,Insect,Razor Grinder,0.8216
+2027-01-01T15:48:41,birdnetpi-b687,Insect,Razor Grinder,0.7437
+2027-01-01T15:48:44,birdnetpi-b687,Insect,Razor Grinder,0.9768
+2027-01-01T15:48:57,birdnetpi-b687,Insect,Razor Grinder,0.9833
+2027-01-01T15:49:00,birdnetpi-b687,Insect,Razor Grinder,0.9378
+2027-01-01T15:49:03,birdnetpi-b687,Insect,Razor Grinder,0.962
+2027-01-01T15:49:06,birdnetpi-b687,Insect,Razor Grinder,0.9054
+2027-01-01T15:49:18,birdnetpi-b687,Insect,Razor Grinder,0.9362
+2027-01-01T15:49:21,birdnetpi-b687,Insect,Razor Grinder,0.8626
+2027-01-01T15:49:24,birdnetpi-b687,Insect,Razor Grinder,0.9811
+2027-01-01T15:49:27,birdnetpi-b687,Insect,Razor Grinder,0.9651
+2027-01-01T15:49:36,birdnetpi-b687,Insect,Razor Grinder,0.8065
+2027-01-01T15:49:42,birdnetpi-b687,Insect,Razor Grinder,0.9518
+2027-01-01T15:49:45,birdnetpi-b687,Insect,Razor Grinder,0.9823
+2027-01-01T15:49:48,birdnetpi-b687,Insect,Razor Grinder,0.9721
+2027-01-01T15:49:51,birdnetpi-b687,Insect,Razor Grinder,0.9777
+2027-01-01T15:50:03,birdnetpi-b687,Insect,Razor Grinder,0.9747
+2027-01-01T15:50:06,birdnetpi-b687,Insect,Razor Grinder,0.8523
+2027-01-01T15:50:09,birdnetpi-b687,Insect,Razor Grinder,0.9716
+2027-01-01T15:50:12,birdnetpi-b687,Insect,Razor Grinder,0.9803
+2027-01-01T15:50:15,birdnetpi-b687,Insect,Razor Grinder,0.9329
+2027-01-01T15:50:18,birdnetpi-b687,Insect,Razor Grinder,0.9399
+2027-01-01T15:50:28,birdnetpi-b687,Insect,Razor Grinder,0.9746
+2027-01-01T15:50:31,birdnetpi-b687,Insect,Razor Grinder,0.9792
+2027-01-01T15:50:34,birdnetpi-b687,Insect,Razor Grinder,0.9916
+2027-01-01T15:50:37,birdnetpi-b687,Insect,Razor Grinder,0.8971
+2027-01-01T15:50:40,birdnetpi-b687,Insect,Razor Grinder,0.9617
+2027-01-01T15:50:43,birdnetpi-b687,Insect,Razor Grinder,0.9353
+2027-01-01T15:50:46,birdnetpi-b687,Insect,Razor Grinder,0.9519
+2027-01-01T15:50:49,birdnetpi-b687,Insect,Razor Grinder,0.977
+2027-01-01T15:50:52,birdnetpi-b687,Insect,Razor Grinder,0.8459
+2027-01-01T15:50:55,birdnetpi-b687,Insect,Razor Grinder,0.9798
+2027-01-01T15:51:06,birdnetpi-b687,Insect,Razor Grinder,0.9613
+2027-01-01T15:51:15,birdnetpi-b687,Insect,Razor Grinder,0.966
+2027-01-01T15:51:21,birdnetpi-b687,Insect,Razor Grinder,0.9434
+2027-01-01T15:51:24,birdnetpi-b687,Insect,Razor Grinder,0.7474
+2027-01-01T15:51:27,birdnetpi-b687,Insect,Razor Grinder,0.7213
+2027-01-01T15:51:30,birdnetpi-b687,Insect,Razor Grinder,0.7051
+2027-01-01T15:51:36,birdnetpi-b687,Insect,Razor Grinder,0.9671
+2027-01-01T15:51:39,birdnetpi-b687,Insect,Razor Grinder,0.9921
+2027-01-01T15:51:42,birdnetpi-b687,Insect,Razor Grinder,0.9822
+2027-01-01T15:51:45,birdnetpi-b687,Insect,Razor Grinder,0.93
+2027-01-01T15:51:48,birdnetpi-b687,Insect,Razor Grinder,0.7218
+2027-01-01T15:51:51,birdnetpi-b687,Insect,Razor Grinder,0.7834
+2027-01-01T15:52:06,birdnetpi-b687,Insect,Razor Grinder,0.944
+2027-01-01T15:52:09,birdnetpi-b687,Insect,Razor Grinder,0.7562
+2027-01-01T15:52:12,birdnetpi-b687,Insect,Razor Grinder,0.9649
+2027-01-01T15:52:15,birdnetpi-b687,Insect,Razor Grinder,0.8762
+2027-01-01T15:52:18,birdnetpi-b687,Insect,Razor Grinder,0.927
+2027-01-01T15:52:21,birdnetpi-b687,Insect,Razor Grinder,0.7078
+2027-01-01T15:52:33,birdnetpi-b687,Insect,Razor Grinder,0.7798
+2027-01-01T15:52:36,birdnetpi-b687,Insect,Razor Grinder,0.8237
+2027-01-01T15:52:39,birdnetpi-b687,Insect,Razor Grinder,0.7484
+2027-01-01T15:52:57,birdnetpi-b687,Insect,Razor Grinder,0.7168
+2027-01-01T15:53:00,birdnetpi-b687,Insect,Razor Grinder,0.7546
+2027-01-01T15:53:33,birdnetpi-b687,Insect,Razor Grinder,0.7408
+2027-01-01T15:54:28,birdnetpi-b687,Insect,Razor Grinder,0.8313
+2027-01-01T15:54:31,birdnetpi-b687,Insect,Razor Grinder,0.9848
+2027-01-01T15:54:34,birdnetpi-b687,Insect,Razor Grinder,0.9913
+2027-01-01T15:54:37,birdnetpi-b687,Insect,Razor Grinder,0.9575
+2027-01-01T15:56:04,birdnetpi-b687,Mammal,Common Brushtail Possum,0.7419
+2027-01-01T15:58:28,birdnetpi-b687,Bird,White-throated Treecreeper,0.9974
+2027-01-01T15:58:31,birdnetpi-b687,Bird,White-throated Treecreeper,0.7087
+2027-01-01T15:58:34,birdnetpi-b687,Bird,White-throated Treecreeper,0.9486
+2027-01-01T15:58:37,birdnetpi-b687,Bird,White-throated Treecreeper,0.9822
+2027-01-01T15:58:43,birdnetpi-b687,Bird,White-throated Treecreeper,0.8814
+2027-01-01T15:58:46,birdnetpi-b687,Bird,White-throated Treecreeper,0.8304
+2027-01-01T15:58:49,birdnetpi-b687,Bird,White-throated Treecreeper,0.9665
