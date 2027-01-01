@@ -1,18 +1,18 @@
 {
-  "generated_at": "2027-01-01T12:00:05",
+  "generated_at": "2027-01-01T13:00:05",
   "export_days": 365,
-  "total_detections": 198908,
+  "total_detections": 198923,
   "unique_species": 161,
   "average_confidence": 0.8857,
   "classes": {
-    "Amphibian": 36,
-    "Bird": 135874,
+    "Amphibian": 37,
+    "Bird": 135888,
     "Insect": 58648,
     "Mammal": 37,
     "Unknown": 4313
   },
   "devices": {
-    "birdnetpi-b687": 198908
+    "birdnetpi-b687": 198923
   },
   "top_species": [
     {
@@ -33,7 +33,7 @@
     },
     {
       "species": "Eastern Yellow Robin",
-      "count": 10637
+      "count": 10640
     },
     {
       "species": "Brown Gerygone",
@@ -45,7 +45,7 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 8297
+      "count": 8300
     },
     {
       "species": "Willie Wagtail",
@@ -65,7 +65,7 @@
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4486
+      "count": 4494
     },
     {
       "species": "Southern Whirring Tree Frog",
@@ -109,7 +109,7 @@
     "09:00": 12677,
     "10:00": 14851,
     "11:00": 14652,
-    "12:00": 13068,
+    "12:00": 13083,
     "13:00": 12429,
     "14:00": 11201,
     "15:00": 10592,
