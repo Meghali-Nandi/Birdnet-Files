@@ -1,18 +1,18 @@
 {
-  "generated_at": "2027-01-02T19:00:06",
+  "generated_at": "2027-01-02T20:00:07",
   "export_days": 365,
-  "total_detections": 203951,
+  "total_detections": 204041,
   "unique_species": 163,
   "average_confidence": 0.8857,
   "classes": {
     "Amphibian": 38,
-    "Bird": 136640,
-    "Insect": 61870,
+    "Bird": 136644,
+    "Insect": 61953,
     "Mammal": 40,
-    "Unknown": 5363
+    "Unknown": 5366
   },
   "devices": {
-    "birdnetpi-b687": 203951
+    "birdnetpi-b687": 204041
   },
   "top_species": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 22822
+      "count": 22905
     },
     {
       "species": "Olive-backed Oriole",
@@ -53,7 +53,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7535
+      "count": 7537
     },
     {
       "species": "Sacred Kingfisher",
@@ -116,7 +116,7 @@
     "16:00": 10565,
     "17:00": 12184,
     "18:00": 11867,
-    "19:00": 12291,
+    "19:00": 12381,
     "20:00": 10118,
     "21:00": 535,
     "22:00": 689,
