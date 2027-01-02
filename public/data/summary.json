@@ -1,18 +1,18 @@
 {
-  "generated_at": "2027-01-02T14:00:05",
+  "generated_at": "2027-01-02T15:00:05",
   "export_days": 365,
-  "total_detections": 203558,
+  "total_detections": 203762,
   "unique_species": 163,
   "average_confidence": 0.8857,
   "classes": {
     "Amphibian": 38,
-    "Bird": 136579,
-    "Insect": 61550,
+    "Bird": 136606,
+    "Insect": 61724,
     "Mammal": 40,
-    "Unknown": 5351
+    "Unknown": 5354
   },
   "devices": {
-    "birdnetpi-b687": 203558
+    "birdnetpi-b687": 203762
   },
   "top_species": [
     {
@@ -25,11 +25,11 @@
     },
     {
       "species": "Razor Grinder",
-      "count": 22635
+      "count": 22712
     },
     {
       "species": "Olive-backed Oriole",
-      "count": 20237
+      "count": 20250
     },
     {
       "species": "Eastern Yellow Robin",
@@ -41,7 +41,7 @@
     },
     {
       "species": "Australasian Figbird",
-      "count": 8343
+      "count": 8345
     },
     {
       "species": "Green Grocer",
@@ -53,7 +53,7 @@
     },
     {
       "species": "White-throated Treecreeper",
-      "count": 7523
+      "count": 7524
     },
     {
       "species": "Sacred Kingfisher",
@@ -61,11 +61,11 @@
     },
     {
       "species": "Eastern Double Drummer",
-      "count": 5021
+      "count": 5111
     },
     {
       "species": "Lewin's Honeyeater",
-      "count": 4521
+      "count": 4524
     },
     {
       "species": "Southern Whirring Tree Frog",
@@ -111,7 +111,7 @@
     "11:00": 14731,
     "12:00": 13532,
     "13:00": 12700,
-    "14:00": 11485,
+    "14:00": 11689,
     "15:00": 10821,
     "16:00": 10502,
     "17:00": 12167,
