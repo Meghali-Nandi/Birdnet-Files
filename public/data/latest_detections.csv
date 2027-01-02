@@ -203865,3 +203865,66 @@ ts,device,class,species,confidence
 2027-01-02T15:59:44,birdnetpi-b687,Insect,Razor Grinder,0.741
 2027-01-02T15:59:47,birdnetpi-b687,Insect,Razor Grinder,0.8912
 2027-01-02T15:59:50,birdnetpi-b687,Insect,Razor Grinder,0.8474
+2027-01-02T16:00:00,birdnetpi-b687,Insect,Razor Grinder,0.9389
+2027-01-02T16:00:09,birdnetpi-b687,Insect,Razor Grinder,0.7734
+2027-01-02T16:00:12,birdnetpi-b687,Insect,Razor Grinder,0.9176
+2027-01-02T16:00:15,birdnetpi-b687,Insect,Razor Grinder,0.9408
+2027-01-02T16:00:18,birdnetpi-b687,Insect,Razor Grinder,0.9812
+2027-01-02T16:00:21,birdnetpi-b687,Insect,Razor Grinder,0.9386
+2027-01-02T16:00:31,birdnetpi-b687,Insect,Razor Grinder,0.7159
+2027-01-02T16:00:37,birdnetpi-b687,Insect,Razor Grinder,0.9302
+2027-01-02T16:00:43,birdnetpi-b687,Bird,Pied Currawong,0.7138
+2027-01-02T16:00:58,birdnetpi-b687,Insect,Razor Grinder,0.9987
+2027-01-02T16:01:08,birdnetpi-b687,Insect,Razor Grinder,0.9886
+2027-01-02T16:01:11,birdnetpi-b687,Insect,Razor Grinder,0.9688
+2027-01-02T16:01:29,birdnetpi-b687,Insect,Razor Grinder,0.8372
+2027-01-02T16:01:32,birdnetpi-b687,Insect,Razor Grinder,0.9
+2027-01-02T16:01:35,birdnetpi-b687,Insect,Razor Grinder,0.7693
+2027-01-02T16:01:38,birdnetpi-b687,Insect,Razor Grinder,0.8796
+2027-01-02T16:01:47,birdnetpi-b687,Insect,Razor Grinder,0.931
+2027-01-02T16:02:26,birdnetpi-b687,Insect,Razor Grinder,0.9626
+2027-01-02T16:02:29,birdnetpi-b687,Insect,Razor Grinder,0.8174
+2027-01-02T16:02:32,birdnetpi-b687,Insect,Razor Grinder,0.907
+2027-01-02T16:05:19,birdnetpi-b687,Insect,Razor Grinder,0.72
+2027-01-02T16:06:49,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9571
+2027-01-02T16:08:16,birdnetpi-b687,Insect,Razor Grinder,0.7286
+2027-01-02T16:08:19,birdnetpi-b687,Insect,Razor Grinder,0.8408
+2027-01-02T16:08:31,birdnetpi-b687,Insect,Razor Grinder,0.7108
+2027-01-02T16:08:34,birdnetpi-b687,Insect,Razor Grinder,0.953
+2027-01-02T16:08:37,birdnetpi-b687,Insect,Razor Grinder,0.9828
+2027-01-02T16:08:40,birdnetpi-b687,Insect,Razor Grinder,0.9519
+2027-01-02T16:08:46,birdnetpi-b687,Insect,Razor Grinder,0.9138
+2027-01-02T16:09:01,birdnetpi-b687,Insect,Razor Grinder,0.9076
+2027-01-02T16:09:04,birdnetpi-b687,Insect,Razor Grinder,0.9399
+2027-01-02T16:15:26,birdnetpi-b687,Bird,Variegated Fairywren,0.7826
+2027-01-02T16:28:44,birdnetpi-b687,Insect,Razor Grinder,0.7241
+2027-01-02T16:30:08,birdnetpi-b687,Insect,Razor Grinder,0.8046
+2027-01-02T16:30:11,birdnetpi-b687,Insect,Razor Grinder,0.9115
+2027-01-02T16:31:52,birdnetpi-b687,Insect,Razor Grinder,0.9164
+2027-01-02T16:32:10,birdnetpi-b687,Insect,Razor Grinder,0.7514
+2027-01-02T16:39:49,birdnetpi-b687,Insect,Eastern Double Drummer,0.7792
+2027-01-02T16:47:41,birdnetpi-b687,Insect,Eastern Double Drummer,0.811
+2027-01-02T16:47:44,birdnetpi-b687,Insect,Eastern Double Drummer,0.7065
+2027-01-02T16:47:59,birdnetpi-b687,Insect,Eastern Double Drummer,0.7152
+2027-01-02T16:48:11,birdnetpi-b687,Insect,Eastern Double Drummer,0.7464
+2027-01-02T16:48:48,birdnetpi-b687,Insect,Eastern Double Drummer,0.7508
+2027-01-02T16:49:00,birdnetpi-b687,Insect,Eastern Double Drummer,0.8063
+2027-01-02T16:49:15,birdnetpi-b687,Insect,Eastern Double Drummer,0.7924
+2027-01-02T16:49:21,birdnetpi-b687,Insect,Eastern Double Drummer,0.7614
+2027-01-02T16:49:24,birdnetpi-b687,Insect,Eastern Double Drummer,0.7709
+2027-01-02T16:52:20,birdnetpi-b687,Insect,Razor Grinder,0.9772
+2027-01-02T16:52:23,birdnetpi-b687,Insect,Razor Grinder,0.9033
+2027-01-02T16:53:05,birdnetpi-b687,Bird,White-throated Treecreeper,0.9113
+2027-01-02T16:56:27,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9686
+2027-01-02T16:56:30,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9292
+2027-01-02T16:56:33,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9298
+2027-01-02T16:56:36,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9912
+2027-01-02T16:56:39,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9231
+2027-01-02T16:56:42,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8435
+2027-01-02T16:56:45,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9755
+2027-01-02T16:56:48,birdnetpi-b687,Bird,Eastern Yellow Robin,0.8358
+2027-01-02T16:56:57,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9227
+2027-01-02T16:57:06,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9445
+2027-01-02T16:57:09,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9156
+2027-01-02T16:57:18,birdnetpi-b687,Bird,Eastern Yellow Robin,0.7683
+2027-01-02T16:57:27,birdnetpi-b687,Bird,Eastern Yellow Robin,0.9438
